@@ -364,33 +364,6 @@
     ]
   },
   {
-    "en": "Documentation",
-    "where": [
-      "/ a",
-      "/404 a",
-      "/about a",
-      "/contact a",
-      "/industries a",
-      "/modules a",
-      "/modules/administration a",
-      "/modules/business a",
-      "/modules/crm a",
-      "/modules/efficiency a",
-      "/modules/finance a",
-      "/modules/hr a",
-      "/modules/hseq a",
-      "/modules/inventory a",
-      "/modules/logistics a",
-      "/modules/maintenance a",
-      "/modules/manufacturing a",
-      "/modules/procurement a",
-      "/pricing a",
-      "/privacy a",
-      "/security a",
-      "/terms a"
-    ]
-  },
-  {
     "en": "Contact",
     "where": [
       "/ a",
@@ -1122,6 +1095,33 @@
       "/privacy h4",
       "/security h4",
       "/terms h4"
+    ]
+  },
+  {
+    "en": "Documentation",
+    "where": [
+      "/ a",
+      "/404 a",
+      "/about a",
+      "/contact a",
+      "/industries a",
+      "/modules a",
+      "/modules/administration a",
+      "/modules/business a",
+      "/modules/crm a",
+      "/modules/efficiency a",
+      "/modules/finance a",
+      "/modules/hr a",
+      "/modules/hseq a",
+      "/modules/inventory a",
+      "/modules/logistics a",
+      "/modules/maintenance a",
+      "/modules/manufacturing a",
+      "/modules/procurement a",
+      "/pricing a",
+      "/privacy a",
+      "/security a",
+      "/terms a"
     ]
   },
   {
