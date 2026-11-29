@@ -21,12 +21,12 @@ domain map and contact/pricing constraints are recorded in `README.md`.
 4. Verify the complete journey on desktop, mobile, and with keyboard navigation. Treat any
    shared authentication requirement as separate work; links alone do not implement SSO.
 
-**Status:** Marketing footer links to app, docs and admin are implemented; documentation is also linked from mobile navigation and page actions. Reciprocal links in the other repositories and live destination verification remain pending.
+**Status:** Marketing footer links to app, docs and admin are implemented; documentation is also linked from the mobile navigation (page-level "Read the docs" buttons were removed on 2026-11-29, because the docs are customer-only). Reciprocal links in the other repositories and live destination verification remain pending.
 
 ### Contact and company-location accuracy
 **Owner clarification (2026-09-06):** There is no physical office yet. Publish no real or
 invented phone numbers, telephone links, office address, map, or invitation to visit an office.
-Use email and the contact/demo flow. Geographic references are not proof of an office or a
+Use email, the contact page and the self-service demo. Geographic references are not proof of an office or a
 registered address. Review existing About and legal copy with that distinction; do not invent
 or infer company registration details.
 

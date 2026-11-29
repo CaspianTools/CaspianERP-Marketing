@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" href="/de/modules">Module</a></li>
         <li><a class="nav-link" href="/de/industries">Branchen</a></li>
-        <li><a class="nav-link" href="/de/security">Sicherheit</a></li>
         <li><a class="nav-link" aria-current="page" href="/de/pricing">Preise</a></li>
-        <li><a class="nav-link" href="/de/about">Über uns</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com/de/welcome">Anmelden</a>
-        <a class="btn btn-primary btn-sm" href="/de/contact#demo">Demo anfragen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/de/demo">Demo ausprobieren <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menü öffnen" data-text-open="Menü öffnen" data-text-close="Menü schließen">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" href="/de/modules">Module</a>
     <a class="nav-link" href="/de/industries">Branchen</a>
-    <a class="nav-link" href="/de/security">Sicherheit</a>
     <a class="nav-link" aria-current="page" href="/de/pricing">Preise</a>
-    <a class="nav-link" href="/de/about">Über uns</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Dokumentation</a>
     <a class="nav-link" href="/de/contact">Kontakt</a>
     <!--i18n:switcher-mobile-->
@@ -96,17 +92,37 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com/de/welcome">Anmelden</a>
-      <a class="btn btn-primary" href="/de/contact#demo">Demo anfragen</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a>
     </div>
   </div>
 </header>
 <main id="main">
-<section class="hero"><div class="container">
-<span class="eyebrow">Preise</span>
-<h1>Ein Preis pro Benutzer.<br><span class="grad">Alle Module inklusive.</span></h1>
-<p class="hero-sub">Testen Sie das Demo-Unternehmen kostenlos, zahlen Sie pro aktivem Benutzer, wenn Sie bereit sind, oder sprechen Sie mit uns über Konditionen für große Organisationen.</p>
-<div class="hero-cta"><a class="btn btn-primary btn-lg" href="https://app.caspianerp.com/de/welcome">Demo ausprobieren</a><a class="btn btn-secondary btn-lg" href="/de/contact?interest=pricing#demo">Sprechen Sie mit uns</a></div>
-</div></section>
+<section class="hero">
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <span class="eyebrow">Preise</span>
+        <h1>Ein Preis pro Benutzer.<br><span class="grad">Alle Module inklusive.</span></h1>
+        <p class="hero-sub">Testen Sie das Demo-Unternehmen kostenlos, zahlen Sie pro aktivem Benutzer, wenn Sie bereit sind, oder sprechen Sie mit uns über Konditionen für große Organisationen.</p>
+        <div class="hero-cta"><a class="btn btn-primary btn-lg" href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a><a class="btn btn-secondary btn-lg" href="/de/contact?interest=pricing#message">Sprechen Sie mit uns</a></div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Wer als Nutzer zählt: Personen mit Anmeldung zählen; Datensätze ohne Anmeldung und gesperrte Mitglieder nicht">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Aktive Nutzer</div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><b>Bauleiter</b><small>Kann sich anmelden</small></div><span class="badge badge-indigo">Zählt</span></div>
+              <div class="hv-row"><span class="icon-tile sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><b>Lagerverantwortlicher</b><small>Kann sich anmelden</small></div><span class="badge badge-indigo">Zählt</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-slate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><b>Auftragnehmer im Personalregister</b><small>Keine Anmeldung</small></div><span class="badge badge-emerald">Zählt nicht</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 8 5 5M22 8l-5 5"/></svg></span><div><b>Gesperrtes Mitglied</b><small>Zugang beendet</small></div><span class="badge badge-emerald">Zählt nicht</span></div>
+            </div>
+          </div>
+          <div class="collage-badge"><b>1</b><span>Preis pro aktivem Nutzer</span></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Jedes Modul inklusive<small>Zzgl. MwSt.</small></div></div>
+        </div>
+        <p class="hero-visual-cap" aria-hidden="true">Beispielhafte Ansicht mit Musterdaten.</p>
+      </div>
+    </div>
+  </section>
 <section class="section section-soft"><div class="container">
 <div class="price-grid">
 <article class="card price-card">
@@ -115,10 +131,10 @@
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Alle Module, mit Beispieldaten zum Erkunden</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Legen Sie beim Erkunden eigene Testdatensätze an</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Ohne Registrierung: Wählen Sie <strong>Demo ausprobieren</strong> auf der Anmeldeseite</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Wählen Sie <strong>Demo ausprobieren</strong> und geben Sie ein paar Angaben ein, um sie zu öffnen</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Mit anderen Besuchern geteilt – geben Sie daher niemals echte oder persönliche Daten ein</li>
 </ul>
-<a class="btn btn-secondary" href="https://app.caspianerp.com/de/welcome">Demo ausprobieren</a>
+<a class="btn btn-secondary" href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a>
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Bezahlt</p><p class="price-desc">Ihr eigener Arbeitsbereich für Ihr ganzes Team.</p></div>
@@ -129,7 +145,7 @@
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Datensätze für Personen ohne Anmeldung kosten nichts</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>MwSt. zum Satz Ihres Landes</li>
 </ul>
-<a class="btn btn-primary" href="/de/contact?interest=pricing#demo">Erste Schritte</a>
+<a class="btn btn-primary" href="/de/contact?interest=pricing#message">Erste Schritte</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Enterprise</p><p class="price-desc">Für große Organisationen und Betriebe mit mehreren Standorten.</p></div>
@@ -139,7 +155,7 @@
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Onboarding abgestimmt auf Ihre Einführung</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Genehmigungen und Einstellungen passend zu Ihrer Arbeitsweise</li>
 </ul>
-<a class="btn btn-secondary" href="/de/contact?interest=pricing#demo">Sprechen Sie mit uns</a>
+<a class="btn btn-secondary" href="/de/contact?interest=pricing#message">Sprechen Sie mit uns</a>
 </article>
 </div></div></section>
 <section class="section" id="faq"><div class="container split" style="align-items:start">
@@ -148,23 +164,23 @@
 <details><summary>Wer zählt als Benutzer?</summary><div class="faq-body">Jede Person, die sich in Ihrem Arbeitsbereich anmelden kann. Personen, für die Sie Datensätze führen, ohne ihnen eine Anmeldung zu geben – etwa Auftragnehmer in Ihrem Personalverzeichnis –, zählen nicht, und wer gesperrt oder ausgegliedert wird, zählt nicht mehr.</div></details>
 <details><summary>Sind alle Module inklusive?</summary><div class="faq-body">Ja. Der Preis pro Benutzer deckt alle Module ab; Zusatzpakete gibt es nicht. <a href="/de/modules">Module ansehen</a>.</div></details>
 <details><summary>Ist die MwSt. enthalten?</summary><div class="faq-body">Nein. Die MwSt. wird zum in Ihrem Land geltenden Satz hinzugerechnet.</div></details>
-<details><summary>Können wir es vorher ausprobieren?</summary><div class="faq-body">Ja. Wählen Sie <strong>Demo ausprobieren</strong> auf der Anmeldeseite, um ohne Registrierung ein Beispielunternehmen zu öffnen. Es wird mit anderen Besuchern geteilt, geben Sie daher niemals echte oder persönliche Daten ein. Für eine Führung <a href="/de/contact#demo">fordern Sie eine Demo an</a>.</div></details>
+<details><summary>Können wir es vorher ausprobieren?</summary><div class="faq-body">Ja. Wählen Sie <a href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a>, erzählen Sie uns kurz von Ihrem Unternehmen, und ein Beispielunternehmen öffnet sich sofort. Es wird mit anderen Besuchern geteilt, geben Sie daher niemals echte oder personenbezogene Daten ein. Möchten Sie mit jemandem sprechen? <a href="/de/contact">Kontaktieren Sie uns</a>.</div></details>
 <details><summary>Was ist mit Migration und Onboarding?</summary><div class="faq-body">Nennen Sie uns die Systeme und Tabellen, die Sie heute nutzen. Migration, Konfiguration, Schulung und Support besprechen wir mit Ihnen vor dem Start.</div></details>
-<details><summary>Wann ist Enterprise die richtige Wahl?</summary><div class="faq-body">Wenn Sie mit Ihrer Organisation vereinbarte Konditionen benötigen, zum Beispiel für sehr viele Benutzer oder mehrere Standorte. <a href="/de/contact?interest=pricing#demo">Sprechen Sie mit uns</a>.</div></details>
+<details><summary>Wann ist Enterprise die richtige Wahl?</summary><div class="faq-body">Wenn Sie mit Ihrer Organisation vereinbarte Konditionen benötigen, zum Beispiel für sehr viele Benutzer oder mehrere Standorte. <a href="/de/contact?interest=pricing#message">Sprechen Sie mit uns</a>.</div></details>
 </div></div></section>
 </main>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Eine Frage? Oder lieber ein Rundgang?</p>
+        <p class="footer-kicker">Überzeugen Sie sich selbst</p>
         <h2>Ein System für den gesamten Betrieb.</h2>
       </div>
       <div>
-        <p>Erzählen Sie uns, wie Ihr Betrieb läuft. Wir sehen uns die passenden Arbeitsabläufe an, prüfen Ihre Daten und stimmen mit unserem Team die nächsten Schritte ab.</p>
+        <p>Öffnen Sie das Demo-Unternehmen und erkunden Sie jedes Modul mit Musterdaten — ganz ohne Verkaufsgespräch. Möchten Sie mit jemandem sprechen? <a href="/de/contact">Kontaktieren Sie uns</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/de/contact#demo">Demo anfragen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Dokumentation lesen</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/de/demo">Demo ausprobieren <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/de/pricing">Preise ansehen</a>
         </div>
       </div>
     </div>
@@ -200,15 +216,14 @@
         <ul>
           <li><a href="/de/about">Über uns</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/de/contact">Kontakt</a></li>
-          <li><a href="/de/contact#demo">Demo anfragen</a></li>
+          <li><a href="/de/contact">Kontaktieren Sie uns</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Erste Schritte</h4>
         <ul>
           <li><a href="https://app.caspianerp.com/de/welcome">Anmelden</a></li>
-          <li><a href="/de/contact#demo">Demo anfragen</a></li>
+          <li><a href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a></li>
           <li><a href="https://docs.caspianerp.com">Dokumentation</a></li>
           <li><a href="https://admin.caspianerp.com">Admin-Portal</a></li>
           <li><a href="/de/pricing#faq">Fragen zu Preisen</a></li>
@@ -225,7 +240,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 <script src="/assets/js/pricing.js?v=20260926" defer></script>
 </body>
 </html>

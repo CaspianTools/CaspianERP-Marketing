@@ -33,7 +33,7 @@ This file is the central index, while each supporting document keeps its purpose
   reciprocal links require the other repositories. Links do not establish shared authentication.
   The admin site's audience and live entry flows still need verification.
 - CaspianTools has no physical office yet. Publish no real or invented telephone numbers,
-  telephone links, office address, map or invitation to visit. Use email and online demos.
+  telephone links, office address, map or invitation to visit. Use email and the self-service demo.
   Existing Bursa legal references are not proof of an office or verified registered address.
 - Pricing was decided on 2026-09-26: three tiers. **Demo** is free (the open demo company in the
   app, reached by "Try the demo" on its sign-in page). **Paid** is one price per active user per
@@ -42,6 +42,13 @@ This file is the central index, while each supporting document keeps its purpose
   `assets/js/pricing.js` reads it from the app's public `GET /api/public/site`, so the site follows
   a price change without an edit. The static fallback names the model, not a number. Still no
   invented discounts, plan allocations or trial durations.
+- **No demo requests** (owner, 2026-11-29). Every former "Request a demo" is **Try the demo**,
+  linking to `https://app.caspianerp.com/demo` (the generator localizes it to `/<lang>/demo`), the
+  app's own flow that asks for the visitor's details. `/contact` stays for people who want to talk
+  to someone, reached by one small **Contact us** link in the footer. No public page has a
+  "Read the docs" button — docs are customer-only; the secondary action is **See pricing**.
+  Security and About are footer-only links, never in the header or drawer. Every hero has a
+  visual on its right and no two dark blocks touch — both rules are in DESIGN.
 - The contact form validates and previews email drafts, with mail-app and webmail-copy actions.
   It does not send or store leads. A backend remains outstanding.
 - Product views use labeled sample data; authentic screenshots and evidence remain outstanding.

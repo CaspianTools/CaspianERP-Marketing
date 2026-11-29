@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" href="/modules">Modules</a></li>
         <li><a class="nav-link" href="/industries">Industries</a></li>
-        <li><a class="nav-link" href="/security">Security</a></li>
         <li><a class="nav-link" href="/pricing">Pricing</a></li>
-        <li><a class="nav-link" aria-current="page" href="/about">About</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com">Sign in</a>
-        <a class="btn btn-primary btn-sm" href="/contact#demo">Request a demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/demo">Try the demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-text-open="Open menu" data-text-close="Close menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" href="/modules">Modules</a>
     <a class="nav-link" href="/industries">Industries</a>
-    <a class="nav-link" href="/security">Security</a>
     <a class="nav-link" href="/pricing">Pricing</a>
-    <a class="nav-link" aria-current="page" href="/about">About</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Documentation</a>
     <a class="nav-link" href="/contact">Contact</a>
     <!--i18n:switcher-mobile-->
@@ -96,24 +92,41 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com">Sign in</a>
-      <a class="btn btn-primary" href="/contact#demo">Request a demo</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/demo">Try the demo</a>
     </div>
   </div>
 </header>
 <main id="main">
 
   <section class="hero">
-    <div class="container">
-      <span class="eyebrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        About CaspianTools
-      </span>
-      <h1>One platform, because <span class="grad">the work is one thing</span></h1>
-      <p class="hero-sub">
-        Organizations do not experience themselves as eleven departments. People do the work,
-        equipment supports it, money follows it and safety governs all of it. The software
-        should reflect that.
-      </p>
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          About CaspianTools
+        </span>
+        <h1>One platform, because <span class="grad">the work is one thing</span></h1>
+        <p class="hero-sub">
+          Organizations do not experience themselves as eleven departments. People do the work,
+          equipment supports it, money follows it and safety governs all of it. The software
+          should reflect that.
+        </p>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Caspian ERP: eleven modules sharing the same people, items, assets and accounts">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><img src="/assets/img/logo-mark.svg" alt="" width="16" height="16">One record, every module</div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><b>People</b><small><span>Human Resources</span> · <span>HSEQ</span> · <span>Logistics</span></small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5 9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span><div><b>Items</b><small><span>Procurement</span> · <span>Inventory</span> · <span>Manufacturing</span></small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><div><b>Assets</b><small><span>Maintenance</span> · <span>Logistics</span> · <span>HSEQ</span></small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><div><b>Accounts</b><small><span>Finance</span> · <span>CRM</span> · <span>Procurement</span></small></div></div>
+            </div>
+          </div>
+          <div class="collage-badge"><b>11</b><span>modules, one platform</span></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18"/></svg></span><div>Built by CaspianTools<small>A remote software studio</small></div></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -175,7 +188,7 @@
         <div class="dark-card reveal">
           <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg></span>
           <h3 class="mt-16">Work with us online</h3>
-          <p>We work remotely and do not have a physical office yet. Contact us by email to discuss the product or arrange an online walkthrough.</p>
+          <p>We work remotely and do not have a physical office yet. Try the demo to see the product yourself, or email us to talk about your operation.</p>
         </div>
         <div class="dark-card reveal">
           <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12z"/></svg></span>
@@ -234,14 +247,14 @@
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Got a question? Want a walkthrough?</p>
+        <p class="footer-kicker">See it for yourself</p>
         <h2>One system for the whole operation.</h2>
       </div>
       <div>
-        <p>Tell us how your operation runs. Explore the relevant workflows, review your data and agree the next steps with our team.</p>
+        <p>Open the demo company and explore every module with sample data — no sales call needed. Want to talk to someone? <a href="/contact">Contact us</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/contact#demo">Request a demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Read the docs</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/demo">Try the demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/pricing">See pricing</a>
         </div>
       </div>
     </div>
@@ -277,15 +290,14 @@
         <ul>
           <li><a href="/about">About</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/contact#demo">Request a demo</a></li>
+          <li><a href="/contact">Contact us</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Get started</h4>
         <ul>
           <li><a href="https://app.caspianerp.com">Sign in</a></li>
-          <li><a href="/contact#demo">Request a demo</a></li>
+          <li><a href="https://app.caspianerp.com/demo">Try the demo</a></li>
           <li><a href="https://docs.caspianerp.com">Documentation</a></li>
           <li><a href="https://admin.caspianerp.com">Admin portal</a></li>
           <li><a href="/pricing#faq">Pricing questions</a></li>
@@ -302,6 +314,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 </body>
 </html>

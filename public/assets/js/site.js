@@ -149,8 +149,6 @@
     };
     if (new URLSearchParams(window.location.search).get('interest') === 'pricing') {
       preselect('pricing');
-    } else if (window.location.hash === '#demo') {
-      preselect('demo');
     }
     form.addEventListener('input', function (event) {
       if (event.target === draft) return;

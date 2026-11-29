@@ -28,7 +28,7 @@ function setup({ search = '', clipboardFails = false, strings = {} } = {}) {
   for (const [key, value] of Object.entries(strings)) {
     (key === 'open' || key === 'close' ? toggle : form).attributes['data-text-' + key] = value;
   }
-  const options = { demo: element('A product demo'), pricing: element('Pricing & plans') };
+  const options = { pricing: element('Pricing & plans') };
   const langLinks = ['en', 'tr'].map(code => {
     const link = element(); link.attributes['data-lang'] = code; return link;
   });
@@ -41,12 +41,11 @@ function setup({ search = '', clipboardFails = false, strings = {} } = {}) {
   form.querySelector = key => ({ '[data-email-preview]': preview, '#email-draft': draft,
     '[data-form-status]': status, '[name="interest"]': fields.interest,
     '[data-open-email]': open, '[data-copy-email]': copy,
-    '[data-interest="demo"]': options.demo,
     '[data-interest="pricing"]': options.pricing })[key];
   form.querySelectorAll = () => required;
   form.reportValidity = () => required.every(x => !x.error && x.value.trim());
   form.attributes['data-mail-to'] = 'hello@caspianerp.com';
-  const window = { location: { search, hash: '#demo' }, events: {},
+  const window = { location: { search, hash: '#message' }, events: {},
     addEventListener(name, fn) { this.events[name] = fn; } };
   let copied;
   const stored = {};
@@ -66,8 +65,8 @@ function setup({ search = '', clipboardFails = false, strings = {} } = {}) {
     langLinks, stored,
     copied: () => copied, submit: () => form.events.submit({ preventDefault() {} }) };
 }
-test('demo and pricing links preselect the relevant enquiry', () => {
-  assert.equal(setup().fields.interest.value, 'A product demo');
+test('pricing links preselect the pricing enquiry, and nothing else does', () => {
+  assert.equal(setup().fields.interest.value, '');
   assert.equal(setup({ search: '?interest=pricing' }).fields.interest.value, 'Pricing & plans');
 });
 test('whitespace-only required fields cannot prepare a draft', () => {

@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" aria-current="page" href="/fr/modules">Modules</a></li>
         <li><a class="nav-link" href="/fr/industries">Secteurs</a></li>
-        <li><a class="nav-link" href="/fr/security">Sécurité</a></li>
         <li><a class="nav-link" href="/fr/pricing">Tarifs</a></li>
-        <li><a class="nav-link" href="/fr/about">À propos</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com/fr/welcome">Se connecter</a>
-        <a class="btn btn-primary btn-sm" href="/fr/contact#demo">Demander une démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/fr/demo">Essayer la démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu" data-text-open="Ouvrir le menu" data-text-close="Fermer le menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" aria-current="page" href="/fr/modules">Modules</a>
     <a class="nav-link" href="/fr/industries">Secteurs</a>
-    <a class="nav-link" href="/fr/security">Sécurité</a>
     <a class="nav-link" href="/fr/pricing">Tarifs</a>
-    <a class="nav-link" href="/fr/about">À propos</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Documentation</a>
     <a class="nav-link" href="/fr/contact">Contact</a>
     <!--i18n:switcher-mobile-->
@@ -96,31 +92,47 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com/fr/welcome">Se connecter</a>
-      <a class="btn btn-primary" href="/fr/contact#demo">Demander une démo</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/fr/demo">Essayer la démo</a>
     </div>
   </div>
 </header>
 <main id="main">
 
   <section class="hero">
-    <div class="container">
-      <nav class="breadcrumb" aria-label="Fil d’Ariane">
-        <a href="/fr/modules">Modules</a>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-        <span aria-current="page">Achats</span>
-      </nav>
-      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h2.5l2.6 12.6a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.77L21 8H6"/></svg>Achats</span>
-      <h1>De l’achat au paiement, <span class="grad">la paperasse déjà faite</span></h1>
-      <p class="hero-sub">De la demande au bon de commande, à la réception puis à la facture fournisseur — une seule chaîne, un seul catalogue et les approbations que votre finance réclame déjà.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="/fr/contact#demo">Demander une démo</a>
-        <a class="btn btn-secondary btn-lg" href="https://docs.caspianerp.com">Lire la documentation</a>
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+          <a href="/fr/modules">Modules</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          <span aria-current="page">Achats</span>
+        </nav>
+        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h2.5l2.6 12.6a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.77L21 8H6"/></svg>Achats</span>
+        <h1>De l’achat au paiement, <span class="grad">la paperasse déjà faite</span></h1>
+        <p class="hero-sub">De la demande au bon de commande, à la réception puis à la facture fournisseur — une seule chaîne, un seul catalogue et les approbations que votre finance réclame déjà.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="https://app.caspianerp.com/fr/demo">Essayer la démo</a>
+          <a class="btn btn-secondary btn-lg" href="/fr/pricing">Voir les tarifs</a>
+        </div>
+        <p class="hero-note">Neuf outils · Rapprochement à trois voies · Partage son catalogue avec Stocks et Production</p>
       </div>
-      <p class="hero-note">Neuf outils · Rapprochement à trois voies · Partage son catalogue avec Stocks et Production</p>
+      <div class="hero-visual" role="img" aria-label="Achats: Des demandes avec un vrai circuit d’approbation, Des commandes suivies jusqu’à la réception, Réceptions et rapprochement à trois voies, Fournisseurs, contrats et fiches de performance">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h2.5l2.6 12.6a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.77L21 8H6"/></svg>Achats<span class="badge badge-emerald">Dans toutes les offres</span></div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm t-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="4" width="10" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M10 10h4M10 14h4"/></svg></span><div><b>Des demandes avec un vrai circuit d’approbation</b><small>Ouverte par le service qui a besoin de l’article</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span><div><b>Des commandes suivies jusqu’à la réception</b><small>Émise à un fournisseur du registre, avec les conditions convenues</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v9"/></svg></span><div><b>Réceptions et rapprochement à trois voies</b><small>Des réceptions enregistrées à l’entrepôt, sur la commande</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 0 0 1.4 0l3.6-3.6"/><path d="M3 11 8 6l4 4 3-3 6 6-4 4-3-3-4 4z"/></svg></span><div><b>Fournisseurs, contrats et fiches de performance</b><small>Un registre fournisseurs avec contacts, conditions et documents</small></div></div>
+            </div>
+          </div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><div>Relié à<small><span>Stocks</span> · <span>Finance</span> · <span>Ressources humaines</span></small></div></div>
+        </div>
+      </div>
     </div>
   </section>
   <div class="container mock-wrap">
-    <p class="small muted text-center">Vue produit illustrative avec des données d’exemple. <a href="/fr/contact#demo">Demander une présentation en direct</a>.</p>
+    <p class="small muted text-center">Vue produit illustrative avec des données d’exemple. <a href="https://app.caspianerp.com/fr/demo">Essayez la démo en direct</a>.</p>
     <div class="mock reveal" role="img" aria-label="Caspian ERP Achats affichant les commandes ouvertes, les demandes en attente d’approbation, la performance fournisseurs et le rapprochement de factures">
       <div class="mock-bar" aria-hidden="true">
         <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
@@ -556,14 +568,14 @@
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Une question ? Envie d’une visite guidée ?</p>
+        <p class="footer-kicker">Voyez par vous-même</p>
         <h2>Un seul système pour toute l’exploitation.</h2>
       </div>
       <div>
-        <p>Dites-nous comment fonctionne votre exploitation. Nous explorons les flux de travail pertinents, examinons vos données et convenons des prochaines étapes avec notre équipe.</p>
+        <p>Ouvrez l’entreprise de démonstration et explorez chaque module avec des données d’exemple — sans appel commercial. Envie de parler à quelqu’un ? <a href="/fr/contact">Contactez-nous</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/fr/contact#demo">Demander une démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Lire la documentation</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/fr/demo">Essayer la démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/fr/pricing">Voir les tarifs</a>
         </div>
       </div>
     </div>
@@ -599,15 +611,14 @@
         <ul>
           <li><a href="/fr/about">À propos</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/fr/contact">Contact</a></li>
-          <li><a href="/fr/contact#demo">Demander une démo</a></li>
+          <li><a href="/fr/contact">Contactez-nous</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Commencer</h4>
         <ul>
           <li><a href="https://app.caspianerp.com/fr/welcome">Se connecter</a></li>
-          <li><a href="/fr/contact#demo">Demander une démo</a></li>
+          <li><a href="https://app.caspianerp.com/fr/demo">Essayer la démo</a></li>
           <li><a href="https://docs.caspianerp.com">Documentation</a></li>
           <li><a href="https://admin.caspianerp.com">Portail d’administration</a></li>
           <li><a href="/fr/pricing#faq">Questions de tarifs</a></li>
@@ -624,6 +635,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 </body>
 </html>

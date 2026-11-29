@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" aria-current="page" href="/modules">Modules</a></li>
         <li><a class="nav-link" href="/industries">Industries</a></li>
-        <li><a class="nav-link" href="/security">Security</a></li>
         <li><a class="nav-link" href="/pricing">Pricing</a></li>
-        <li><a class="nav-link" href="/about">About</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com">Sign in</a>
-        <a class="btn btn-primary btn-sm" href="/contact#demo">Request a demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/demo">Try the demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-text-open="Open menu" data-text-close="Close menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" aria-current="page" href="/modules">Modules</a>
     <a class="nav-link" href="/industries">Industries</a>
-    <a class="nav-link" href="/security">Security</a>
     <a class="nav-link" href="/pricing">Pricing</a>
-    <a class="nav-link" href="/about">About</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Documentation</a>
     <a class="nav-link" href="/contact">Contact</a>
     <!--i18n:switcher-mobile-->
@@ -96,31 +92,47 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com">Sign in</a>
-      <a class="btn btn-primary" href="/contact#demo">Request a demo</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/demo">Try the demo</a>
     </div>
   </div>
 </header>
 <main id="main">
 
   <section class="hero">
-    <div class="container">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/modules">Modules</a>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-        <span aria-current="page">Logistics</span>
-      </nav>
-      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V6h11v10"/><path d="M14 9h4l3 3.5V16h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Logistics &amp; Fleet</span>
-      <h1>Getting people and material <span class="grad">to site, under control</span></h1>
-      <p class="hero-sub">Journey management, a vehicle register and the transfers that move material between locations — because in field operations the drive to site is one of the highest-risk activities of the day.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="/contact#demo">Request a demo</a>
-        <a class="btn btn-secondary btn-lg" href="https://docs.caspianerp.com">Read the docs</a>
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/modules">Modules</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          <span aria-current="page">Logistics</span>
+        </nav>
+        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V6h11v10"/><path d="M14 9h4l3 3.5V16h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Logistics &amp; Fleet</span>
+        <h1>Getting people and material <span class="grad">to site, under control</span></h1>
+        <p class="hero-sub">Journey management, a vehicle register and the transfers that move material between locations — because in field operations the drive to site is one of the highest-risk activities of the day.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="https://app.caspianerp.com/demo">Try the demo</a>
+          <a class="btn btn-secondary btn-lg" href="/pricing">See pricing</a>
+        </div>
+        <p class="hero-note">Vehicles and journeys · Works with Inventory transfers and HSEQ journey risk</p>
       </div>
-      <p class="hero-note">Vehicles and journeys · Works with Inventory transfers and HSEQ journey risk</p>
+      <div class="hero-visual" role="img" aria-label="Logistics &amp; Fleet: Journey management with real check-ins, A vehicle register that holds the documents, Drivers checked like any other competence, Material movement between sites">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V6h11v10"/><path d="M14 9h4l3 3.5V16h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Logistics &amp; Fleet<span class="badge badge-emerald">In every plan</span></div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm t-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h6a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6"/></svg></span><div><b>Journey management with real check-ins</b><small>Journey plans with route, purpose, driver and passengers</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V6h11v10"/><path d="M14 9h4l3 3.5V16h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><div><b>A vehicle register that holds the documents</b><small>Vehicles with registration, type and assigned driver</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg></span><div><b>Drivers checked like any other competence</b><small>Driver authorisation held on the personnel file</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v9"/></svg></span><div><b>Material movement between sites</b><small>Transfer raised, dispatched and received</small></div></div>
+            </div>
+          </div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><div>Connected to<small><span>Maintenance</span> · <span>HSEQ</span> · <span>Inventory</span></small></div></div>
+        </div>
+      </div>
     </div>
   </section>
   <div class="container mock-wrap">
-    <p class="small muted text-center">Illustrative product view with sample data. <a href="/contact#demo">Request a live walkthrough</a>.</p>
+    <p class="small muted text-center">Illustrative product view with sample data. <a href="https://app.caspianerp.com/demo">Try the live demo</a>.</p>
     <div class="mock reveal" role="img" aria-label="Caspian ERP Logistics showing active journeys, vehicle document expiry, transfers in transit and check-in status">
       <div class="mock-bar" aria-hidden="true">
         <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
@@ -485,14 +497,14 @@
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Got a question? Want a walkthrough?</p>
+        <p class="footer-kicker">See it for yourself</p>
         <h2>One system for the whole operation.</h2>
       </div>
       <div>
-        <p>Tell us how your operation runs. Explore the relevant workflows, review your data and agree the next steps with our team.</p>
+        <p>Open the demo company and explore every module with sample data — no sales call needed. Want to talk to someone? <a href="/contact">Contact us</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/contact#demo">Request a demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Read the docs</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/demo">Try the demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/pricing">See pricing</a>
         </div>
       </div>
     </div>
@@ -528,15 +540,14 @@
         <ul>
           <li><a href="/about">About</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/contact#demo">Request a demo</a></li>
+          <li><a href="/contact">Contact us</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Get started</h4>
         <ul>
           <li><a href="https://app.caspianerp.com">Sign in</a></li>
-          <li><a href="/contact#demo">Request a demo</a></li>
+          <li><a href="https://app.caspianerp.com/demo">Try the demo</a></li>
           <li><a href="https://docs.caspianerp.com">Documentation</a></li>
           <li><a href="https://admin.caspianerp.com">Admin portal</a></li>
           <li><a href="/pricing#faq">Pricing questions</a></li>
@@ -553,6 +564,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 </body>
 </html>

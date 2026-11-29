@@ -652,6 +652,89 @@ button { font: inherit; cursor: pointer; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* Split hero — every inner page with a hero pairs its copy with a product
+   visual on the right, so no hero ends in an empty half. The visual is a
+   `.collage` (panel + floating badge + floating note) built from the parts
+   below; it is `role="img"` with a label, its interior `aria-hidden`, and it
+   carries a "sample data" caption. Below 980px it drops under the copy. */
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+.hero-split .hero-copy { min-width: 0; }
+.hero-visual { position: relative; min-width: 0; }
+.hero-visual .collage { padding-bottom: 34px; }
+.hero-visual .collage .panel-body { padding-bottom: 44px; }
+.hero-visual .collage-badge { right: -8px; top: -26px; }
+.hero-visual-cap { margin-top: 12px; font-size: .75rem; color: var(--slate-500); text-align: end; }
+@media (max-width: 980px) {
+  .hero-split { grid-template-columns: minmax(0, 1fr); }
+  .hero-visual { max-width: 580px; margin-top: 8px; }
+}
+
+/* Rows inside a hero visual's panel: icon, two lines, a status badge. */
+.hv-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 2px;
+  border-top: 1px solid var(--slate-100);
+  font-size: .8125rem;
+  color: var(--slate-600);
+}
+.hv-row:first-child { border-top: 0; padding-top: 2px; }
+.hv-row > div { flex: 1; min-width: 0; }
+.hv-row b { display: block; font-weight: 600; color: var(--slate-800); line-height: 1.3; }
+.hv-row small { display: block; margin-top: 2px; font-size: .75rem; color: var(--slate-500); }
+.hv-row .badge { flex: none; }
+
+/* A grid of small "screens" — module or industry tiles with skeleton lines. */
+.hv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.hv-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--white);
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--slate-800);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.hv-tile .icon-tile { width: 30px; height: 30px; border-radius: 9px; }
+.hv-tile .icon-tile svg { width: 15px; height: 15px; }
+.hv-bars { display: grid; gap: 5px; margin-top: auto; }
+.hv-bars i { display: block; height: 5px; border-radius: 3px; background: var(--slate-100); }
+.hv-bars i:nth-child(2) { width: 72%; }
+.hv-bars i:nth-child(3) { width: 46%; }
+@media (max-width: 560px) {
+  .hv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .hv-tile { flex-direction: row; align-items: center; gap: 8px; padding: 8px; font-size: .75rem; }
+  .hv-bars { display: none; }
+}
+
+/* An email being written — the contact page's visual. */
+.hv-field {
+  display: flex;
+  gap: 12px;
+  padding: 9px 2px;
+  border-bottom: 1px solid var(--slate-100);
+  font-size: .8125rem;
+  color: var(--slate-800);
+  font-weight: 600;
+}
+.hv-field span { min-width: 64px; font-weight: 500; color: var(--slate-500); }
+.hv-lines { display: grid; gap: 9px; padding: 16px 2px 4px; }
+.hv-lines i { display: block; height: 8px; border-radius: 4px; background: var(--slate-100); }
+.hv-lines i:nth-child(2) { width: 92%; }
+.hv-lines i:nth-child(3) { width: 80%; }
+.hv-lines i:nth-child(4) { width: 55%; }
+
 /* Bento — the collage of true numbers next to the headline */
 .bento {
   display: grid;
@@ -1644,6 +1727,8 @@ button { font: inherit; cursor: pointer; }
   max-width: 12ch;
 }
 .footer-hero p { color: #a3a7b5; max-width: 420px; }
+.footer-hero p a { color: #c7d2fe; text-decoration: underline; text-underline-offset: 3px; }
+.footer-hero p a:hover { color: #fff; }
 .footer-hero .footer-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 @media (max-width: 860px) { .footer-hero { grid-template-columns: minmax(0, 1fr); align-items: start; } }
 
@@ -1771,8 +1856,9 @@ button { font: inherit; cursor: pointer; }
 
 /* Hero entrance — pure CSS, so it runs with JavaScript disabled. On the home
    page the frame stays put and its copy column rises instead. */
-.hero .container > :not(.hero-frame),
+.hero .container:not(.hero-split) > :not(.hero-frame),
 .hero-copy > * { animation: caspian-rise .62s cubic-bezier(.22, 1, .36, 1) both; }
+.hero .hero-visual { animation: caspian-rise .7s cubic-bezier(.22, 1, .36, 1) .2s both; }
 .hero .breadcrumb { animation-delay: .02s; }
 .hero .eyebrow    { animation-delay: .07s; }
 .hero h1          { animation-delay: .13s; }

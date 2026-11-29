@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" href="/modules">Modules</a></li>
         <li><a class="nav-link" href="/industries">Industries</a></li>
-        <li><a class="nav-link" href="/security">Security</a></li>
         <li><a class="nav-link" aria-current="page" href="/pricing">Pricing</a></li>
-        <li><a class="nav-link" href="/about">About</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com">Sign in</a>
-        <a class="btn btn-primary btn-sm" href="/contact#demo">Request a demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/demo">Try the demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-text-open="Open menu" data-text-close="Close menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" href="/modules">Modules</a>
     <a class="nav-link" href="/industries">Industries</a>
-    <a class="nav-link" href="/security">Security</a>
     <a class="nav-link" aria-current="page" href="/pricing">Pricing</a>
-    <a class="nav-link" href="/about">About</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Documentation</a>
     <a class="nav-link" href="/contact">Contact</a>
     <!--i18n:switcher-mobile-->
@@ -96,17 +92,37 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com">Sign in</a>
-      <a class="btn btn-primary" href="/contact#demo">Request a demo</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/demo">Try the demo</a>
     </div>
   </div>
 </header>
 <main id="main">
-<section class="hero"><div class="container">
-<span class="eyebrow">Pricing</span>
-<h1>One price per user.<br><span class="grad">Every module included.</span></h1>
-<p class="hero-sub">Try the demo company for free, pay per active user when you are ready, or talk to us about terms for a large organization.</p>
-<div class="hero-cta"><a class="btn btn-primary btn-lg" href="https://app.caspianerp.com">Try the demo</a><a class="btn btn-secondary btn-lg" href="/contact?interest=pricing#demo">Talk to us</a></div>
-</div></section>
+<section class="hero">
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <span class="eyebrow">Pricing</span>
+        <h1>One price per user.<br><span class="grad">Every module included.</span></h1>
+        <p class="hero-sub">Try the demo company for free, pay per active user when you are ready, or talk to us about terms for a large organization.</p>
+        <div class="hero-cta"><a class="btn btn-primary btn-lg" href="https://app.caspianerp.com/demo">Try the demo</a><a class="btn btn-secondary btn-lg" href="/contact?interest=pricing#message">Talk to us</a></div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Who counts as a user: people who can sign in are counted; records without a sign-in and suspended members are not">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Active users</div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><b>Site Supervisor</b><small>Can sign in</small></div><span class="badge badge-indigo">Counted</span></div>
+              <div class="hv-row"><span class="icon-tile sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><b>Warehouse Controller</b><small>Can sign in</small></div><span class="badge badge-indigo">Counted</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-slate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><b>Contractor on the personnel register</b><small>No sign-in</small></div><span class="badge badge-emerald">Not counted</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 8 5 5M22 8l-5 5"/></svg></span><div><b>Suspended member</b><small>Access ended</small></div><span class="badge badge-emerald">Not counted</span></div>
+            </div>
+          </div>
+          <div class="collage-badge"><b>1</b><span>price per active user</span></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Every module included<small>VAT added on top</small></div></div>
+        </div>
+        <p class="hero-visual-cap" aria-hidden="true">Illustrative view with sample data.</p>
+      </div>
+    </div>
+  </section>
 <section class="section section-soft"><div class="container">
 <div class="price-grid">
 <article class="card price-card">
@@ -115,10 +131,10 @@
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Every module, with sample records to explore</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Add your own test records as you look around</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>No sign-up: choose <strong>Try the demo</strong> on the sign-in page</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Choose <strong>Try the demo</strong> and enter a few details to open it</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Shared with other visitors, so never enter real or personal data</li>
 </ul>
-<a class="btn btn-secondary" href="https://app.caspianerp.com">Try the demo</a>
+<a class="btn btn-secondary" href="https://app.caspianerp.com/demo">Try the demo</a>
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Paid</p><p class="price-desc">Your own workspace, for your whole team.</p></div>
@@ -129,7 +145,7 @@
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Records for people without a sign-in cost nothing</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>VAT added at your country’s rate</li>
 </ul>
-<a class="btn btn-primary" href="/contact?interest=pricing#demo">Get started</a>
+<a class="btn btn-primary" href="/contact?interest=pricing#message">Get started</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Enterprise</p><p class="price-desc">For large organizations and multi-site operations.</p></div>
@@ -139,7 +155,7 @@
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Onboarding planned around your rollout</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Approvals and settings configured to how you work</li>
 </ul>
-<a class="btn btn-secondary" href="/contact?interest=pricing#demo">Talk to us</a>
+<a class="btn btn-secondary" href="/contact?interest=pricing#message">Talk to us</a>
 </article>
 </div></div></section>
 <section class="section" id="faq"><div class="container split" style="align-items:start">
@@ -148,23 +164,23 @@
 <details><summary>Who counts as a user?</summary><div class="faq-body">Anyone who can sign in to your workspace. People you keep records for without giving them a sign-in, such as contractors on your personnel register, do not count, and someone you suspend or offboard stops counting.</div></details>
 <details><summary>Is every module included?</summary><div class="faq-body">Yes. The price per user covers every module, and there are no add-ons to buy. <a href="/modules">See the modules</a>.</div></details>
 <details><summary>Is VAT included?</summary><div class="faq-body">No. VAT is added at the rate that applies in your country.</div></details>
-<details><summary>Can we try it first?</summary><div class="faq-body">Yes. Choose <strong>Try the demo</strong> on the sign-in page to open a sample company with no sign-up. It is shared with other visitors, so never enter real or personal data. For a walkthrough, <a href="/contact#demo">request a demo</a>.</div></details>
+<details><summary>Can we try it first?</summary><div class="faq-body">Yes. Choose <a href="https://app.caspianerp.com/demo">Try the demo</a>, tell us a little about your company, and a sample company opens straight away. It is shared with other visitors, so never enter real or personal data in it. Want to talk to someone? <a href="/contact">Contact us</a>.</div></details>
 <details><summary>What about migration and onboarding?</summary><div class="faq-body">Tell us what systems and spreadsheets you use today. Migration, configuration, training and support are discussed with you before you start.</div></details>
-<details><summary>When is Enterprise the right choice?</summary><div class="faq-body">When you need terms agreed with your organization, for example for a large number of users or several sites. <a href="/contact?interest=pricing#demo">Talk to us</a>.</div></details>
+<details><summary>When is Enterprise the right choice?</summary><div class="faq-body">When you need terms agreed with your organization, for example for a large number of users or several sites. <a href="/contact?interest=pricing#message">Talk to us</a>.</div></details>
 </div></div></section>
 </main>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Got a question? Want a walkthrough?</p>
+        <p class="footer-kicker">See it for yourself</p>
         <h2>One system for the whole operation.</h2>
       </div>
       <div>
-        <p>Tell us how your operation runs. Explore the relevant workflows, review your data and agree the next steps with our team.</p>
+        <p>Open the demo company and explore every module with sample data — no sales call needed. Want to talk to someone? <a href="/contact">Contact us</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/contact#demo">Request a demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Read the docs</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/demo">Try the demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/pricing">See pricing</a>
         </div>
       </div>
     </div>
@@ -200,15 +216,14 @@
         <ul>
           <li><a href="/about">About</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/contact#demo">Request a demo</a></li>
+          <li><a href="/contact">Contact us</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Get started</h4>
         <ul>
           <li><a href="https://app.caspianerp.com">Sign in</a></li>
-          <li><a href="/contact#demo">Request a demo</a></li>
+          <li><a href="https://app.caspianerp.com/demo">Try the demo</a></li>
           <li><a href="https://docs.caspianerp.com">Documentation</a></li>
           <li><a href="https://admin.caspianerp.com">Admin portal</a></li>
           <li><a href="/pricing#faq">Pricing questions</a></li>
@@ -225,7 +240,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 <script src="/assets/js/pricing.js?v=20260926" defer></script>
 </body>
 </html>

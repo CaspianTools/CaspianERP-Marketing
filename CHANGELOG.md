@@ -5,6 +5,31 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 ## [Unreleased]
 
 ### Changed
+- **"Try the demo" replaces every "Request a demo"; no more demo requests** (owner, 2026-11-29).
+  Visitors open the demo themselves through the app's own flow, which asks for their details.
+  - Header button, drawer, home hero, the "How it works" button, every module page, Industries,
+    Modules and the footer now say **Try the demo** and link to `https://app.caspianerp.com/demo`
+    (localized to `/<lang>/demo` on translated pages). `/pricing`'s demo buttons now go straight
+    to the demo flow instead of the sign-in page, and its copy no longer says "no sign-up".
+  - The module-page mock caption reads "Try the live demo" instead of "Request a live walkthrough".
+  - `/contact` is a plain contact page: the form is "Send us a question", the "A product demo"
+    option is gone, the anchor is `#message` (was `#demo`) and its "Prefer to look first?" card
+    opens the demo. `site.js` no longer preselects a demo enquiry. The footer keeps one small
+    **Contact us** link for people who want to talk to someone.
+- **No "Read the docs" buttons on public pages** — the docs are customer-only, so visitors hit a
+  login wall. Module pages, Industries and Modules show **See pricing** instead, and so does the
+  footer's second button. The footer's Documentation link and the drawer entry stay for customers.
+- **Security and About left the header**, desktop and drawer alike; they are in the footer only.
+- **Every hero has a visual on its right** — a new `.hero-split` + `.hero-visual` collage:
+  an audit log on `/security`, the shared records on `/about`, the six industries on
+  `/industries`, the module grid on `/modules`, who counts as a user on `/pricing`, an email being
+  written on `/contact`, a missed journey check-in on `/404`, and on each of the twelve module
+  pages its four main capabilities and the three modules it connects to. Legal pages have no hero
+  and are unchanged.
+- **No two dark sections touch.** `/modules` ended with a dark "eleven products in a bundle"
+  section straight into the dark footer; it is now a cream section with ordinary cards.
+- `site.css` / `site.js` → `?v=20261129` on every page; sitemap `LASTMOD` 2026-11-29; 77 new
+  strings translated into all six languages and 26 retired ones removed.
 - **Owner actions are GitHub issues on CaspianERP-App in the standard layout, each linking the
   session that asked** (owner, 2026-11-20). `CLAUDE.md` no longer sends owner items to the archived
   `TODO.md`: `[YOU]` / `[YOU · DECIDE]` / `[CLAUDE]` titles with `repo:marketing`, steps first,

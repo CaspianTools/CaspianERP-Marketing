@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" href="/fr/modules">Modules</a></li>
         <li><a class="nav-link" href="/fr/industries">Secteurs</a></li>
-        <li><a class="nav-link" aria-current="page" href="/fr/security">Sécurité</a></li>
         <li><a class="nav-link" href="/fr/pricing">Tarifs</a></li>
-        <li><a class="nav-link" href="/fr/about">À propos</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com/fr/welcome">Se connecter</a>
-        <a class="btn btn-primary btn-sm" href="/fr/contact#demo">Demander une démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/fr/demo">Essayer la démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu" data-text-open="Ouvrir le menu" data-text-close="Fermer le menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" href="/fr/modules">Modules</a>
     <a class="nav-link" href="/fr/industries">Secteurs</a>
-    <a class="nav-link" aria-current="page" href="/fr/security">Sécurité</a>
     <a class="nav-link" href="/fr/pricing">Tarifs</a>
-    <a class="nav-link" href="/fr/about">À propos</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Documentation</a>
     <a class="nav-link" href="/fr/contact">Contact</a>
     <!--i18n:switcher-mobile-->
@@ -96,22 +92,40 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com/fr/welcome">Se connecter</a>
-      <a class="btn btn-primary" href="/fr/contact#demo">Demander une démo</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/fr/demo">Essayer la démo</a>
     </div>
   </div>
 </header>
 <main id="main">
 
   <section class="hero">
-    <div class="container">
-      <span class="eyebrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-        Sécurité et contrôle d’accès
-      </span>
-      <h1>Des autorisations appliquées <span class="grad">dans la base de données</span></h1>
-      <p class="hero-sub">
-        Un ERP contient vos incidents, vos dossiers médicaux, vos salaires et vos contrats. Masquer un élément de menu n’est pas du contrôle d’accès : dans Caspian ERP, chaque lecture et écriture est donc vérifiée côté serveur au regard des autorisations que vous avez accordées.
-      </p>
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          Sécurité et contrôle d’accès
+        </span>
+        <h1>Des autorisations appliquées <span class="grad">dans la base de données</span></h1>
+        <p class="hero-sub">
+          Un ERP contient vos incidents, vos dossiers médicaux, vos salaires et vos contrats. Masquer un élément de menu n’est pas du contrôle d’accès : dans Caspian ERP, chaque lecture et écriture est donc vérifiée côté serveur au regard des autorisations que vous avez accordées.
+        </p>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Journal d’audit montrant une invitation acceptée, une permission accordée, un rôle modifié et un membre suspendu">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Journal d’audit</div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm t-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg></span><div><b>Invitation acceptée</b><small>E-mail vérifié · R. Hasanov</small></div><span class="badge badge-emerald">Membre</span></div>
+              <div class="hv-row"><span class="icon-tile sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg></span><div><b>Permission accordée</b><small>Permis de travail · Modifier</small></div><span class="badge badge-indigo">Rôle</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><b>Rôle modifié</b><small>Chef de chantier · par L. Novruzova</small></div><span class="badge badge-violet">Rôle</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 8 5 5M22 8l-5 5"/></svg></span><div><b>Membre suspendu</b><small>Accès coupé immédiatement</small></div><span class="badge badge-rose">Membre</span></div>
+            </div>
+          </div>
+          <div class="collage-badge"><b>4</b><span>vérifications à chaque opération</span></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div>Vérifié sur le serveur<small>Lire · Créer · Modifier · Supprimer</small></div></div>
+        </div>
+        <p class="hero-visual-cap" aria-hidden="true">Vue illustrative avec des données d’exemple.</p>
+      </div>
     </div>
   </section>
 
@@ -258,14 +272,14 @@
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Une question ? Envie d’une visite guidée ?</p>
+        <p class="footer-kicker">Voyez par vous-même</p>
         <h2>Un seul système pour toute l’exploitation.</h2>
       </div>
       <div>
-        <p>Dites-nous comment fonctionne votre exploitation. Nous explorons les flux de travail pertinents, examinons vos données et convenons des prochaines étapes avec notre équipe.</p>
+        <p>Ouvrez l’entreprise de démonstration et explorez chaque module avec des données d’exemple — sans appel commercial. Envie de parler à quelqu’un ? <a href="/fr/contact">Contactez-nous</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/fr/contact#demo">Demander une démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Lire la documentation</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/fr/demo">Essayer la démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/fr/pricing">Voir les tarifs</a>
         </div>
       </div>
     </div>
@@ -301,15 +315,14 @@
         <ul>
           <li><a href="/fr/about">À propos</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/fr/contact">Contact</a></li>
-          <li><a href="/fr/contact#demo">Demander une démo</a></li>
+          <li><a href="/fr/contact">Contactez-nous</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Commencer</h4>
         <ul>
           <li><a href="https://app.caspianerp.com/fr/welcome">Se connecter</a></li>
-          <li><a href="/fr/contact#demo">Demander une démo</a></li>
+          <li><a href="https://app.caspianerp.com/fr/demo">Essayer la démo</a></li>
           <li><a href="https://docs.caspianerp.com">Documentation</a></li>
           <li><a href="https://admin.caspianerp.com">Portail d’administration</a></li>
           <li><a href="/fr/pricing#faq">Questions de tarifs</a></li>
@@ -326,6 +339,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 </body>
 </html>
