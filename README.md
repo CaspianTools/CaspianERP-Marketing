@@ -6,8 +6,10 @@ deployed to **Firebase Hosting** in the **`caspianos`** Firebase project.
 This repository is *only* the marketing site. The Caspian ERP application lives in
 [CaspianTools/CaspianOS-App](https://github.com/CaspianTools/CaspianOS-App) and is deployed
 separately to `app.caspianerp.com` — different repo, different Firebase project, no shared code.
-Product entry calls to action link to `https://app.caspianerp.com`; demo and sales
-enquiries link to `/contact#demo`. On a localized page those app links carry the visitor's
+Product entry calls to action link to `https://app.caspianerp.com`; every **Try the demo** links
+to the app's demo flow at `https://app.caspianerp.com/demo` (it asks for the visitor's details, then
+opens the shared demo company). There are no demo requests any more (owner, 2026-11-29); `/contact`
+is for people who want to talk to someone. On a localized page those app links carry the visitor's
 language across — `/de/…` links to `https://app.caspianerp.com/de/welcome` — because the
 application reads a `/{lang}/` prefix from its own URL and redirects a bare URL to `/en/…`.
 
@@ -35,7 +37,7 @@ in `future.md`.
 
 **Contact and location:** There is no physical office yet. Do not publish real phone numbers,
 invent placeholder phone numbers, add `tel:` links, or ask visitors to call or visit an office.
-Use email and the contact/demo journey. Existing Bursa references must not be presented as
+Use email, the contact page and the self-service demo. Existing Bursa references must not be presented as
 an office or a verified registered address; confirm entity details separately before updating
 legal identity information.
 
@@ -78,7 +80,7 @@ applies redirects before it serves files, so never give a page a path of that sh
 │   ├── security.html       Security & access control
 │   ├── pricing.html        The three tiers (live price) and FAQ
 │   ├── about.html          Company
-│   ├── contact.html        Contact + book a demo (#demo)
+│   ├── contact.html        Contact us: email composer (#message); demos are self-service in the app
 │   ├── privacy.html        Privacy policy
 │   ├── terms.html          Terms of service
 │   ├── 404.html            Not-found page

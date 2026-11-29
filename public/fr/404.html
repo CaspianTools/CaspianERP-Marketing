@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -46,9 +46,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" href="/fr/modules">Modules</a></li>
         <li><a class="nav-link" href="/fr/industries">Secteurs</a></li>
-        <li><a class="nav-link" href="/fr/security">Sécurité</a></li>
         <li><a class="nav-link" href="/fr/pricing">Tarifs</a></li>
-        <li><a class="nav-link" href="/fr/about">À propos</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -66,7 +64,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com/fr/welcome">Se connecter</a>
-        <a class="btn btn-primary btn-sm" href="/fr/contact#demo">Demander une démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/fr/demo">Essayer la démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu" data-text-open="Ouvrir le menu" data-text-close="Fermer le menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -76,9 +74,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" href="/fr/modules">Modules</a>
     <a class="nav-link" href="/fr/industries">Secteurs</a>
-    <a class="nav-link" href="/fr/security">Sécurité</a>
     <a class="nav-link" href="/fr/pricing">Tarifs</a>
-    <a class="nav-link" href="/fr/about">À propos</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Documentation</a>
     <a class="nav-link" href="/fr/contact">Contact</a>
     <!--i18n:switcher-mobile-->
@@ -97,21 +93,36 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com/fr/welcome">Se connecter</a>
-      <a class="btn btn-primary" href="/fr/contact#demo">Demander une démo</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/fr/demo">Essayer la démo</a>
     </div>
   </div>
 </header>
 <main id="main">
   <section class="hero" style="padding-block:clamp(70px,9vw,140px)">
-    <div class="container">
-      <span class="eyebrow">Erreur 404</span>
-      <h1>Cette page est partie <span class="grad">en voyage imprévu</span></h1>
-      <p class="hero-sub">L’adresse que vous avez suivie n’existe pas sur caspianerp.com. La page a peut-être été déplacée, ou le lien est périmé.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="/fr">Retour à l’accueil</a>
-        <a class="btn btn-secondary btn-lg" href="/fr/modules">Parcourir les modules</a>
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <span class="eyebrow">Erreur 404</span>
+        <h1>Cette page est partie <span class="grad">en voyage imprévu</span></h1>
+        <p class="hero-sub">L’adresse que vous avez suivie n’existe pas sur caspianerp.com. La page a peut-être été déplacée, ou le lien est périmé.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="/fr">Retour à l’accueil</a>
+          <a class="btn btn-secondary btn-lg" href="/fr/modules">Parcourir les modules</a>
+        </div>
+        <p class="hero-note">Vous cherchez votre organisation ? Connectez-vous sur <a href="https://app.caspianerp.com/fr/welcome">app.caspianerp.com</a></p>
       </div>
-      <p class="hero-note">Vous cherchez votre organisation ? Connectez-vous sur <a href="https://app.caspianerp.com/fr/welcome">app.caspianerp.com</a></p>
+      <div class="hero-visual" role="img" aria-label="Un trajet avec un pointage manqué sur cette page">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Trajet<span class="badge badge-rose">Pointage manqué</span></div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm t-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><b>caspianerp.com</b><small>Pointé</small></div><span class="badge badge-emerald">À l’heure</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><b>Le lien que vous avez suivi</b><small>Pointé</small></div><span class="badge badge-emerald">À l’heure</span></div>
+              <div class="hv-row"><span class="icon-tile sm t-rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span><div><b>Cette page</b><small>Aucun pointage</small></div><span class="badge badge-rose">Manqué</span></div>
+            </div>
+          </div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div>Retour sur l’itinéraire<small>Accueil · Modules · Tarifs</small></div></div>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -119,14 +130,14 @@
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Une question ? Envie d’une visite guidée ?</p>
+        <p class="footer-kicker">Voyez par vous-même</p>
         <h2>Un seul système pour toute l’exploitation.</h2>
       </div>
       <div>
-        <p>Dites-nous comment fonctionne votre exploitation. Nous explorons les flux de travail pertinents, examinons vos données et convenons des prochaines étapes avec notre équipe.</p>
+        <p>Ouvrez l’entreprise de démonstration et explorez chaque module avec des données d’exemple — sans appel commercial. Envie de parler à quelqu’un ? <a href="/fr/contact">Contactez-nous</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/fr/contact#demo">Demander une démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Lire la documentation</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/fr/demo">Essayer la démo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/fr/pricing">Voir les tarifs</a>
         </div>
       </div>
     </div>
@@ -162,15 +173,14 @@
         <ul>
           <li><a href="/fr/about">À propos</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/fr/contact">Contact</a></li>
-          <li><a href="/fr/contact#demo">Demander une démo</a></li>
+          <li><a href="/fr/contact">Contactez-nous</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Commencer</h4>
         <ul>
           <li><a href="https://app.caspianerp.com/fr/welcome">Se connecter</a></li>
-          <li><a href="/fr/contact#demo">Demander une démo</a></li>
+          <li><a href="https://app.caspianerp.com/fr/demo">Essayer la démo</a></li>
           <li><a href="https://docs.caspianerp.com">Documentation</a></li>
           <li><a href="https://admin.caspianerp.com">Portail d’administration</a></li>
           <li><a href="/fr/pricing#faq">Questions de tarifs</a></li>
@@ -187,6 +197,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 </body>
 </html>

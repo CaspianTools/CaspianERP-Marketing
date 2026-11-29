@@ -136,6 +136,7 @@
       "/industries a",
       "/industries h4",
       "/modules a",
+      "/modules div",
       "/modules h4",
       "/modules/administration a",
       "/modules/administration h4",
@@ -181,6 +182,7 @@
       "/about a",
       "/contact a",
       "/industries a",
+      "/industries div",
       "/industries span",
       "/modules a",
       "/modules/administration a",
@@ -197,35 +199,6 @@
       "/modules/procurement a",
       "/pricing a",
       "/privacy a",
-      "/security a",
-      "/terms a"
-    ]
-  },
-  {
-    "en": "Security",
-    "where": [
-      "/ a",
-      "/ span",
-      "/404 a",
-      "/about a",
-      "/contact a",
-      "/industries a",
-      "/modules a",
-      "/modules/administration a",
-      "/modules/business a",
-      "/modules/crm a",
-      "/modules/efficiency a",
-      "/modules/finance a",
-      "/modules/hr a",
-      "/modules/hseq a",
-      "/modules/inventory a",
-      "/modules/logistics a",
-      "/modules/maintenance a",
-      "/modules/manufacturing a",
-      "/modules/procurement a",
-      "/pricing a",
-      "/privacy a",
-      "/privacy h2",
       "/security a",
       "/terms a"
     ]
@@ -260,33 +233,6 @@
     ]
   },
   {
-    "en": "About",
-    "where": [
-      "/ a",
-      "/404 a",
-      "/about a",
-      "/contact a",
-      "/industries a",
-      "/modules a",
-      "/modules/administration a",
-      "/modules/business a",
-      "/modules/crm a",
-      "/modules/efficiency a",
-      "/modules/finance a",
-      "/modules/hr a",
-      "/modules/hseq a",
-      "/modules/inventory a",
-      "/modules/logistics a",
-      "/modules/maintenance a",
-      "/modules/manufacturing a",
-      "/modules/procurement a",
-      "/pricing a",
-      "/privacy a",
-      "/security a",
-      "/terms a"
-    ]
-  },
-  {
     "en": "Sign in",
     "where": [
       "/ a",
@@ -314,7 +260,7 @@
     ]
   },
   {
-    "en": "Request a demo",
+    "en": "Try the demo",
     "where": [
       "/ a",
       "/404 a",
@@ -335,6 +281,7 @@
       "/modules/manufacturing a",
       "/modules/procurement a",
       "/pricing a",
+      "/pricing strong",
       "/privacy a",
       "/security a",
       "/terms a"
@@ -522,7 +469,80 @@
     ]
   },
   {
-    "en": "Got a question? Want a walkthrough?",
+    "en": "A journey with a missed check-in at this page",
+    "where": [
+      "/404 @aria-label"
+    ]
+  },
+  {
+    "en": "Journey",
+    "where": [
+      "/404 div"
+    ]
+  },
+  {
+    "en": "Missed check-in",
+    "where": [
+      "/404 span"
+    ]
+  },
+  {
+    "en": "caspianerp.com",
+    "where": [
+      "/404 b",
+      "/privacy strong"
+    ]
+  },
+  {
+    "en": "Checked in",
+    "where": [
+      "/404 small"
+    ]
+  },
+  {
+    "en": "On time",
+    "where": [
+      "/404 span"
+    ]
+  },
+  {
+    "en": "The link you followed",
+    "where": [
+      "/404 b"
+    ]
+  },
+  {
+    "en": "This page",
+    "where": [
+      "/404 b"
+    ]
+  },
+  {
+    "en": "No check-in",
+    "where": [
+      "/404 small"
+    ]
+  },
+  {
+    "en": "Missed",
+    "where": [
+      "/404 span"
+    ]
+  },
+  {
+    "en": "Back on route",
+    "where": [
+      "/404 div"
+    ]
+  },
+  {
+    "en": "Home · Modules · Pricing",
+    "where": [
+      "/404 small"
+    ]
+  },
+  {
+    "en": "See it for yourself",
     "where": [
       "/ p",
       "/404 p",
@@ -576,7 +596,7 @@
     ]
   },
   {
-    "en": "Tell us how your operation runs. Explore the relevant workflows, review your data and agree the next steps with our team.",
+    "en": "Open the demo company and explore every module with sample data — no sales call needed. Want to talk to someone?",
     "where": [
       "/ p",
       "/404 p",
@@ -603,7 +623,34 @@
     ]
   },
   {
-    "en": "Read the docs",
+    "en": "Contact us",
+    "where": [
+      "/ a",
+      "/404 a",
+      "/about a",
+      "/contact a",
+      "/industries a",
+      "/modules a",
+      "/modules/administration a",
+      "/modules/business a",
+      "/modules/crm a",
+      "/modules/efficiency a",
+      "/modules/finance a",
+      "/modules/hr a",
+      "/modules/hseq a",
+      "/modules/inventory a",
+      "/modules/logistics a",
+      "/modules/maintenance a",
+      "/modules/manufacturing a",
+      "/modules/procurement a",
+      "/pricing a",
+      "/privacy a",
+      "/security a",
+      "/terms a"
+    ]
+  },
+  {
+    "en": "See pricing",
     "where": [
       "/ a",
       "/404 a",
@@ -719,23 +766,29 @@
       "/ td",
       "/404 a",
       "/about a",
+      "/about span",
       "/contact a",
       "/industries a",
       "/industries td",
       "/modules a",
       "/modules h3",
+      "/modules span",
       "/modules/administration a",
       "/modules/administration div",
+      "/modules/administration span",
       "/modules/business a",
       "/modules/business div",
+      "/modules/business span",
       "/modules/crm a",
       "/modules/crm div",
       "/modules/efficiency a",
       "/modules/efficiency div",
+      "/modules/efficiency span",
       "/modules/finance a",
       "/modules/finance div",
       "/modules/hr a",
       "/modules/hr div",
+      "/modules/hr span",
       "/modules/hseq a",
       "/modules/hseq div",
       "/modules/hseq span",
@@ -743,8 +796,10 @@
       "/modules/inventory div",
       "/modules/logistics a",
       "/modules/logistics div",
+      "/modules/logistics span",
       "/modules/maintenance a",
       "/modules/maintenance div",
+      "/modules/maintenance span",
       "/modules/manufacturing a",
       "/modules/manufacturing div",
       "/modules/procurement a",
@@ -763,11 +818,13 @@
       "/ li",
       "/404 a",
       "/about a",
+      "/about span",
       "/contact a",
       "/industries a",
       "/industries td",
       "/modules a",
       "/modules h3",
+      "/modules span",
       "/modules/administration a",
       "/modules/business a",
       "/modules/crm a",
@@ -777,11 +834,14 @@
       "/modules/hr div",
       "/modules/hr span",
       "/modules/hseq a",
+      "/modules/hseq span",
       "/modules/inventory a",
       "/modules/logistics a",
       "/modules/maintenance a",
+      "/modules/maintenance span",
       "/modules/manufacturing a",
       "/modules/procurement a",
+      "/modules/procurement span",
       "/pricing a",
       "/privacy a",
       "/security a",
@@ -797,19 +857,25 @@
       "/ span",
       "/404 a",
       "/about a",
+      "/about span",
       "/contact a",
       "/industries a",
       "/industries td",
       "/modules a",
       "/modules h3",
+      "/modules span",
       "/modules/administration a",
+      "/modules/administration span",
       "/modules/business a",
       "/modules/crm a",
       "/modules/efficiency a",
       "/modules/finance a",
+      "/modules/finance span",
       "/modules/hr a",
+      "/modules/hr span",
       "/modules/hseq a",
       "/modules/inventory a",
+      "/modules/inventory span",
       "/modules/logistics a",
       "/modules/maintenance a",
       "/modules/manufacturing a",
@@ -831,13 +897,16 @@
       "/ span",
       "/404 a",
       "/about a",
+      "/about span",
       "/contact a",
       "/industries a",
       "/modules a",
       "/modules h3",
+      "/modules span",
       "/modules/administration a",
       "/modules/business a",
       "/modules/crm a",
+      "/modules/crm span",
       "/modules/efficiency a",
       "/modules/finance a",
       "/modules/hr a",
@@ -846,9 +915,13 @@
       "/modules/inventory div",
       "/modules/inventory span",
       "/modules/logistics a",
+      "/modules/logistics span",
       "/modules/maintenance a",
+      "/modules/maintenance span",
       "/modules/manufacturing a",
+      "/modules/manufacturing span",
       "/modules/procurement a",
+      "/modules/procurement span",
       "/pricing a",
       "/privacy a",
       "/security a",
@@ -864,24 +937,32 @@
       "/ td",
       "/404 a",
       "/about a",
+      "/about span",
       "/contact a",
       "/industries a",
       "/industries td",
       "/modules a",
       "/modules h3",
+      "/modules span",
       "/modules/administration a",
       "/modules/business a",
       "/modules/crm a",
       "/modules/efficiency a",
+      "/modules/efficiency span",
       "/modules/finance a",
       "/modules/hr a",
+      "/modules/hr span",
       "/modules/hseq a",
+      "/modules/hseq span",
       "/modules/inventory a",
+      "/modules/inventory span",
       "/modules/logistics a",
+      "/modules/logistics span",
       "/modules/maintenance a",
       "/modules/maintenance div",
       "/modules/maintenance span",
       "/modules/manufacturing a",
+      "/modules/manufacturing span",
       "/modules/procurement a",
       "/pricing a",
       "/privacy a",
@@ -898,14 +979,19 @@
       "/ span",
       "/404 a",
       "/about a",
+      "/about span",
       "/contact a",
       "/contact option",
       "/industries a",
       "/modules a",
       "/modules h3",
+      "/modules span",
       "/modules/administration a",
+      "/modules/administration span",
       "/modules/business a",
+      "/modules/business span",
       "/modules/crm a",
+      "/modules/crm span",
       "/modules/efficiency a",
       "/modules/finance a",
       "/modules/finance div",
@@ -916,7 +1002,9 @@
       "/modules/logistics a",
       "/modules/maintenance a",
       "/modules/manufacturing a",
+      "/modules/manufacturing span",
       "/modules/procurement a",
+      "/modules/procurement span",
       "/pricing a",
       "/privacy a",
       "/security a",
@@ -950,6 +1038,33 @@
       "/privacy h4",
       "/security h4",
       "/terms h4"
+    ]
+  },
+  {
+    "en": "About",
+    "where": [
+      "/ a",
+      "/404 a",
+      "/about a",
+      "/contact a",
+      "/industries a",
+      "/modules a",
+      "/modules/administration a",
+      "/modules/business a",
+      "/modules/crm a",
+      "/modules/efficiency a",
+      "/modules/finance a",
+      "/modules/hr a",
+      "/modules/hseq a",
+      "/modules/inventory a",
+      "/modules/logistics a",
+      "/modules/maintenance a",
+      "/modules/manufacturing a",
+      "/modules/procurement a",
+      "/pricing a",
+      "/privacy a",
+      "/security a",
+      "/terms a"
     ]
   },
   {
@@ -1202,6 +1317,35 @@
     ]
   },
   {
+    "en": "Security",
+    "where": [
+      "/ a",
+      "/ span",
+      "/404 a",
+      "/about a",
+      "/contact a",
+      "/industries a",
+      "/modules a",
+      "/modules/administration a",
+      "/modules/business a",
+      "/modules/crm a",
+      "/modules/efficiency a",
+      "/modules/finance a",
+      "/modules/hr a",
+      "/modules/hseq a",
+      "/modules/inventory a",
+      "/modules/logistics a",
+      "/modules/maintenance a",
+      "/modules/manufacturing a",
+      "/modules/procurement a",
+      "/pricing a",
+      "/privacy a",
+      "/privacy h2",
+      "/security a",
+      "/terms a"
+    ]
+  },
+  {
     "en": "About CaspianTools — Caspian ERP",
     "where": [
       "/about @content",
@@ -1233,9 +1377,125 @@
     ]
   },
   {
-    "en": "Organizations do not experience themselves as eleven departments. People do the work,\n        equipment supports it, money follows it and safety governs all of it. The software\n        should reflect that.",
+    "en": "Organizations do not experience themselves as eleven departments. People do the work,\n          equipment supports it, money follows it and safety governs all of it. The software\n          should reflect that.",
     "where": [
       "/about p"
+    ]
+  },
+  {
+    "en": "Caspian ERP: eleven modules sharing the same people, items, assets and accounts",
+    "where": [
+      "/about @aria-label"
+    ]
+  },
+  {
+    "en": "One record, every module",
+    "where": [
+      "/about div"
+    ]
+  },
+  {
+    "en": "People",
+    "where": [
+      "/about b"
+    ]
+  },
+  {
+    "en": "Logistics",
+    "where": [
+      "/ li",
+      "/ td",
+      "/about span",
+      "/modules h3",
+      "/modules span",
+      "/modules/logistics div",
+      "/modules/logistics span"
+    ]
+  },
+  {
+    "en": "Items",
+    "where": [
+      "/about b",
+      "/modules li",
+      "/modules/procurement div",
+      "/modules/procurement h4"
+    ]
+  },
+  {
+    "en": "Manufacturing",
+    "where": [
+      "/ h3",
+      "/ li",
+      "/about span",
+      "/contact option",
+      "/industries h3",
+      "/industries span",
+      "/industries td",
+      "/modules h3",
+      "/modules span",
+      "/modules/crm span",
+      "/modules/inventory span",
+      "/modules/manufacturing div",
+      "/modules/manufacturing span"
+    ]
+  },
+  {
+    "en": "Assets",
+    "where": [
+      "/about b",
+      "/industries li",
+      "/modules li",
+      "/modules/maintenance div",
+      "/modules/maintenance h4"
+    ]
+  },
+  {
+    "en": "Accounts",
+    "where": [
+      "/about b"
+    ]
+  },
+  {
+    "en": "CRM",
+    "where": [
+      "/ h3",
+      "/ li",
+      "/about span",
+      "/industries td",
+      "/modules h3",
+      "/modules span",
+      "/modules/administration div",
+      "/modules/business div",
+      "/modules/crm div",
+      "/modules/crm span",
+      "/modules/efficiency div",
+      "/modules/finance div",
+      "/modules/finance span",
+      "/modules/hr div",
+      "/modules/hseq div",
+      "/modules/inventory div",
+      "/modules/logistics div",
+      "/modules/maintenance div",
+      "/modules/manufacturing div",
+      "/modules/procurement div"
+    ]
+  },
+  {
+    "en": "modules, one platform",
+    "where": [
+      "/about span"
+    ]
+  },
+  {
+    "en": "Built by CaspianTools",
+    "where": [
+      "/about div"
+    ]
+  },
+  {
+    "en": "A remote software studio",
+    "where": [
+      "/about small"
     ]
   },
   {
@@ -1365,7 +1625,7 @@
     ]
   },
   {
-    "en": "We work remotely and do not have a physical office yet. Contact us by email to discuss the product or arrange an online walkthrough.",
+    "en": "We work remotely and do not have a physical office yet. Try the demo to see the product yourself, or email us to talk about your operation.",
     "where": [
       "/about p"
     ]
@@ -1462,14 +1722,14 @@
     ]
   },
   {
-    "en": "Contact &amp; book a demo — Caspian ERP",
+    "en": "Contact us — Caspian ERP",
     "where": [
       "/contact @content",
       "/contact title"
     ]
   },
   {
-    "en": "Book a demo, ask about pricing or send a security questionnaire. Contact the team online.",
+    "en": "Ask about pricing, migration or security, or tell us how your operation runs. To see the product, try the demo.",
     "where": [
       "/contact @content"
     ]
@@ -1487,13 +1747,64 @@
     ]
   },
   {
-    "en": "Tell us what you run today and what is not working. We will show you the shortest path\n        to one connected system — or tell you honestly if Caspian ERP is not the right fit.",
+    "en": "Tell us what you run today and what is not working. We will show you the shortest path\n          to one connected system — or tell you honestly if Caspian ERP is not the right fit.",
     "where": [
       "/contact p"
     ]
   },
   {
-    "en": "Prepare a demo request or question",
+    "en": "An email to hello@caspianerp.com being written",
+    "where": [
+      "/contact @aria-label"
+    ]
+  },
+  {
+    "en": "New message",
+    "where": [
+      "/contact div"
+    ]
+  },
+  {
+    "en": "To",
+    "where": [
+      "/contact span"
+    ]
+  },
+  {
+    "en": "hello@caspianerp.com",
+    "where": [
+      "/contact a",
+      "/contact div",
+      "/terms a"
+    ]
+  },
+  {
+    "en": "Subject",
+    "where": [
+      "/contact span"
+    ]
+  },
+  {
+    "en": "Caspian ERP enquiry",
+    "where": [
+      "/contact @data-text-subject",
+      "/contact div"
+    ]
+  },
+  {
+    "en": "We reply by email",
+    "where": [
+      "/contact div"
+    ]
+  },
+  {
+    "en": "A remote team, working online",
+    "where": [
+      "/contact small"
+    ]
+  },
+  {
+    "en": "Send us a question",
     "where": [
       "/contact h2"
     ]
@@ -1523,22 +1834,9 @@
     ]
   },
   {
-    "en": "hello@caspianerp.com",
-    "where": [
-      "/contact a",
-      "/terms a"
-    ]
-  },
-  {
     "en": "with your name, company and the workflow you would like to discuss.",
     "where": [
       "/contact p"
-    ]
-  },
-  {
-    "en": "Caspian ERP enquiry",
-    "where": [
-      "/contact @data-text-subject"
     ]
   },
   {
@@ -1623,12 +1921,6 @@
     ]
   },
   {
-    "en": "A product demo",
-    "where": [
-      "/contact option"
-    ]
-  },
-  {
     "en": "HSEQ &amp; compliance",
     "where": [
       "/contact option"
@@ -1644,19 +1936,6 @@
     "en": "Maintenance &amp; assets",
     "where": [
       "/contact option"
-    ]
-  },
-  {
-    "en": "Manufacturing",
-    "where": [
-      "/ h3",
-      "/ li",
-      "/contact option",
-      "/industries h3",
-      "/industries td",
-      "/modules h3",
-      "/modules/manufacturing div",
-      "/modules/manufacturing span"
     ]
   },
   {
@@ -1820,15 +2099,9 @@
     ]
   },
   {
-    "en": "Explore the documentation to learn about the product before arranging a walkthrough.",
+    "en": "Open the demo company and explore every module with sample data. It asks for a few details, then opens straight away.",
     "where": [
       "/contact p"
-    ]
-  },
-  {
-    "en": "Read the documentation",
-    "where": [
-      "/contact a"
     ]
   },
   {
@@ -1850,13 +2123,13 @@
     ]
   },
   {
-    "en": "An online walkthrough",
+    "en": "An online conversation",
     "where": [
       "/contact h3"
     ]
   },
   {
-    "en": "Explore the workflows relevant to your organization and discuss where to start.",
+    "en": "Talk through the workflows relevant to your organization and where to start.",
     "where": [
       "/contact p"
     ]
@@ -1881,7 +2154,7 @@
     ]
   },
   {
-    "en": "Connect people, safety, procurement, inventory and maintenance with Caspian ERP. Explore workflows for industrial and field operations and request a demo.",
+    "en": "Connect people, safety, procurement, inventory and maintenance with Caspian ERP. Explore workflows for industrial and field operations and try the demo.",
     "where": [
       "/ @content"
     ]
@@ -1911,7 +2184,7 @@
     ]
   },
   {
-    "en": "Explore the workflows that matter to your team in a guided demo.",
+    "en": "Open the demo company and explore every module with sample data.",
     "where": [
       "/ p"
     ]
@@ -2011,8 +2284,11 @@
       "/ h3",
       "/ li",
       "/modules h3",
+      "/modules span",
       "/modules/business div",
-      "/modules/business span"
+      "/modules/business span",
+      "/modules/efficiency span",
+      "/modules/finance span"
     ]
   },
   {
@@ -2021,30 +2297,11 @@
       "/ h3",
       "/ li",
       "/modules h3",
+      "/modules span",
+      "/modules/business span",
       "/modules/efficiency div",
-      "/modules/efficiency span"
-    ]
-  },
-  {
-    "en": "CRM",
-    "where": [
-      "/ h3",
-      "/ li",
-      "/industries td",
-      "/modules h3",
-      "/modules/administration div",
-      "/modules/business div",
-      "/modules/crm div",
-      "/modules/crm span",
-      "/modules/efficiency div",
-      "/modules/finance div",
-      "/modules/hr div",
-      "/modules/hseq div",
-      "/modules/inventory div",
-      "/modules/logistics div",
-      "/modules/maintenance div",
-      "/modules/manufacturing div",
-      "/modules/procurement div"
+      "/modules/efficiency span",
+      "/modules/hseq span"
     ]
   },
   {
@@ -2052,6 +2309,7 @@
     "where": [
       "/ h3",
       "/ li",
+      "/modules/logistics div",
       "/modules/logistics span"
     ]
   },
@@ -2196,16 +2454,6 @@
     "en": "Journey JM-0912 · Field 3",
     "where": [
       "/ td"
-    ]
-  },
-  {
-    "en": "Logistics",
-    "where": [
-      "/ li",
-      "/ td",
-      "/modules h3",
-      "/modules/logistics div",
-      "/modules/logistics span"
     ]
   },
   {
@@ -2529,12 +2777,6 @@
     "en": "Every workflow here runs in the application today — nothing on this list is a roadmap item. Open one to see what it changes.",
     "where": [
       "/ p"
-    ]
-  },
-  {
-    "en": "Book a walkthrough",
-    "where": [
-      "/ a"
     ]
   },
   {
@@ -3111,15 +3353,68 @@
     ]
   },
   {
-    "en": "Caspian ERP is shaped by asset-heavy, safety-critical work: permits, competency, stock in\n        remote warehouses, equipment that must not fail, and an audit trail that has to hold up.",
+    "en": "Caspian ERP is shaped by asset-heavy, safety-critical work: permits, competency, stock in\n          remote warehouses, equipment that must not fail, and an audit trail that has to hold up.",
     "where": [
       "/industries p"
     ]
   },
   {
+    "en": "The six industries Caspian ERP serves, on one platform",
+    "where": [
+      "/industries @aria-label"
+    ]
+  },
+  {
+    "en": "One platform",
+    "where": [
+      "/industries span"
+    ]
+  },
+  {
     "en": "Energy, Oil &amp; Gas",
     "where": [
-      "/industries h3"
+      "/industries h3",
+      "/industries span"
+    ]
+  },
+  {
+    "en": "Construction &amp; EPC",
+    "where": [
+      "/industries h3",
+      "/industries span"
+    ]
+  },
+  {
+    "en": "Logistics, Fleet &amp; Warehousing",
+    "where": [
+      "/industries h3",
+      "/industries span"
+    ]
+  },
+  {
+    "en": "Industrial Services &amp; Maintenance",
+    "where": [
+      "/industries h3",
+      "/industries span"
+    ]
+  },
+  {
+    "en": "Public Sector &amp; Utilities",
+    "where": [
+      "/industries h3",
+      "/industries span"
+    ]
+  },
+  {
+    "en": "No industry edition to buy",
+    "where": [
+      "/industries div"
+    ]
+  },
+  {
+    "en": "Configure it in Settings",
+    "where": [
+      "/industries small"
     ]
   },
   {
@@ -3178,12 +3473,6 @@
     ]
   },
   {
-    "en": "Construction &amp; EPC",
-    "where": [
-      "/industries h3"
-    ]
-  },
-  {
     "en": "Projects with real milestones, subcontractor packages, plant and materials — and the safety file that follows the site from mobilisation to handover.",
     "where": [
       "/industries p"
@@ -3223,15 +3512,6 @@
       "/modules li",
       "/modules/procurement div",
       "/modules/procurement h4"
-    ]
-  },
-  {
-    "en": "Assets",
-    "where": [
-      "/industries li",
-      "/modules li",
-      "/modules/maintenance div",
-      "/modules/maintenance h4"
     ]
   },
   {
@@ -3302,12 +3582,6 @@
     ]
   },
   {
-    "en": "Logistics, Fleet &amp; Warehousing",
-    "where": [
-      "/industries h3"
-    ]
-  },
-  {
     "en": "Vehicles, drivers and journeys on one side; warehouses, lots, transfers and cycle counts on the other — both feeding the same cost picture.",
     "where": [
       "/industries p"
@@ -3356,12 +3630,6 @@
       "/modules li",
       "/modules/inventory div",
       "/modules/inventory h4"
-    ]
-  },
-  {
-    "en": "Industrial Services &amp; Maintenance",
-    "where": [
-      "/industries h3"
     ]
   },
   {
@@ -3415,12 +3683,6 @@
       "/modules/procurement div",
       "/modules/procurement h4",
       "/security td"
-    ]
-  },
-  {
-    "en": "Public Sector &amp; Utilities",
-    "where": [
-      "/industries h3"
     ]
   },
   {
@@ -3617,7 +3879,7 @@
     ]
   },
   {
-    "en": "Every module below has its own page, and every tool in it is included in the platform.\n        Switch on the departments your organization uses, hide the ones it doesn't, and change\n        your mind at any time.",
+    "en": "Every module below has its own page, and every tool in it is included in the platform.\n          Switch on the departments your organization uses, hide the ones it doesn't, and change\n          your mind at any time.",
     "where": [
       "/modules p"
     ]
@@ -3626,6 +3888,30 @@
     "en": "Eleven operational modules plus shared administration",
     "where": [
       "/modules p"
+    ]
+  },
+  {
+    "en": "The eleven Caspian ERP modules and shared Administration",
+    "where": [
+      "/modules @aria-label"
+    ]
+  },
+  {
+    "en": "In every plan",
+    "where": [
+      "/modules span",
+      "/modules/administration span",
+      "/modules/business span",
+      "/modules/crm span",
+      "/modules/efficiency span",
+      "/modules/finance span",
+      "/modules/hr span",
+      "/modules/hseq span",
+      "/modules/inventory span",
+      "/modules/logistics span",
+      "/modules/maintenance span",
+      "/modules/manufacturing span",
+      "/modules/procurement span"
     ]
   },
   {
@@ -3771,14 +4057,6 @@
   },
   {
     "en": "Purchase Orders",
-    "where": [
-      "/modules li",
-      "/modules/procurement div",
-      "/modules/procurement h4"
-    ]
-  },
-  {
-    "en": "Items",
     "where": [
       "/modules li",
       "/modules/procurement div",
@@ -4128,6 +4406,7 @@
   {
     "en": "Administration &amp; customization",
     "where": [
+      "/modules/administration div",
       "/modules/administration span"
     ]
   },
@@ -4150,6 +4429,85 @@
     ]
   },
   {
+    "en": "Administration &amp; customization: Switch departments and tools on and off, Roles you build yourself, Enforced server-side, not in the interface, Shape the organization itself",
+    "where": [
+      "/modules/administration @aria-label"
+    ]
+  },
+  {
+    "en": "Switch departments and tools on and off",
+    "where": [
+      "/modules/administration b",
+      "/modules/administration h3"
+    ]
+  },
+  {
+    "en": "Turn whole modules on or off for your organization",
+    "where": [
+      "/modules/administration li",
+      "/modules/administration small"
+    ]
+  },
+  {
+    "en": "Roles you build yourself",
+    "where": [
+      "/modules/administration b",
+      "/modules/administration h3"
+    ]
+  },
+  {
+    "en": "Owner, Admin, Manager and Member to start from",
+    "where": [
+      "/modules/administration li",
+      "/modules/administration small"
+    ]
+  },
+  {
+    "en": "Enforced server-side, not in the interface",
+    "where": [
+      "/modules/administration b",
+      "/modules/administration h3"
+    ]
+  },
+  {
+    "en": "Permissions evaluated by server-side security rules",
+    "where": [
+      "/modules/administration li",
+      "/modules/administration small"
+    ]
+  },
+  {
+    "en": "Shape the organization itself",
+    "where": [
+      "/modules/administration b",
+      "/modules/administration h3"
+    ]
+  },
+  {
+    "en": "Organization profile, departments and job titles",
+    "where": [
+      "/modules/administration li",
+      "/modules/administration small"
+    ]
+  },
+  {
+    "en": "Connected to",
+    "where": [
+      "/modules/administration div",
+      "/modules/business div",
+      "/modules/crm div",
+      "/modules/efficiency div",
+      "/modules/finance div",
+      "/modules/hr div",
+      "/modules/hseq div",
+      "/modules/inventory div",
+      "/modules/logistics div",
+      "/modules/maintenance div",
+      "/modules/manufacturing div",
+      "/modules/procurement div"
+    ]
+  },
+  {
     "en": "Illustrative product view with sample data.",
     "where": [
       "/modules/administration p",
@@ -4167,7 +4525,7 @@
     ]
   },
   {
-    "en": "Request a live walkthrough",
+    "en": "Try the live demo",
     "where": [
       "/modules/administration a",
       "/modules/business a",
@@ -4513,6 +4871,7 @@
     "where": [
       "/modules/administration div",
       "/modules/administration td",
+      "/security div",
       "/security h3"
     ]
   },
@@ -4623,21 +4982,9 @@
     ]
   },
   {
-    "en": "Switch departments and tools on and off",
-    "where": [
-      "/modules/administration h3"
-    ]
-  },
-  {
     "en": "The sidebar, the search and the permissions all follow the switches.",
     "where": [
       "/modules/administration p"
-    ]
-  },
-  {
-    "en": "Turn whole modules on or off for your organization",
-    "where": [
-      "/modules/administration li"
     ]
   },
   {
@@ -4659,21 +5006,9 @@
     ]
   },
   {
-    "en": "Roles you build yourself",
-    "where": [
-      "/modules/administration h3"
-    ]
-  },
-  {
     "en": "Start from the defaults and then define exactly what a role can do, tool by tool.",
     "where": [
       "/modules/administration p"
-    ]
-  },
-  {
-    "en": "Owner, Admin, Manager and Member to start from",
-    "where": [
-      "/modules/administration li"
     ]
   },
   {
@@ -4695,21 +5030,9 @@
     ]
   },
   {
-    "en": "Enforced server-side, not in the interface",
-    "where": [
-      "/modules/administration h3"
-    ]
-  },
-  {
     "en": "Hiding a button is not a control, and never was.",
     "where": [
       "/modules/administration p"
-    ]
-  },
-  {
-    "en": "Permissions evaluated by server-side security rules",
-    "where": [
-      "/modules/administration li"
     ]
   },
   {
@@ -4731,21 +5054,9 @@
     ]
   },
   {
-    "en": "Shape the organization itself",
-    "where": [
-      "/modules/administration h3"
-    ]
-  },
-  {
     "en": "Departments, job titles and members are yours to define and change.",
     "where": [
       "/modules/administration p"
-    ]
-  },
-  {
-    "en": "Organization profile, departments and job titles",
-    "where": [
-      "/modules/administration li"
     ]
   },
   {
@@ -5421,6 +5732,68 @@
     ]
   },
   {
+    "en": "Business: KPIs defined once, measured continuously, A dashboard people actually open, Projects with scope and progress, Management reporting without the assembly",
+    "where": [
+      "/modules/business @aria-label"
+    ]
+  },
+  {
+    "en": "KPIs defined once, measured continuously",
+    "where": [
+      "/modules/business b",
+      "/modules/business h3"
+    ]
+  },
+  {
+    "en": "Targets with owners, periods and thresholds",
+    "where": [
+      "/modules/business li",
+      "/modules/business small"
+    ]
+  },
+  {
+    "en": "A dashboard people actually open",
+    "where": [
+      "/modules/business b",
+      "/modules/business h3"
+    ]
+  },
+  {
+    "en": "Current state across every tracked KPI on one screen",
+    "where": [
+      "/modules/business li",
+      "/modules/business small"
+    ]
+  },
+  {
+    "en": "Projects with scope and progress",
+    "where": [
+      "/modules/business b",
+      "/modules/business h3"
+    ]
+  },
+  {
+    "en": "Project register with owner, dates and status",
+    "where": [
+      "/modules/business li",
+      "/modules/business small"
+    ]
+  },
+  {
+    "en": "Management reporting without the assembly",
+    "where": [
+      "/modules/business b",
+      "/modules/business h3"
+    ]
+  },
+  {
+    "en": "Numbers that reconcile with finance because they share a source",
+    "where": [
+      "/modules/business li",
+      "/modules/business small"
+    ]
+  },
+  {
     "en": "Caspian ERP Business showing KPI health, project status and budget against actual",
     "where": [
       "/modules/business @aria-label"
@@ -5615,21 +5988,9 @@
     ]
   },
   {
-    "en": "KPIs defined once, measured continuously",
-    "where": [
-      "/modules/business h3"
-    ]
-  },
-  {
     "en": "Set the target, the owner and the period, and let the value come from the underlying records.",
     "where": [
       "/modules/business p"
-    ]
-  },
-  {
-    "en": "Targets with owners, periods and thresholds",
-    "where": [
-      "/modules/business li"
     ]
   },
   {
@@ -5651,21 +6012,9 @@
     ]
   },
   {
-    "en": "A dashboard people actually open",
-    "where": [
-      "/modules/business h3"
-    ]
-  },
-  {
     "en": "The KPI dashboard is a live view, not a monthly artefact.",
     "where": [
       "/modules/business p"
-    ]
-  },
-  {
-    "en": "Current state across every tracked KPI on one screen",
-    "where": [
-      "/modules/business li"
     ]
   },
   {
@@ -5687,21 +6036,9 @@
     ]
   },
   {
-    "en": "Projects with scope and progress",
-    "where": [
-      "/modules/business h3"
-    ]
-  },
-  {
     "en": "Projects hold the work, the people and the state — and stay linked to what is happening elsewhere in the platform.",
     "where": [
       "/modules/business p"
-    ]
-  },
-  {
-    "en": "Project register with owner, dates and status",
-    "where": [
-      "/modules/business li"
     ]
   },
   {
@@ -5723,21 +6060,9 @@
     ]
   },
   {
-    "en": "Management reporting without the assembly",
-    "where": [
-      "/modules/business h3"
-    ]
-  },
-  {
     "en": "When the KPI and the record are the same object, the monthly pack stops being a build.",
     "where": [
       "/modules/business p"
-    ]
-  },
-  {
-    "en": "Numbers that reconcile with finance because they share a source",
-    "where": [
-      "/modules/business li"
     ]
   },
   {
@@ -6064,6 +6389,7 @@
   {
     "en": "Customer Relationship Management",
     "where": [
+      "/modules/crm div",
       "/modules/crm span"
     ]
   },
@@ -6089,6 +6415,68 @@
     "en": "Eight tools · Quote to sales order to invoice · Same catalogue as Procurement",
     "where": [
       "/modules/crm p"
+    ]
+  },
+  {
+    "en": "Customer Relationship Management: Contacts and the relationship around them, Deals with a pipeline that means something, Quotes built from the real catalogue, Sales orders the operation can deliver against",
+    "where": [
+      "/modules/crm @aria-label"
+    ]
+  },
+  {
+    "en": "Contacts and the relationship around them",
+    "where": [
+      "/modules/crm b",
+      "/modules/crm h3"
+    ]
+  },
+  {
+    "en": "Contact and company records with owners",
+    "where": [
+      "/modules/crm li",
+      "/modules/crm small"
+    ]
+  },
+  {
+    "en": "Deals with a pipeline that means something",
+    "where": [
+      "/modules/crm b",
+      "/modules/crm h3"
+    ]
+  },
+  {
+    "en": "Deals with stage, value, probability and owner",
+    "where": [
+      "/modules/crm li",
+      "/modules/crm small"
+    ]
+  },
+  {
+    "en": "Quotes built from the real catalogue",
+    "where": [
+      "/modules/crm b",
+      "/modules/crm h3"
+    ]
+  },
+  {
+    "en": "Line items from the shared item catalogue",
+    "where": [
+      "/modules/crm li",
+      "/modules/crm small"
+    ]
+  },
+  {
+    "en": "Sales orders the operation can deliver against",
+    "where": [
+      "/modules/crm b",
+      "/modules/crm h3"
+    ]
+  },
+  {
+    "en": "Sales orders with lines, dates and status",
+    "where": [
+      "/modules/crm li",
+      "/modules/crm small"
     ]
   },
   {
@@ -6328,21 +6716,9 @@
     ]
   },
   {
-    "en": "Contacts and the relationship around them",
-    "where": [
-      "/modules/crm h3"
-    ]
-  },
-  {
     "en": "Customers and the people inside them, with the history in one place.",
     "where": [
       "/modules/crm p"
-    ]
-  },
-  {
-    "en": "Contact and company records with owners",
-    "where": [
-      "/modules/crm li"
     ]
   },
   {
@@ -6364,21 +6740,9 @@
     ]
   },
   {
-    "en": "Deals with a pipeline that means something",
-    "where": [
-      "/modules/crm h3"
-    ]
-  },
-  {
     "en": "Opportunities with stage, value and expected close, updated by the people who own them.",
     "where": [
       "/modules/crm p"
-    ]
-  },
-  {
-    "en": "Deals with stage, value, probability and owner",
-    "where": [
-      "/modules/crm li"
     ]
   },
   {
@@ -6400,21 +6764,9 @@
     ]
   },
   {
-    "en": "Quotes built from the real catalogue",
-    "where": [
-      "/modules/crm h3"
-    ]
-  },
-  {
     "en": "Quotes assembled from the same items the rest of the platform uses.",
     "where": [
       "/modules/crm p"
-    ]
-  },
-  {
-    "en": "Line items from the shared item catalogue",
-    "where": [
-      "/modules/crm li"
     ]
   },
   {
@@ -6436,21 +6788,9 @@
     ]
   },
   {
-    "en": "Sales orders the operation can deliver against",
-    "where": [
-      "/modules/crm h3"
-    ]
-  },
-  {
     "en": "The accepted order becomes the instruction to produce, pick or ship.",
     "where": [
       "/modules/crm p"
-    ]
-  },
-  {
-    "en": "Sales orders with lines, dates and status",
-    "where": [
-      "/modules/crm li"
     ]
   },
   {
@@ -6937,6 +7277,68 @@
     ]
   },
   {
+    "en": "Efficiency: Tasks with owners and due dates, Meetings that end in tracked actions, Forms, including for people outside the system, Checklists, notes and a personal diary",
+    "where": [
+      "/modules/efficiency @aria-label"
+    ]
+  },
+  {
+    "en": "Tasks with owners and due dates",
+    "where": [
+      "/modules/efficiency b",
+      "/modules/efficiency h3"
+    ]
+  },
+  {
+    "en": "Priorities, due dates, assignees and a board view",
+    "where": [
+      "/modules/efficiency li",
+      "/modules/efficiency small"
+    ]
+  },
+  {
+    "en": "Meetings that end in tracked actions",
+    "where": [
+      "/modules/efficiency b",
+      "/modules/efficiency h3"
+    ]
+  },
+  {
+    "en": "Agendas prepared in advance and visible to attendees",
+    "where": [
+      "/modules/efficiency li",
+      "/modules/efficiency small"
+    ]
+  },
+  {
+    "en": "Forms, including for people outside the system",
+    "where": [
+      "/modules/efficiency b",
+      "/modules/efficiency h3"
+    ]
+  },
+  {
+    "en": "Custom forms built without a developer",
+    "where": [
+      "/modules/efficiency li",
+      "/modules/efficiency small"
+    ]
+  },
+  {
+    "en": "Checklists, notes and a personal diary",
+    "where": [
+      "/modules/efficiency b",
+      "/modules/efficiency h3"
+    ]
+  },
+  {
+    "en": "Reusable checklists for routine and pre-job checks",
+    "where": [
+      "/modules/efficiency li",
+      "/modules/efficiency small"
+    ]
+  },
+  {
     "en": "Caspian ERP Efficiency showing burning tasks, upcoming meetings, checklist completion and the lean register",
     "where": [
       "/modules/efficiency @aria-label"
@@ -7158,21 +7560,9 @@
     ]
   },
   {
-    "en": "Tasks with owners and due dates",
-    "where": [
-      "/modules/efficiency h3"
-    ]
-  },
-  {
     "en": "A single list per person, fed by the whole platform.",
     "where": [
       "/modules/efficiency p"
-    ]
-  },
-  {
-    "en": "Priorities, due dates, assignees and a board view",
-    "where": [
-      "/modules/efficiency li"
     ]
   },
   {
@@ -7194,21 +7584,9 @@
     ]
   },
   {
-    "en": "Meetings that end in tracked actions",
-    "where": [
-      "/modules/efficiency h3"
-    ]
-  },
-  {
     "en": "Agenda, attendance and outcomes held together, with actions that become tasks.",
     "where": [
       "/modules/efficiency p"
-    ]
-  },
-  {
-    "en": "Agendas prepared in advance and visible to attendees",
-    "where": [
-      "/modules/efficiency li"
     ]
   },
   {
@@ -7230,21 +7608,9 @@
     ]
   },
   {
-    "en": "Forms, including for people outside the system",
-    "where": [
-      "/modules/efficiency h3"
-    ]
-  },
-  {
     "en": "Build a form, share a public link, and collect structured responses.",
     "where": [
       "/modules/efficiency p"
-    ]
-  },
-  {
-    "en": "Custom forms built without a developer",
-    "where": [
-      "/modules/efficiency li"
     ]
   },
   {
@@ -7266,21 +7632,9 @@
     ]
   },
   {
-    "en": "Checklists, notes and a personal diary",
-    "where": [
-      "/modules/efficiency h3"
-    ]
-  },
-  {
     "en": "The everyday scaffolding — routine checks, working notes and a log of what happened.",
     "where": [
       "/modules/efficiency p"
-    ]
-  },
-  {
-    "en": "Reusable checklists for routine and pre-job checks",
-    "where": [
-      "/modules/efficiency li"
     ]
   },
   {
@@ -7741,6 +8095,68 @@
     ]
   },
   {
+    "en": "Finance: Chart of accounts and bank accounts, Invoices, bills and payments, Expenses with an approval trail, Budgets that are checked while there is time",
+    "where": [
+      "/modules/finance @aria-label"
+    ]
+  },
+  {
+    "en": "Chart of accounts and bank accounts",
+    "where": [
+      "/modules/finance b",
+      "/modules/finance h3"
+    ]
+  },
+  {
+    "en": "Chart of accounts you define, matching your reporting",
+    "where": [
+      "/modules/finance li",
+      "/modules/finance small"
+    ]
+  },
+  {
+    "en": "Invoices, bills and payments",
+    "where": [
+      "/modules/finance b",
+      "/modules/finance h3"
+    ]
+  },
+  {
+    "en": "Customer invoices raised from sales orders in CRM",
+    "where": [
+      "/modules/finance li",
+      "/modules/finance small"
+    ]
+  },
+  {
+    "en": "Expenses with an approval trail",
+    "where": [
+      "/modules/finance b",
+      "/modules/finance h3"
+    ]
+  },
+  {
+    "en": "Expenses submitted by the person who incurred them",
+    "where": [
+      "/modules/finance li",
+      "/modules/finance small"
+    ]
+  },
+  {
+    "en": "Budgets that are checked while there is time",
+    "where": [
+      "/modules/finance b",
+      "/modules/finance h3"
+    ]
+  },
+  {
+    "en": "Budgets per account, department and period",
+    "where": [
+      "/modules/finance li",
+      "/modules/finance small"
+    ]
+  },
+  {
     "en": "Caspian ERP Finance showing cash position, bills awaiting approval, budget consumption and overdue invoices",
     "where": [
       "/modules/finance @aria-label"
@@ -7974,21 +8390,9 @@
     ]
   },
   {
-    "en": "Chart of accounts and bank accounts",
-    "where": [
-      "/modules/finance h3"
-    ]
-  },
-  {
     "en": "A real accounting structure, not a category field bolted onto an operations tool.",
     "where": [
       "/modules/finance p"
-    ]
-  },
-  {
-    "en": "Chart of accounts you define, matching your reporting",
-    "where": [
-      "/modules/finance li"
     ]
   },
   {
@@ -8010,21 +8414,9 @@
     ]
   },
   {
-    "en": "Invoices, bills and payments",
-    "where": [
-      "/modules/finance h3"
-    ]
-  },
-  {
     "en": "Receivables and payables in one place, arriving from the operation rather than from a pile of paper.",
     "where": [
       "/modules/finance p"
-    ]
-  },
-  {
-    "en": "Customer invoices raised from sales orders in CRM",
-    "where": [
-      "/modules/finance li"
     ]
   },
   {
@@ -8046,21 +8438,9 @@
     ]
   },
   {
-    "en": "Expenses with an approval trail",
-    "where": [
-      "/modules/finance h3"
-    ]
-  },
-  {
     "en": "Claims submitted, approved and posted, with the evidence attached.",
     "where": [
       "/modules/finance p"
-    ]
-  },
-  {
-    "en": "Expenses submitted by the person who incurred them",
-    "where": [
-      "/modules/finance li"
     ]
   },
   {
@@ -8082,21 +8462,9 @@
     ]
   },
   {
-    "en": "Budgets that are checked while there is time",
-    "where": [
-      "/modules/finance h3"
-    ]
-  },
-  {
     "en": "Budgets per account and period, compared against actuals as they happen.",
     "where": [
       "/modules/finance p"
-    ]
-  },
-  {
-    "en": "Budgets per account, department and period",
-    "where": [
-      "/modules/finance li"
     ]
   },
   {
@@ -8596,6 +8964,68 @@
     ]
   },
   {
+    "en": "Human Resources: Personnel files that hold the whole picture, Leave with approval and a real balance, Training that produces evidence, A competency matrix that maintains itself",
+    "where": [
+      "/modules/hr @aria-label"
+    ]
+  },
+  {
+    "en": "Personnel files that hold the whole picture",
+    "where": [
+      "/modules/hr b",
+      "/modules/hr h3"
+    ]
+  },
+  {
+    "en": "Departments and job titles as structured fields, not free text",
+    "where": [
+      "/modules/hr li",
+      "/modules/hr small"
+    ]
+  },
+  {
+    "en": "Leave with approval and a real balance",
+    "where": [
+      "/modules/hr b",
+      "/modules/hr h3"
+    ]
+  },
+  {
+    "en": "Requests with type, dates and reason, routed for approval",
+    "where": [
+      "/modules/hr li",
+      "/modules/hr small"
+    ]
+  },
+  {
+    "en": "Training that produces evidence",
+    "where": [
+      "/modules/hr b",
+      "/modules/hr h3"
+    ]
+  },
+  {
+    "en": "Training modules with validity periods and required job titles",
+    "where": [
+      "/modules/hr li",
+      "/modules/hr small"
+    ]
+  },
+  {
+    "en": "A competency matrix that maintains itself",
+    "where": [
+      "/modules/hr b",
+      "/modules/hr h3"
+    ]
+  },
+  {
+    "en": "Person against training module, filled from real attendance",
+    "where": [
+      "/modules/hr li",
+      "/modules/hr small"
+    ]
+  },
+  {
     "en": "Caspian ERP Human Resources showing the training matrix, expiring certificates and leave calendar",
     "where": [
       "/modules/hr @aria-label"
@@ -8837,21 +9267,9 @@
     ]
   },
   {
-    "en": "Personnel files that hold the whole picture",
-    "where": [
-      "/modules/hr h3"
-    ]
-  },
-  {
     "en": "Every employee has one record: department, job title, contract details, documents, emergency contacts and history.",
     "where": [
       "/modules/hr p"
-    ]
-  },
-  {
-    "en": "Departments and job titles as structured fields, not free text",
-    "where": [
-      "/modules/hr li"
     ]
   },
   {
@@ -8873,21 +9291,9 @@
     ]
   },
   {
-    "en": "Leave with approval and a real balance",
-    "where": [
-      "/modules/hr h3"
-    ]
-  },
-  {
     "en": "Requests are raised, routed and approved in one place, and the balance updates itself.",
     "where": [
       "/modules/hr p"
-    ]
-  },
-  {
-    "en": "Requests with type, dates and reason, routed for approval",
-    "where": [
-      "/modules/hr li"
     ]
   },
   {
@@ -8909,21 +9315,9 @@
     ]
   },
   {
-    "en": "Training that produces evidence",
-    "where": [
-      "/modules/hr h3"
-    ]
-  },
-  {
     "en": "Modules, scheduled sessions, recorded attendance, and certificates that carry an expiry date.",
     "where": [
       "/modules/hr p"
-    ]
-  },
-  {
-    "en": "Training modules with validity periods and required job titles",
-    "where": [
-      "/modules/hr li"
     ]
   },
   {
@@ -8945,21 +9339,9 @@
     ]
   },
   {
-    "en": "A competency matrix that maintains itself",
-    "where": [
-      "/modules/hr h3"
-    ]
-  },
-  {
     "en": "The matrix is a view of the underlying records, so it is current by definition.",
     "where": [
       "/modules/hr p"
-    ]
-  },
-  {
-    "en": "Person against training module, filled from real attendance",
-    "where": [
-      "/modules/hr li"
     ]
   },
   {
@@ -9370,6 +9752,7 @@
   {
     "en": "Health, Safety, Environment &amp; Quality",
     "where": [
+      "/modules/hseq div",
       "/modules/hseq span"
     ]
   },
@@ -9395,6 +9778,68 @@
     "en": "Nine tools · Built for permit-to-work operations · Reads competence from HR",
     "where": [
       "/modules/hseq p"
+    ]
+  },
+  {
+    "en": "Health, Safety, Environment &amp; Quality: Risk assessments with real controls, Permits to work, signed by named people, Observations that become a trend, Incidents and investigations that close",
+    "where": [
+      "/modules/hseq @aria-label"
+    ]
+  },
+  {
+    "en": "Risk assessments with real controls",
+    "where": [
+      "/modules/hseq b",
+      "/modules/hseq h3"
+    ]
+  },
+  {
+    "en": "Hazard, risk rating and controls captured per activity",
+    "where": [
+      "/modules/hseq li",
+      "/modules/hseq small"
+    ]
+  },
+  {
+    "en": "Permits to work, signed by named people",
+    "where": [
+      "/modules/hseq b",
+      "/modules/hseq h3"
+    ]
+  },
+  {
+    "en": "Permit types configured to how your operation actually works",
+    "where": [
+      "/modules/hseq li",
+      "/modules/hseq small"
+    ]
+  },
+  {
+    "en": "Observations that become a trend",
+    "where": [
+      "/modules/hseq b",
+      "/modules/hseq h3"
+    ]
+  },
+  {
+    "en": "Submitted from a phone browser at the worksite",
+    "where": [
+      "/modules/hseq li",
+      "/modules/hseq small"
+    ]
+  },
+  {
+    "en": "Incidents and investigations that close",
+    "where": [
+      "/modules/hseq b",
+      "/modules/hseq h3"
+    ]
+  },
+  {
+    "en": "Incident record with classification, site and immediate actions",
+    "where": [
+      "/modules/hseq li",
+      "/modules/hseq small"
     ]
   },
   {
@@ -9597,21 +10042,9 @@
     ]
   },
   {
-    "en": "Risk assessments with real controls",
-    "where": [
-      "/modules/hseq h3"
-    ]
-  },
-  {
     "en": "Hazards, risk ratings and the controls that reduce them, kept as structured records you can review and reuse.",
     "where": [
       "/modules/hseq p"
-    ]
-  },
-  {
-    "en": "Hazard, risk rating and controls captured per activity",
-    "where": [
-      "/modules/hseq li"
     ]
   },
   {
@@ -9633,21 +10066,9 @@
     ]
   },
   {
-    "en": "Permits to work, signed by named people",
-    "where": [
-      "/modules/hseq h3"
-    ]
-  },
-  {
     "en": "A permit is raised, checked, approved and closed — and every signature is a person the system knows.",
     "where": [
       "/modules/hseq p"
-    ]
-  },
-  {
-    "en": "Permit types configured to how your operation actually works",
-    "where": [
-      "/modules/hseq li"
     ]
   },
   {
@@ -9669,21 +10090,9 @@
     ]
   },
   {
-    "en": "Observations that become a trend",
-    "where": [
-      "/modules/hseq h3"
-    ]
-  },
-  {
     "en": "Safe and unsafe observations captured in the field on a phone, aggregated the moment they are submitted.",
     "where": [
       "/modules/hseq p"
-    ]
-  },
-  {
-    "en": "Submitted from a phone browser at the worksite",
-    "where": [
-      "/modules/hseq li"
     ]
   },
   {
@@ -9705,21 +10114,9 @@
     ]
   },
   {
-    "en": "Incidents and investigations that close",
-    "where": [
-      "/modules/hseq h3"
-    ]
-  },
-  {
     "en": "Report the incident, run the investigation, assign actions to people, and track them to closure.",
     "where": [
       "/modules/hseq p"
-    ]
-  },
-  {
-    "en": "Incident record with classification, site and immediate actions",
-    "where": [
-      "/modules/hseq li"
     ]
   },
   {
@@ -10218,6 +10615,68 @@
     ]
   },
   {
+    "en": "Inventory: Multi-warehouse stock, Movements and adjustments with a reason, Lot traceability, Transfer orders between locations",
+    "where": [
+      "/modules/inventory @aria-label"
+    ]
+  },
+  {
+    "en": "Multi-warehouse stock",
+    "where": [
+      "/modules/inventory b",
+      "/modules/inventory h3"
+    ]
+  },
+  {
+    "en": "Warehouses, yards and site stores as separate locations",
+    "where": [
+      "/modules/inventory li",
+      "/modules/inventory small"
+    ]
+  },
+  {
+    "en": "Movements and adjustments with a reason",
+    "where": [
+      "/modules/inventory b",
+      "/modules/inventory h3"
+    ]
+  },
+  {
+    "en": "Movements created by receipts, issues and transfers",
+    "where": [
+      "/modules/inventory li",
+      "/modules/inventory small"
+    ]
+  },
+  {
+    "en": "Lot traceability",
+    "where": [
+      "/modules/inventory b",
+      "/modules/inventory h3"
+    ]
+  },
+  {
+    "en": "Inventory lots with batch references and dates",
+    "where": [
+      "/modules/inventory li",
+      "/modules/inventory small"
+    ]
+  },
+  {
+    "en": "Transfer orders between locations",
+    "where": [
+      "/modules/inventory b",
+      "/modules/inventory h3"
+    ]
+  },
+  {
+    "en": "Raise a transfer, dispatch it, receive it at the far end",
+    "where": [
+      "/modules/inventory li",
+      "/modules/inventory small"
+    ]
+  },
+  {
     "en": "Caspian ERP Inventory showing stock below minimum, cycle count accuracy, transfers in transit and recent movements",
     "where": [
       "/modules/inventory @aria-label"
@@ -10437,21 +10896,9 @@
     ]
   },
   {
-    "en": "Multi-warehouse stock",
-    "where": [
-      "/modules/inventory h3"
-    ]
-  },
-  {
     "en": "Real quantities per location, not one blended organization-wide number.",
     "where": [
       "/modules/inventory p"
-    ]
-  },
-  {
-    "en": "Warehouses, yards and site stores as separate locations",
-    "where": [
-      "/modules/inventory li"
     ]
   },
   {
@@ -10473,21 +10920,9 @@
     ]
   },
   {
-    "en": "Movements and adjustments with a reason",
-    "where": [
-      "/modules/inventory h3"
-    ]
-  },
-  {
     "en": "Every change is a record — receipts, issues, transfers and corrections.",
     "where": [
       "/modules/inventory p"
-    ]
-  },
-  {
-    "en": "Movements created by receipts, issues and transfers",
-    "where": [
-      "/modules/inventory li"
     ]
   },
   {
@@ -10509,21 +10944,9 @@
     ]
   },
   {
-    "en": "Lot traceability",
-    "where": [
-      "/modules/inventory h3"
-    ]
-  },
-  {
     "en": "Batch and lot tracking for the items where provenance matters.",
     "where": [
       "/modules/inventory p"
-    ]
-  },
-  {
-    "en": "Inventory lots with batch references and dates",
-    "where": [
-      "/modules/inventory li"
     ]
   },
   {
@@ -10545,21 +10968,9 @@
     ]
   },
   {
-    "en": "Transfer orders between locations",
-    "where": [
-      "/modules/inventory h3"
-    ]
-  },
-  {
     "en": "Moving stock between sites is a controlled transaction, not a phone call.",
     "where": [
       "/modules/inventory p"
-    ]
-  },
-  {
-    "en": "Raise a transfer, dispatch it, receive it at the far end",
-    "where": [
-      "/modules/inventory li"
     ]
   },
   {
@@ -11051,6 +11462,68 @@
     ]
   },
   {
+    "en": "Logistics &amp; Fleet: Journey management with real check-ins, A vehicle register that holds the documents, Drivers checked like any other competence, Material movement between sites",
+    "where": [
+      "/modules/logistics @aria-label"
+    ]
+  },
+  {
+    "en": "Journey management with real check-ins",
+    "where": [
+      "/modules/logistics b",
+      "/modules/logistics h3"
+    ]
+  },
+  {
+    "en": "Journey plans with route, purpose, driver and passengers",
+    "where": [
+      "/modules/logistics li",
+      "/modules/logistics small"
+    ]
+  },
+  {
+    "en": "A vehicle register that holds the documents",
+    "where": [
+      "/modules/logistics b",
+      "/modules/logistics h3"
+    ]
+  },
+  {
+    "en": "Vehicles with registration, type and assigned driver",
+    "where": [
+      "/modules/logistics li",
+      "/modules/logistics small"
+    ]
+  },
+  {
+    "en": "Drivers checked like any other competence",
+    "where": [
+      "/modules/logistics b",
+      "/modules/logistics h3"
+    ]
+  },
+  {
+    "en": "Driver authorisation held on the personnel file",
+    "where": [
+      "/modules/logistics li",
+      "/modules/logistics small"
+    ]
+  },
+  {
+    "en": "Material movement between sites",
+    "where": [
+      "/modules/logistics b",
+      "/modules/logistics h3"
+    ]
+  },
+  {
+    "en": "Transfer raised, dispatched and received",
+    "where": [
+      "/modules/logistics li",
+      "/modules/logistics small"
+    ]
+  },
+  {
     "en": "Caspian ERP Logistics showing active journeys, vehicle document expiry, transfers in transit and check-in status",
     "where": [
       "/modules/logistics @aria-label"
@@ -11250,21 +11723,9 @@
     ]
   },
   {
-    "en": "Journey management with real check-ins",
-    "where": [
-      "/modules/logistics h3"
-    ]
-  },
-  {
     "en": "Plan the journey, approve it, and track it against check-in points rather than hoping.",
     "where": [
       "/modules/logistics p"
-    ]
-  },
-  {
-    "en": "Journey plans with route, purpose, driver and passengers",
-    "where": [
-      "/modules/logistics li"
     ]
   },
   {
@@ -11286,21 +11747,9 @@
     ]
   },
   {
-    "en": "A vehicle register that holds the documents",
-    "where": [
-      "/modules/logistics h3"
-    ]
-  },
-  {
     "en": "Every vehicle as a record, with the paperwork and the inspections attached.",
     "where": [
       "/modules/logistics p"
-    ]
-  },
-  {
-    "en": "Vehicles with registration, type and assigned driver",
-    "where": [
-      "/modules/logistics li"
     ]
   },
   {
@@ -11322,21 +11771,9 @@
     ]
   },
   {
-    "en": "Drivers checked like any other competence",
-    "where": [
-      "/modules/logistics h3"
-    ]
-  },
-  {
     "en": "A driver is a personnel record, and defensive driving is a training module like any other.",
     "where": [
       "/modules/logistics p"
-    ]
-  },
-  {
-    "en": "Driver authorisation held on the personnel file",
-    "where": [
-      "/modules/logistics li"
     ]
   },
   {
@@ -11358,21 +11795,9 @@
     ]
   },
   {
-    "en": "Material movement between sites",
-    "where": [
-      "/modules/logistics h3"
-    ]
-  },
-  {
     "en": "Transfer orders make an inter-site move a controlled transaction with both ends accounted for.",
     "where": [
       "/modules/logistics p"
-    ]
-  },
-  {
-    "en": "Transfer raised, dispatched and received",
-    "where": [
-      "/modules/logistics li"
     ]
   },
   {
@@ -11767,6 +12192,68 @@
     ]
   },
   {
+    "en": "Maintenance: An asset register that carries its history, Requests and work orders, Preventive plans that raise their own work, Calibration with certificates",
+    "where": [
+      "/modules/maintenance @aria-label"
+    ]
+  },
+  {
+    "en": "An asset register that carries its history",
+    "where": [
+      "/modules/maintenance b",
+      "/modules/maintenance h3"
+    ]
+  },
+  {
+    "en": "Assets with location, criticality and documents",
+    "where": [
+      "/modules/maintenance li",
+      "/modules/maintenance small"
+    ]
+  },
+  {
+    "en": "Requests and work orders",
+    "where": [
+      "/modules/maintenance b",
+      "/modules/maintenance h3"
+    ]
+  },
+  {
+    "en": "Requests raised from the field on a phone",
+    "where": [
+      "/modules/maintenance li",
+      "/modules/maintenance small"
+    ]
+  },
+  {
+    "en": "Preventive plans that raise their own work",
+    "where": [
+      "/modules/maintenance b",
+      "/modules/maintenance h3"
+    ]
+  },
+  {
+    "en": "Preventive plans per asset with interval and scope",
+    "where": [
+      "/modules/maintenance li",
+      "/modules/maintenance small"
+    ]
+  },
+  {
+    "en": "Calibration with certificates",
+    "where": [
+      "/modules/maintenance b",
+      "/modules/maintenance h3"
+    ]
+  },
+  {
+    "en": "Calibration schedule per instrument",
+    "where": [
+      "/modules/maintenance li",
+      "/modules/maintenance small"
+    ]
+  },
+  {
     "en": "Caspian ERP Maintenance showing overdue preventive work, open requests, calibration due and spares consumption",
     "where": [
       "/modules/maintenance @aria-label"
@@ -11984,21 +12471,9 @@
     ]
   },
   {
-    "en": "An asset register that carries its history",
-    "where": [
-      "/modules/maintenance h3"
-    ]
-  },
-  {
     "en": "Every piece of equipment as a record: what it is, where it is, and everything that has happened to it.",
     "where": [
       "/modules/maintenance p"
-    ]
-  },
-  {
-    "en": "Assets with location, criticality and documents",
-    "where": [
-      "/modules/maintenance li"
     ]
   },
   {
@@ -12020,21 +12495,9 @@
     ]
   },
   {
-    "en": "Requests and work orders",
-    "where": [
-      "/modules/maintenance h3"
-    ]
-  },
-  {
     "en": "Reactive work raised by anyone, triaged, assigned and closed with what was done.",
     "where": [
       "/modules/maintenance p"
-    ]
-  },
-  {
-    "en": "Requests raised from the field on a phone",
-    "where": [
-      "/modules/maintenance li"
     ]
   },
   {
@@ -12056,21 +12519,9 @@
     ]
   },
   {
-    "en": "Preventive plans that raise their own work",
-    "where": [
-      "/modules/maintenance h3"
-    ]
-  },
-  {
     "en": "Time-based and meter-based plans that generate the work rather than relying on a reminder.",
     "where": [
       "/modules/maintenance p"
-    ]
-  },
-  {
-    "en": "Preventive plans per asset with interval and scope",
-    "where": [
-      "/modules/maintenance li"
     ]
   },
   {
@@ -12092,21 +12543,9 @@
     ]
   },
   {
-    "en": "Calibration with certificates",
-    "where": [
-      "/modules/maintenance h3"
-    ]
-  },
-  {
     "en": "Instruments tracked with their calibration status, due dates and certificates.",
     "where": [
       "/modules/maintenance p"
-    ]
-  },
-  {
-    "en": "Calibration schedule per instrument",
-    "where": [
-      "/modules/maintenance li"
     ]
   },
   {
@@ -12629,6 +13068,68 @@
     ]
   },
   {
+    "en": "Manufacturing: Work orders that consume real stock, Bills of materials on the shared catalogue, Production lines with visible load, Quality control against the output",
+    "where": [
+      "/modules/manufacturing @aria-label"
+    ]
+  },
+  {
+    "en": "Work orders that consume real stock",
+    "where": [
+      "/modules/manufacturing b",
+      "/modules/manufacturing h3"
+    ]
+  },
+  {
+    "en": "Work orders with quantity, dates and status",
+    "where": [
+      "/modules/manufacturing li",
+      "/modules/manufacturing small"
+    ]
+  },
+  {
+    "en": "Bills of materials on the shared catalogue",
+    "where": [
+      "/modules/manufacturing b",
+      "/modules/manufacturing h3"
+    ]
+  },
+  {
+    "en": "Multi-component bills built from the shared item catalogue",
+    "where": [
+      "/modules/manufacturing li",
+      "/modules/manufacturing small"
+    ]
+  },
+  {
+    "en": "Production lines with visible load",
+    "where": [
+      "/modules/manufacturing b",
+      "/modules/manufacturing h3"
+    ]
+  },
+  {
+    "en": "Production lines as records with their own capacity view",
+    "where": [
+      "/modules/manufacturing li",
+      "/modules/manufacturing small"
+    ]
+  },
+  {
+    "en": "Quality control against the output",
+    "where": [
+      "/modules/manufacturing b",
+      "/modules/manufacturing h3"
+    ]
+  },
+  {
+    "en": "QC checks recorded against the work order",
+    "where": [
+      "/modules/manufacturing li",
+      "/modules/manufacturing small"
+    ]
+  },
+  {
     "en": "Caspian ERP Manufacturing showing work orders in progress, line load, component shortages and quality results",
     "where": [
       "/modules/manufacturing @aria-label"
@@ -12834,21 +13335,9 @@
     ]
   },
   {
-    "en": "Work orders that consume real stock",
-    "where": [
-      "/modules/manufacturing h3"
-    ]
-  },
-  {
     "en": "A job with its material, its line and its status, drawing from the same warehouse records as everything else.",
     "where": [
       "/modules/manufacturing p"
-    ]
-  },
-  {
-    "en": "Work orders with quantity, dates and status",
-    "where": [
-      "/modules/manufacturing li"
     ]
   },
   {
@@ -12870,21 +13359,9 @@
     ]
   },
   {
-    "en": "Bills of materials on the shared catalogue",
-    "where": [
-      "/modules/manufacturing h3"
-    ]
-  },
-  {
     "en": "BOM components are catalogue items, so availability is a fact rather than an assumption.",
     "where": [
       "/modules/manufacturing p"
-    ]
-  },
-  {
-    "en": "Multi-component bills built from the shared item catalogue",
-    "where": [
-      "/modules/manufacturing li"
     ]
   },
   {
@@ -12906,21 +13383,9 @@
     ]
   },
   {
-    "en": "Production lines with visible load",
-    "where": [
-      "/modules/manufacturing h3"
-    ]
-  },
-  {
     "en": "Define the lines you run and see what is scheduled on each.",
     "where": [
       "/modules/manufacturing p"
-    ]
-  },
-  {
-    "en": "Production lines as records with their own capacity view",
-    "where": [
-      "/modules/manufacturing li"
     ]
   },
   {
@@ -12942,21 +13407,9 @@
     ]
   },
   {
-    "en": "Quality control against the output",
-    "where": [
-      "/modules/manufacturing h3"
-    ]
-  },
-  {
     "en": "Inspection results attached to what was produced and the lot it came from.",
     "where": [
       "/modules/manufacturing p"
-    ]
-  },
-  {
-    "en": "QC checks recorded against the work order",
-    "where": [
-      "/modules/manufacturing li"
     ]
   },
   {
@@ -13351,6 +13804,68 @@
     ]
   },
   {
+    "en": "Procurement: Requisitions with a real approval path, Purchase orders that track to receipt, Goods receipts and three-way matching, Vendors, contracts and scorecards",
+    "where": [
+      "/modules/procurement @aria-label"
+    ]
+  },
+  {
+    "en": "Requisitions with a real approval path",
+    "where": [
+      "/modules/procurement b",
+      "/modules/procurement h3"
+    ]
+  },
+  {
+    "en": "Raised by the department that needs the item",
+    "where": [
+      "/modules/procurement li",
+      "/modules/procurement small"
+    ]
+  },
+  {
+    "en": "Purchase orders that track to receipt",
+    "where": [
+      "/modules/procurement b",
+      "/modules/procurement h3"
+    ]
+  },
+  {
+    "en": "Issued to a vendor from the register, with agreed terms",
+    "where": [
+      "/modules/procurement li",
+      "/modules/procurement small"
+    ]
+  },
+  {
+    "en": "Goods receipts and three-way matching",
+    "where": [
+      "/modules/procurement b",
+      "/modules/procurement h3"
+    ]
+  },
+  {
+    "en": "Receipts recorded at the warehouse, against the order",
+    "where": [
+      "/modules/procurement li",
+      "/modules/procurement small"
+    ]
+  },
+  {
+    "en": "Vendors, contracts and scorecards",
+    "where": [
+      "/modules/procurement b",
+      "/modules/procurement h3"
+    ]
+  },
+  {
+    "en": "Vendor register with contacts, terms and documents",
+    "where": [
+      "/modules/procurement li",
+      "/modules/procurement small"
+    ]
+  },
+  {
     "en": "Caspian ERP Procurement showing open purchase orders, requisitions awaiting approval, vendor performance and invoice matching",
     "where": [
       "/modules/procurement @aria-label"
@@ -13552,21 +14067,9 @@
     ]
   },
   {
-    "en": "Requisitions with a real approval path",
-    "where": [
-      "/modules/procurement h3"
-    ]
-  },
-  {
     "en": "Demand is raised where it happens, approved by the right person, and carries its justification forward.",
     "where": [
       "/modules/procurement p"
-    ]
-  },
-  {
-    "en": "Raised by the department that needs the item",
-    "where": [
-      "/modules/procurement li"
     ]
   },
   {
@@ -13588,21 +14091,9 @@
     ]
   },
   {
-    "en": "Purchase orders that track to receipt",
-    "where": [
-      "/modules/procurement h3"
-    ]
-  },
-  {
     "en": "Orders issued against approved requisitions, and followed to delivery.",
     "where": [
       "/modules/procurement p"
-    ]
-  },
-  {
-    "en": "Issued to a vendor from the register, with agreed terms",
-    "where": [
-      "/modules/procurement li"
     ]
   },
   {
@@ -13624,21 +14115,9 @@
     ]
   },
   {
-    "en": "Goods receipts and three-way matching",
-    "where": [
-      "/modules/procurement h3"
-    ]
-  },
-  {
     "en": "What arrived, checked against what was ordered and what was invoiced.",
     "where": [
       "/modules/procurement p"
-    ]
-  },
-  {
-    "en": "Receipts recorded at the warehouse, against the order",
-    "where": [
-      "/modules/procurement li"
     ]
   },
   {
@@ -13660,21 +14139,9 @@
     ]
   },
   {
-    "en": "Vendors, contracts and scorecards",
-    "where": [
-      "/modules/procurement h3"
-    ]
-  },
-  {
     "en": "One supplier register that holds the commercial relationship, not just a name and an address.",
     "where": [
       "/modules/procurement p"
-    ]
-  },
-  {
-    "en": "Vendor register with contacts, terms and documents",
-    "where": [
-      "/modules/procurement li"
     ]
   },
   {
@@ -14135,17 +14602,101 @@
     ]
   },
   {
-    "en": "Try the demo",
-    "where": [
-      "/pricing a",
-      "/pricing strong"
-    ]
-  },
-  {
     "en": "Talk to us",
     "where": [
       "/pricing a",
       "/pricing b"
+    ]
+  },
+  {
+    "en": "Who counts as a user: people who can sign in are counted; records without a sign-in and suspended members are not",
+    "where": [
+      "/pricing @aria-label"
+    ]
+  },
+  {
+    "en": "Active users",
+    "where": [
+      "/pricing div"
+    ]
+  },
+  {
+    "en": "Site Supervisor",
+    "where": [
+      "/pricing b"
+    ]
+  },
+  {
+    "en": "Can sign in",
+    "where": [
+      "/pricing small"
+    ]
+  },
+  {
+    "en": "Counted",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "Warehouse Controller",
+    "where": [
+      "/pricing b"
+    ]
+  },
+  {
+    "en": "Contractor on the personnel register",
+    "where": [
+      "/pricing b"
+    ]
+  },
+  {
+    "en": "No sign-in",
+    "where": [
+      "/pricing small"
+    ]
+  },
+  {
+    "en": "Not counted",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "Suspended member",
+    "where": [
+      "/pricing b"
+    ]
+  },
+  {
+    "en": "Access ended",
+    "where": [
+      "/pricing small"
+    ]
+  },
+  {
+    "en": "price per active user",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "Every module included",
+    "where": [
+      "/pricing div"
+    ]
+  },
+  {
+    "en": "VAT added on top",
+    "where": [
+      "/pricing small"
+    ]
+  },
+  {
+    "en": "Illustrative view with sample data.",
+    "where": [
+      "/pricing p",
+      "/security p"
     ]
   },
   {
@@ -14179,13 +14730,13 @@
     ]
   },
   {
-    "en": "No sign-up: choose",
+    "en": "Choose",
     "where": [
       "/pricing li"
     ]
   },
   {
-    "en": "on the sign-in page",
+    "en": "and enter a few details to open it",
     "where": [
       "/pricing li"
     ]
@@ -14335,15 +14886,9 @@
     ]
   },
   {
-    "en": "on the sign-in page to open a sample company with no sign-up. It is shared with other visitors, so never enter real or personal data. For a walkthrough,",
+    "en": ", tell us a little about your company, and a sample company opens straight away. It is shared with other visitors, so never enter real or personal data in it. Want to talk to someone?",
     "where": [
       "/pricing div"
-    ]
-  },
-  {
-    "en": "request a demo",
-    "where": [
-      "/pricing a"
     ]
   },
   {
@@ -14393,12 +14938,6 @@
     "en": "This policy explains what personal data Caspian ERP collects, why, and what you can do\n          about it. It covers this website (",
     "where": [
       "/privacy p"
-    ]
-  },
-  {
-    "en": "caspianerp.com",
-    "where": [
-      "/privacy strong"
     ]
   },
   {
@@ -14860,9 +15399,93 @@
     ]
   },
   {
-    "en": "An ERP holds your incidents, your medical records, your salaries and your contracts.\n        Hiding a menu item is not access control — so in Caspian ERP every read and write is\n        checked server-side against the permissions you granted.",
+    "en": "An ERP holds your incidents, your medical records, your salaries and your contracts.\n          Hiding a menu item is not access control — so in Caspian ERP every read and write is\n          checked server-side against the permissions you granted.",
     "where": [
       "/security p"
+    ]
+  },
+  {
+    "en": "Audit log showing an accepted invitation, a granted permission, a changed role and a suspended member",
+    "where": [
+      "/security @aria-label"
+    ]
+  },
+  {
+    "en": "Invitation accepted",
+    "where": [
+      "/security b"
+    ]
+  },
+  {
+    "en": "Verified email · R. Hasanov",
+    "where": [
+      "/security small"
+    ]
+  },
+  {
+    "en": "Member",
+    "where": [
+      "/security span"
+    ]
+  },
+  {
+    "en": "Permission granted",
+    "where": [
+      "/security b"
+    ]
+  },
+  {
+    "en": "Permits to Work · Update",
+    "where": [
+      "/security small"
+    ]
+  },
+  {
+    "en": "Role",
+    "where": [
+      "/security span"
+    ]
+  },
+  {
+    "en": "Role changed",
+    "where": [
+      "/security b"
+    ]
+  },
+  {
+    "en": "Site Supervisor · by L. Novruzova",
+    "where": [
+      "/security small"
+    ]
+  },
+  {
+    "en": "Member suspended",
+    "where": [
+      "/security b"
+    ]
+  },
+  {
+    "en": "Access ended immediately",
+    "where": [
+      "/security small"
+    ]
+  },
+  {
+    "en": "checks on every operation",
+    "where": [
+      "/security span"
+    ]
+  },
+  {
+    "en": "Checked on the server",
+    "where": [
+      "/security div"
+    ]
+  },
+  {
+    "en": "Read · Create · Update · Delete",
+    "where": [
+      "/security small"
     ]
   },
   {

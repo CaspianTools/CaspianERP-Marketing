@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" aria-current="page" href="/tr/modules">Modüller</a></li>
         <li><a class="nav-link" href="/tr/industries">Sektörler</a></li>
-        <li><a class="nav-link" href="/tr/security">Güvenlik</a></li>
         <li><a class="nav-link" href="/tr/pricing">Fiyatlandırma</a></li>
-        <li><a class="nav-link" href="/tr/about">Hakkımızda</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com/tr/welcome">Oturum açın</a>
-        <a class="btn btn-primary btn-sm" href="/tr/contact#demo">Demo talep edin <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/tr/demo">Demoyu deneyin <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menüyü aç" data-text-open="Menüyü aç" data-text-close="Menüyü kapat">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" aria-current="page" href="/tr/modules">Modüller</a>
     <a class="nav-link" href="/tr/industries">Sektörler</a>
-    <a class="nav-link" href="/tr/security">Güvenlik</a>
     <a class="nav-link" href="/tr/pricing">Fiyatlandırma</a>
-    <a class="nav-link" href="/tr/about">Hakkımızda</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Dokümantasyon</a>
     <a class="nav-link" href="/tr/contact">İletişim</a>
     <!--i18n:switcher-mobile-->
@@ -96,31 +92,47 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com/tr/welcome">Oturum açın</a>
-      <a class="btn btn-primary" href="/tr/contact#demo">Demo talep edin</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/tr/demo">Demoyu deneyin</a>
     </div>
   </div>
 </header>
 <main id="main">
 
   <section class="hero">
-    <div class="container">
-      <nav class="breadcrumb" aria-label="Site haritası yolu">
-        <a href="/tr/modules">Modüller</a>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-        <span aria-current="page">Üretim</span>
-      </nav>
-      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 4v11z"/><path d="M7 17h.01M13 17h.01M18 17h.01"/></svg>Üretim</span>
-      <h1>Gerçekten elinizde olan stoğu <span class="grad">tüketen bir üretim</span></h1>
-      <p class="hero-sub">Ürün ağacına dayanan, tanımlı üretim hatlarında yürütülen iş emirleri — kalite kontrol sonuçları ayrı bir kalite klasöründe değil, çıktının kendisinde tutulur.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="/tr/contact#demo">Demo talep edin</a>
-        <a class="btn btn-secondary btn-lg" href="https://docs.caspianerp.com">Dokümanları okuyun</a>
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <nav class="breadcrumb" aria-label="Site haritası yolu">
+          <a href="/tr/modules">Modüller</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          <span aria-current="page">Üretim</span>
+        </nav>
+        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 4v11z"/><path d="M7 17h.01M13 17h.01M18 17h.01"/></svg>Üretim</span>
+        <h1>Gerçekten elinizde olan stoğu <span class="grad">tüketen bir üretim</span></h1>
+        <p class="hero-sub">Ürün ağacına dayanan, tanımlı üretim hatlarında yürütülen iş emirleri — kalite kontrol sonuçları ayrı bir kalite klasöründe değil, çıktının kendisinde tutulur.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="https://app.caspianerp.com/tr/demo">Demoyu deneyin</a>
+          <a class="btn btn-secondary btn-lg" href="/tr/pricing">Fiyatları görün</a>
+        </div>
+        <p class="hero-note">Beş araç · Envanter stoğunu tüketir · Finansı gerçek maliyetle besler</p>
       </div>
-      <p class="hero-note">Beş araç · Envanter stoğunu tüketir · Finansı gerçek maliyetle besler</p>
+      <div class="hero-visual" role="img" aria-label="Üretim: Gerçek stoğu tüketen iş emirleri, Paylaşılan katalogdaki ürün ağaçları, Yükü görünen üretim hatları, Çıktıya karşı kalite kontrol">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 4v11z"/><path d="M7 17h.01M13 17h.01M18 17h.01"/></svg>Üretim<span class="badge badge-emerald">Her planda</span></div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm t-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="4" width="10" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M10 10h4M10 14h4"/></svg></span><div><b>Gerçek stoğu tüketen iş emirleri</b><small>Miktarı, tarihleri ve durumu olan iş emirleri</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span><div><b>Paylaşılan katalogdaki ürün ağaçları</b><small>Paylaşılan malzeme kataloğundan kurulan çok bileşenli ağaçlar</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 4v11z"/><path d="M7 17h.01M13 17h.01M18 17h.01"/></svg></span><div><b>Yükü görünen üretim hatları</b><small>Üretim hatları kendi kapasite görünümü olan kayıtlar olarak</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>Çıktıya karşı kalite kontrol</b><small>Kalite kontrolleri iş emrine bağlı kaydedilir</small></div></div>
+            </div>
+          </div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><div>Bağlantılı modüller<small><span>Envanter</span> · <span>Bakım</span> · <span>Finans</span></small></div></div>
+        </div>
+      </div>
     </div>
   </section>
   <div class="container mock-wrap">
-    <p class="small muted text-center">Örnek verilerle açıklayıcı ürün görünümü. <a href="/tr/contact#demo">Canlı bir tanıtım talep edin</a>.</p>
+    <p class="small muted text-center">Örnek verilerle açıklayıcı ürün görünümü. <a href="https://app.caspianerp.com/tr/demo">Canlı demoyu deneyin</a>.</p>
     <div class="mock reveal" role="img" aria-label="Devam eden iş emirlerini, hat yükünü, bileşen eksiklerini ve kalite sonuçlarını gösteren Caspian ERP Üretim">
       <div class="mock-bar" aria-hidden="true">
         <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
@@ -502,14 +514,14 @@
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Sorunuz mu var? Ürünü birlikte gezelim mi?</p>
+        <p class="footer-kicker">Kendiniz görün</p>
         <h2>Tüm operasyon için tek sistem.</h2>
       </div>
       <div>
-        <p>Operasyonunuzun nasıl işlediğini bize anlatın. İlgili iş akışlarını inceleyelim, verilerinizi gözden geçirelim ve ekibimizle sonraki adımları birlikte belirleyelim.</p>
+        <p>Demo şirketi açın ve her modülü örnek verilerle keşfedin — satış görüşmesine gerek yok. Biriyle konuşmak mı istiyorsunuz? <a href="/tr/contact">Bize ulaşın</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/tr/contact#demo">Demo talep edin <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Dokümanları okuyun</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/tr/demo">Demoyu deneyin <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/tr/pricing">Fiyatları görün</a>
         </div>
       </div>
     </div>
@@ -545,15 +557,14 @@
         <ul>
           <li><a href="/tr/about">Hakkımızda</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/tr/contact">İletişim</a></li>
-          <li><a href="/tr/contact#demo">Demo talep edin</a></li>
+          <li><a href="/tr/contact">Bize ulaşın</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Başlayın</h4>
         <ul>
           <li><a href="https://app.caspianerp.com/tr/welcome">Oturum açın</a></li>
-          <li><a href="/tr/contact#demo">Demo talep edin</a></li>
+          <li><a href="https://app.caspianerp.com/tr/demo">Demoyu deneyin</a></li>
           <li><a href="https://docs.caspianerp.com">Dokümantasyon</a></li>
           <li><a href="https://admin.caspianerp.com">Yönetim portalı</a></li>
           <li><a href="/tr/pricing#faq">Fiyat soruları</a></li>
@@ -570,6 +581,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 </body>
 </html>

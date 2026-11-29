@@ -56,7 +56,16 @@ the status tints only where they mean something. There are no gradients on text 
 
 - **Sections** are `.section` (fluid 64–120px block padding) or `.section-tight`; `.section-soft`
   puts a section on `--cream`. Long pages alternate white / cream / dark so no two adjacent
-  sections share a background.
+  sections share a background. **No two dark blocks ever touch** — two `.dark-section`s in a row,
+  or a dark last section against the dark footer. Put a white or cream section between them.
+- **Every hero has something on its right** (owner, 2026-11-29). Inner pages use `.hero-split`: the
+  copy in `.hero-copy`, and a `.hero-visual` — a `.collage` (panel + optional `.collage-badge` +
+  `.collage-note`) built from `.hv-row` (icon, two lines, badge), `.hv-grid`/`.hv-tile` (module or
+  industry tiles with skeleton `.hv-bars`) or `.hv-field`/`.hv-lines` (an email being written).
+  The visual is `role="img"` with an `aria-label`, its interior `aria-hidden`, and anything with
+  invented names or values carries the "Illustrative view with sample data." caption. Below 980px
+  it drops under the copy; below 560px tiles turn into compact rows. The home page keeps its bento.
+  Legal pages (`/privacy`, `/terms`) have no hero, only a reading column, on purpose.
 - **Section headings** use `.section-head` — **left-aligned by default**, max 760px, with an
   optional `.eyebrow` above the `<h2>` and a muted paragraph below. `.section-head.center` centres
   it; `.section-head.split` is the magazine layout: heading in the left column, paragraph (and
@@ -79,7 +88,10 @@ the status tints only where they mean something. There are no gradients on text 
   no border and no shadow, so it sits on whatever ground the page starts with — the `--paper` hero
   on the home page, white elsewhere. Once scrolled (`.is-stuck`) it takes a translucent white
   ground and a hairline so it stays legible over dark sections. `.nav` is a three-track grid
-  (`1fr auto 1fr`): brand left, `.nav-links` centred, `.nav-actions` right. The current page's link
+  (`1fr auto 1fr`): brand left, `.nav-links` centred, `.nav-actions` right. The header links are
+  **Modules, Industries and Pricing** only; Security and About live in the footer alone, in the
+  header and the drawer alike (owner, 2026-11-29). The primary header button is **Try the demo**,
+  linking to the app's demo flow. The current page's link
   is a filled indigo pill (`aria-current="page"`). Below 900px the middle track is empty and
   collapses, leaving the brand and the round menu button at the edges; the mobile drawer is a
   rounded card below the bar. There is no announcement bar.
@@ -94,7 +106,10 @@ the status tints only where they mean something. There are no gradients on text 
 - **The footer** (`.site-footer`) is a dark rounded card, inset like a dark section, and it carries
   the site's closing call to action: `.footer-hero` (kicker, oversized `<h2>`, paragraph and two
   buttons) above the five-column `.footer-grid` and the `.footer-bottom` bar. Because the footer
-  is the CTA, pages no longer end with a separate dark CTA band. The brand column holds the logo
+  is the CTA, pages no longer end with a separate dark CTA band. Its two buttons are **Try the demo**
+  and **See pricing**, and its paragraph carries the one small **Contact us** link (re-coloured
+  `#c7d2fe` on ink). Because the footer is dark, **a page's last section is never dark** — that is
+  the same "two dark blocks touching" rule as below. The brand column holds the logo
   alone — no tagline, no credit paragraph.
 - **Breadcrumbs** (`.breadcrumb`) sit above the `<h1>` on the per-module pages only, left-aligned
   to match the hero. Links are indigo; the chevron is `--slate-300`.
@@ -129,7 +144,9 @@ The home page follows a fixed rhythm, and every section is numbered in its eyebr
 
 Each of the twelve pages under `/modules/` uses the same section order, and the order is the
 argument: hero → app mock → the problem → what it does → process flow → every tool → how it
-connects (dark) → who uses it → what you can configure → FAQ → CTA band (dark). Backgrounds
+connects (dark) → who uses it → what you can configure → FAQ, and the dark footer closes it. The
+hero's right half shows the module's four main capabilities (the first four "What it does" cards)
+and the three modules it connects to — see the split hero above. Backgrounds
 alternate white / soft / dark so no two adjacent sections share one.
 
 - The **app mock** (`.mock-*`) sits in an 8px ink frame with a 36px radius — the one device
@@ -205,7 +222,9 @@ about 0.6s. All of it lives in §20 of `site.css`.
 
 ### Marketing audit update (2026-09-06)
 
-- Primary acquisition actions request a demo; sign-in links open the application. Documentation
+- Primary acquisition actions are **Try the demo**, straight into the app's demo flow (owner,
+  2026-11-29: no demo requests); secondary actions are **See pricing**. No public page carries a
+  "Read the docs" button — the docs are for customers and sit behind a sign-in. Documentation
   and the admin portal are linked from the footer, with docs also in the mobile menu.
 - Pricing shows the three decided tiers — Demo (free), Paid (per active user per month, every
   module, plus VAT; the figure is live from the app) and Enterprise (talk to us) — in the existing

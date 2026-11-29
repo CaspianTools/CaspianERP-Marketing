@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20260908">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -45,9 +45,7 @@
       <ul class="nav-links">
         <li><a class="nav-link" aria-current="page" href="/de/modules">Module</a></li>
         <li><a class="nav-link" href="/de/industries">Branchen</a></li>
-        <li><a class="nav-link" href="/de/security">Sicherheit</a></li>
         <li><a class="nav-link" href="/de/pricing">Preise</a></li>
-        <li><a class="nav-link" href="/de/about">Über uns</a></li>
       </ul>
       <div class="nav-actions">
         <!--i18n:switcher-->
@@ -65,7 +63,7 @@
         </details>
         <!--/i18n:switcher-->
         <a class="btn btn-ghost btn-sm" href="https://app.caspianerp.com/de/welcome">Anmelden</a>
-        <a class="btn btn-primary btn-sm" href="/de/contact#demo">Demo anfragen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="https://app.caspianerp.com/de/demo">Demo ausprobieren <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menü öffnen" data-text-open="Menü öffnen" data-text-close="Menü schließen">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -75,9 +73,7 @@
   <div class="mobile-menu" id="mobile-menu">
     <a class="nav-link" aria-current="page" href="/de/modules">Module</a>
     <a class="nav-link" href="/de/industries">Branchen</a>
-    <a class="nav-link" href="/de/security">Sicherheit</a>
     <a class="nav-link" href="/de/pricing">Preise</a>
-    <a class="nav-link" href="/de/about">Über uns</a>
     <a class="nav-link" href="https://docs.caspianerp.com">Dokumentation</a>
     <a class="nav-link" href="/de/contact">Kontakt</a>
     <!--i18n:switcher-mobile-->
@@ -96,31 +92,47 @@
     <!--/i18n:switcher-mobile-->
     <div class="mobile-cta">
       <a class="btn btn-secondary" href="https://app.caspianerp.com/de/welcome">Anmelden</a>
-      <a class="btn btn-primary" href="/de/contact#demo">Demo anfragen</a>
+      <a class="btn btn-primary" href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a>
     </div>
   </div>
 </header>
 <main id="main">
 
   <section class="hero">
-    <div class="container">
-      <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
-        <a href="/de/modules">Module</a>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-        <span aria-current="page">HSEQ</span>
-      </nav>
-      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Gesundheit, Sicherheit, Umwelt und Qualität</span>
-      <h1>Sicherheit, die auf <span class="grad">Live-Daten läuft, nicht auf Ordnern</span></h1>
-      <p class="hero-sub">Erlaubnisse, Risikobeurteilungen, Beobachtungen, Ereignisse und Untersuchungen in einem Register — gezeichnet von Personen, deren Qualifikation das System bereits kennt.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="/de/contact#demo">Demo anfragen</a>
-        <a class="btn btn-secondary btn-lg" href="https://docs.caspianerp.com">Dokumentation lesen</a>
+    <div class="container hero-split">
+      <div class="hero-copy">
+        <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
+          <a href="/de/modules">Module</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          <span aria-current="page">HSEQ</span>
+        </nav>
+        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Gesundheit, Sicherheit, Umwelt und Qualität</span>
+        <h1>Sicherheit, die auf <span class="grad">Live-Daten läuft, nicht auf Ordnern</span></h1>
+        <p class="hero-sub">Erlaubnisse, Risikobeurteilungen, Beobachtungen, Ereignisse und Untersuchungen in einem Register — gezeichnet von Personen, deren Qualifikation das System bereits kennt.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a>
+          <a class="btn btn-secondary btn-lg" href="/de/pricing">Preise ansehen</a>
+        </div>
+        <p class="hero-note">Neun Werkzeuge · Für erlaubnispflichtigen Betrieb gebaut · Liest Qualifikation aus HR</p>
       </div>
-      <p class="hero-note">Neun Werkzeuge · Für erlaubnispflichtigen Betrieb gebaut · Liest Qualifikation aus HR</p>
+      <div class="hero-visual" role="img" aria-label="Gesundheit, Sicherheit, Umwelt und Qualität: Risikobeurteilungen mit echten Maßnahmen, Arbeitserlaubnisse, gezeichnet von benannten Personen, Beobachtungen, die zum Trend werden, Ereignisse und Untersuchungen, die abschließen">
+        <div class="collage" aria-hidden="true">
+          <div class="panel">
+            <div class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Gesundheit, Sicherheit, Umwelt und Qualität<span class="badge badge-emerald">In jedem Tarif</span></div>
+            <div class="panel-body">
+              <div class="hv-row"><span class="icon-tile sm t-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span><div><b>Risikobeurteilungen mit echten Maßnahmen</b><small>Gefährdung, Risikobewertung und Maßnahmen je Tätigkeit erfasst</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><div><b>Arbeitserlaubnisse, gezeichnet von benannten Personen</b><small>Erlaubnisarten, konfiguriert nach der tatsächlichen Arbeitsweise Ihres Betriebs</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Beobachtungen, die zum Trend werden</b><small>Am Arbeitsplatz aus dem Handy-Browser eingereicht</small></div></div>
+              <div class="hv-row"><span class="icon-tile sm t-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></span><div><b>Ereignisse und Untersuchungen, die abschließen</b><small>Ereignisdatensatz mit Klassifizierung, Standort und Sofortmaßnahmen</small></div></div>
+            </div>
+          </div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><div>Verbunden mit<small><span>Personalwesen</span> · <span>Instandhaltung</span> · <span>Effizienz</span></small></div></div>
+        </div>
+      </div>
     </div>
   </section>
   <div class="container mock-wrap">
-    <p class="small muted text-center">Beispielhafte Produktansicht mit Musterdaten. <a href="/de/contact#demo">Live-Rundgang anfragen</a>.</p>
+    <p class="small muted text-center">Beispielhafte Produktansicht mit Musterdaten. <a href="https://app.caspianerp.com/de/demo">Live-Demo ausprobieren</a>.</p>
     <div class="mock reveal" role="img" aria-label="Caspian ERP HSEQ mit offenen Arbeitserlaubnissen, Ereignisstatus, Beobachtungstrend und überfälligen Maßnahmen">
       <div class="mock-bar" aria-hidden="true">
         <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
@@ -555,14 +567,14 @@
   <div class="container">
     <div class="footer-hero">
       <div>
-        <p class="footer-kicker">Eine Frage? Oder lieber ein Rundgang?</p>
+        <p class="footer-kicker">Überzeugen Sie sich selbst</p>
         <h2>Ein System für den gesamten Betrieb.</h2>
       </div>
       <div>
-        <p>Erzählen Sie uns, wie Ihr Betrieb läuft. Wir sehen uns die passenden Arbeitsabläufe an, prüfen Ihre Daten und stimmen mit unserem Team die nächsten Schritte ab.</p>
+        <p>Öffnen Sie das Demo-Unternehmen und erkunden Sie jedes Modul mit Musterdaten — ganz ohne Verkaufsgespräch. Möchten Sie mit jemandem sprechen? <a href="/de/contact">Kontaktieren Sie uns</a>.</p>
         <div class="footer-actions">
-          <a class="btn btn-onDark btn-lg" href="/de/contact#demo">Demo anfragen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn btn-outline-onDark btn-lg" href="https://docs.caspianerp.com">Dokumentation lesen</a>
+          <a class="btn btn-onDark btn-lg" href="https://app.caspianerp.com/de/demo">Demo ausprobieren <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline-onDark btn-lg" href="/de/pricing">Preise ansehen</a>
         </div>
       </div>
     </div>
@@ -598,15 +610,14 @@
         <ul>
           <li><a href="/de/about">Über uns</a></li>
           <li><a href="https://caspiantools.com" rel="noopener">CaspianTools</a></li>
-          <li><a href="/de/contact">Kontakt</a></li>
-          <li><a href="/de/contact#demo">Demo anfragen</a></li>
+          <li><a href="/de/contact">Kontaktieren Sie uns</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Erste Schritte</h4>
         <ul>
           <li><a href="https://app.caspianerp.com/de/welcome">Anmelden</a></li>
-          <li><a href="/de/contact#demo">Demo anfragen</a></li>
+          <li><a href="https://app.caspianerp.com/de/demo">Demo ausprobieren</a></li>
           <li><a href="https://docs.caspianerp.com">Dokumentation</a></li>
           <li><a href="https://admin.caspianerp.com">Admin-Portal</a></li>
           <li><a href="/de/pricing#faq">Fragen zu Preisen</a></li>
@@ -623,6 +634,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=20260908" defer></script>
+<script src="/assets/js/site.js?v=20261129" defer></script>
 </body>
 </html>
