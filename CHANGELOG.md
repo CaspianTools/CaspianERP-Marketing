@@ -18,6 +18,8 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
   company stops paying (7 days' grace, then read-only with export, nothing deleted).
 - `site.css` → `20261129.2`, `pricing.js` → `20261129`; translations for the new strings in all
   six languages, and the generated pages rebuilt.
+- **Documentation left the mobile menu** (owner, 2026-11-29). The docs are customer-only, so a
+  visitor opening the drawer hit a login wall; the footer's Documentation link stays for customers.
 - **"Try the demo" replaces every "Request a demo"; no more demo requests** (owner, 2026-11-29).
   Visitors open the demo themselves through the app's own flow, which asks for their details.
   - Header button, drawer, home hero, the "How it works" button, every module page, Industries,

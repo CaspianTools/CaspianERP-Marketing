@@ -225,7 +225,7 @@ about 0.6s. All of it lives in §20 of `site.css`.
 - Primary acquisition actions are **Try the demo**, straight into the app's demo flow (owner,
   2026-11-29: no demo requests); secondary actions are **See pricing**. No public page carries a
   "Read the docs" button — the docs are for customers and sit behind a sign-in. Documentation
-  and the admin portal are linked from the footer, with docs also in the mobile menu.
+  and the admin portal are linked from the footer only — not from the header or the mobile menu.
 - Pricing shows the three decided tiers — Demo (free), Paid (per active user, monthly or yearly,
   every module; the figures are live from the app, which takes them from Stripe) and Enterprise
   (talk to us) — in the existing `.price-grid`, with Paid as the featured card. No trial

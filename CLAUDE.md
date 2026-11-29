@@ -52,7 +52,8 @@ This file is the central index, while each supporting document keeps its purpose
   linking to `https://app.caspianerp.com/demo` (the generator localizes it to `/<lang>/demo`), the
   app's own flow that asks for the visitor's details. `/contact` stays for people who want to talk
   to someone, reached by one small **Contact us** link in the footer. No public page has a
-  "Read the docs" button — docs are customer-only; the secondary action is **See pricing**.
+  "Read the docs" button and the mobile menu has no Documentation link — docs are customer-only and
+  linked from the footer alone; the secondary action is **See pricing**.
   Security and About are footer-only links, never in the header or drawer. Every hero has a
   visual on its right and no two dark blocks touch — both rules are in DESIGN.
 - The contact form validates and previews email drafts, with mail-app and webmail-copy actions.
