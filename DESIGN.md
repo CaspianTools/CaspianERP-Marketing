@@ -226,9 +226,18 @@ about 0.6s. All of it lives in §20 of `site.css`.
   2026-11-29: no demo requests); secondary actions are **See pricing**. No public page carries a
   "Read the docs" button — the docs are for customers and sit behind a sign-in. Documentation
   and the admin portal are linked from the footer only — not from the header or the mobile menu.
-- Pricing shows the three decided tiers — Demo (free), Paid (per active user per month, every
-  module, plus VAT; the figure is live from the app) and Enterprise (talk to us) — in the existing
-  `.price-grid`, with Paid as the featured card. No trial durations or implementation-time promises.
+- Pricing shows the three decided tiers — Demo (free), Paid (per active user, monthly or yearly,
+  every module; the figures are live from the app, which takes them from Stripe) and Enterprise
+  (talk to us) — in the existing `.price-grid`, with Paid as the featured card. No trial
+  durations or implementation-time promises, and no VAT claim (no tax is added at checkout).
+  Under the monthly figure, `.price-alt` carries the yearly one ("or $100 per user / year", with
+  "(2 months free)" shown only when the two prices work out at exactly that). Below it,
+  `.seat-calc` is the user-count calculator: a label row with the count in an `<output>`, a
+  full-width range input (1–200, `accent-color: var(--indigo-500)`) and the monthly and yearly
+  totals as `.seat-calc-total`. It is a bordered 12px-radius panel, translucent white on the
+  dark featured card. Both stay `hidden` until `pricing.js` has a live price, so without
+  JavaScript the card reads "Priced per active user, monthly or yearly". Every word in them is
+  in the page, so the generator translates it; the script writes only numbers.
 - The home hero introduces industrial and field operations. Tool-count bars are removed;
   the module ticker is a static wrapping list. Product representations carry sample-data labels.
 - The email composer validates and previews a draft, then offers explicit email and copy actions.

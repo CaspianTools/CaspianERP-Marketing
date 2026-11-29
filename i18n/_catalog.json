@@ -14617,7 +14617,8 @@
   {
     "en": "Active users",
     "where": [
-      "/pricing div"
+      "/pricing div",
+      "/pricing span"
     ]
   },
   {
@@ -14687,7 +14688,7 @@
     ]
   },
   {
-    "en": "VAT added on top",
+    "en": "Monthly or yearly",
     "where": [
       "/pricing small"
     ]
@@ -14754,13 +14755,43 @@
     ]
   },
   {
-    "en": "per active user / month + VAT",
+    "en": "per user / month",
     "where": [
       "/pricing span"
     ]
   },
   {
-    "en": "Priced per active user, per month, plus VAT",
+    "en": "Priced per active user, monthly or yearly",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "or",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "per user / year",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "(2 months free)",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "per month",
+    "where": [
+      "/pricing span"
+    ]
+  },
+  {
+    "en": "per year",
     "where": [
       "/pricing span"
     ]
@@ -14784,7 +14815,7 @@
     ]
   },
   {
-    "en": "VAT added at your country’s rate",
+    "en": "Pay monthly or yearly, and cancel at any time",
     "where": [
       "/pricing li"
     ]
@@ -14862,13 +14893,49 @@
     ]
   },
   {
-    "en": "Is VAT included?",
+    "en": "How do we subscribe?",
     "where": [
       "/pricing summary"
     ]
   },
   {
-    "en": "No. VAT is added at the rate that applies in your country.",
+    "en": "Sign in and create your workspace, then the owner or an admin opens Settings → Billing, chooses monthly or yearly and pays by card. The company subscribes once, for all its active users.",
+    "where": [
+      "/pricing div"
+    ]
+  },
+  {
+    "en": "What happens when we add or remove a user?",
+    "where": [
+      "/pricing summary"
+    ]
+  },
+  {
+    "en": "The subscription follows your active users straight away. A user you add is charged for the rest of the current period; a user you remove is credited against your next invoice.",
+    "where": [
+      "/pricing div"
+    ]
+  },
+  {
+    "en": "Is tax added at checkout?",
+    "where": [
+      "/pricing summary"
+    ]
+  },
+  {
+    "en": "No. You pay the price shown per user.",
+    "where": [
+      "/pricing div"
+    ]
+  },
+  {
+    "en": "What if we stop paying?",
+    "where": [
+      "/pricing summary"
+    ]
+  },
+  {
+    "en": "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.",
     "where": [
       "/pricing div"
     ]

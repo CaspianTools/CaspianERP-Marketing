@@ -36,12 +36,18 @@ This file is the central index, while each supporting document keeps its purpose
   telephone links, office address, map or invitation to visit. Use email and the self-service demo.
   Existing Bursa legal references are not proof of an office or verified registered address.
 - Pricing was decided on 2026-09-26: three tiers. **Demo** is free (the open demo company in the
-  app, reached by "Try the demo" on its sign-in page). **Paid** is one price per active user per
-  month, every module included, VAT added on top. **Enterprise** is "talk to us". Never write the
-  Paid figure into a page: the owner sets it in the admin panel (Plans → Paid) and
-  `assets/js/pricing.js` reads it from the app's public `GET /api/public/site`, so the site follows
-  a price change without an edit. The static fallback names the model, not a number. Still no
-  invented discounts, plan allocations or trial durations.
+  app, reached by "Try the demo" on its sign-in page). **Paid** is per active user, every module
+  included. **Enterprise** is "talk to us". Since 2026-11-29 (the owner's Stripe brief) Paid is
+  **$10 per user a month or $100 per user a year (2 months free)**, sold through Stripe, with
+  **no tax added at checkout** — so the site makes no VAT claim. Never write the figures into a
+  page: they live in Stripe, the admin panel's *Sync from Stripe* copies them to the platform
+  settings, and `assets/js/pricing.js` reads them from the app's public `GET /api/public/site`
+  (`perUserMonthly`, `perUserYearly`), so the site follows a price change without an edit. The
+  page's user-count slider multiplies them. The static fallback names the model, not a number.
+  "(2 months free)" is in the page but shown only when the two prices work out at that. Paid's
+  *Get started* goes to the app's sign-in; the company subscribes in the app (Settings →
+  Billing). A cancelled Stripe checkout returns to `/pricing`. Still no invented discounts, plan
+  allocations or trial durations.
 - **No demo requests** (owner, 2026-11-29). Every former "Request a demo" is **Try the demo**,
   linking to `https://app.caspianerp.com/demo` (the generator localizes it to `/<lang>/demo`), the
   app's own flow that asks for the visitor's details. `/contact` stays for people who want to talk
