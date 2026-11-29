@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129.2">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -117,7 +117,7 @@
             </div>
           </div>
           <div class="collage-badge"><b>1</b><span>prix par utilisateur actif</span></div>
-          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Tous les modules inclus<small>TVA en sus</small></div></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Tous les modules inclus<small>Mensuel ou annuel</small></div></div>
         </div>
         <p class="hero-visual-cap" aria-hidden="true">Vue illustrative avec des données d’exemple.</p>
       </div>
@@ -138,14 +138,21 @@
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Payée</p><p class="price-desc">Votre propre espace de travail, pour toute votre équipe.</p></div>
-<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>par utilisateur actif / mois + TVA</span><span data-price-fallback>Prix par utilisateur actif et par mois, TVA en sus</span></p>
+<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>par utilisateur / mois</span><span data-price-fallback>Prix par utilisateur actif, mensuel ou annuel</span></p>
+<p class="price-alt" data-live-yearly hidden><span>ou</span> <b data-live-price-yearly></b> <span>par utilisateur / an</span> <span data-live-saving hidden>(2 mois offerts)</span></p>
+<div class="seat-calc" data-seat-calc hidden>
+<label class="seat-calc-label" for="seat-count"><span>Utilisateurs actifs</span> <output data-seat-count for="seat-count">10</output></label>
+<input type="range" id="seat-count" min="1" max="200" step="1" value="10" data-seat-range>
+<p class="seat-calc-total"><b data-seat-total-month></b> <span>par mois</span></p>
+<p class="seat-calc-total" data-seat-yearly hidden><span>ou</span> <b data-seat-total-year></b> <span>par an</span></p>
+</div>
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Tous les modules inclus, sans options payantes</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Ne payez que pour les personnes qui peuvent se connecter</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Les fiches des personnes sans accès ne coûtent rien</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>TVA ajoutée au taux de votre pays</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Payez au mois ou à l’année, et résiliez à tout moment</li>
 </ul>
-<a class="btn btn-primary" href="/fr/contact?interest=pricing#message">Commencer</a>
+<a class="btn btn-primary" href="https://app.caspianerp.com/fr/welcome">Commencer</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Entreprise</p><p class="price-desc">Pour les grandes organisations et les activités multisites.</p></div>
@@ -163,7 +170,10 @@
 <div class="faq">
 <details><summary>Qui compte comme utilisateur ?</summary><div class="faq-body">Toute personne qui peut se connecter à votre espace de travail. Les personnes dont vous tenez les fiches sans leur donner d’accès, comme les sous-traitants de votre registre du personnel, ne comptent pas, et une personne suspendue ou désactivée cesse de compter.</div></details>
 <details><summary>Tous les modules sont-ils inclus ?</summary><div class="faq-body">Oui. Le prix par utilisateur couvre tous les modules, sans option à acheter. <a href="/fr/modules">Voir les modules</a>.</div></details>
-<details><summary>La TVA est-elle incluse ?</summary><div class="faq-body">Non. La TVA est ajoutée au taux applicable dans votre pays.</div></details>
+<details><summary>Comment s’abonner ?</summary><div class="faq-body">Connectez-vous et créez votre espace de travail, puis le propriétaire ou un administrateur ouvre Paramètres → Facturation, choisit mensuel ou annuel et paie par carte. L’entreprise s’abonne une seule fois, pour tous ses utilisateurs actifs.</div></details>
+<details><summary>Que se passe-t-il quand nous ajoutons ou retirons un utilisateur ?</summary><div class="faq-body">L’abonnement suit aussitôt vos utilisateurs actifs. Un utilisateur ajouté est facturé pour le reste de la période en cours ; un utilisateur retiré est crédité sur votre prochaine facture.</div></details>
+<details><summary>Une taxe est-elle ajoutée au paiement ?</summary><div class="faq-body">Non. Vous payez le prix affiché par utilisateur.</div></details>
+<details><summary>Que se passe-t-il si nous arrêtons de payer ?</summary><div class="faq-body">Si un paiement échoue, tout continue de fonctionner pendant 7 jours, le temps de mettre à jour la carte. Ensuite, ou si vous résiliez, votre espace de travail passe en lecture seule : vous pouvez toujours consulter et exporter toutes vos données, et rien n’est supprimé.</div></details>
 <details><summary>Peut-on essayer d’abord ?</summary><div class="faq-body">Oui. Choisissez <a href="https://app.caspianerp.com/fr/demo">Essayer la démo</a>, parlez-nous un peu de votre entreprise, et une entreprise d’exemple s’ouvre aussitôt. Elle est partagée avec les autres visiteurs : n’y saisissez jamais de données réelles ou personnelles. Envie de parler à quelqu’un ? <a href="/fr/contact">Contactez-nous</a>.</div></details>
 <details><summary>Et la migration et le démarrage ?</summary><div class="faq-body">Dites-nous quels systèmes et tableurs vous utilisez aujourd’hui. La migration, la configuration, la formation et le support sont discutés avec vous avant de commencer.</div></details>
 <details><summary>Quand l’offre Entreprise est-elle le bon choix ?</summary><div class="faq-body">Lorsque vous avez besoin de conditions convenues avec votre organisation, par exemple pour un grand nombre d’utilisateurs ou plusieurs sites. <a href="/fr/contact?interest=pricing#message">Parlez-nous</a>.</div></details>
@@ -241,6 +251,6 @@
   </div>
 </footer>
 <script src="/assets/js/site.js?v=20261129" defer></script>
-<script src="/assets/js/pricing.js?v=20260926" defer></script>
+<script src="/assets/js/pricing.js?v=20261129" defer></script>
 </body>
 </html>

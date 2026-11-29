@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129.2">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -117,7 +117,7 @@
             </div>
           </div>
           <div class="collage-badge"><b>1</b><span>pris per aktiv bruker</span></div>
-          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Alle moduler inkludert<small>MVA kommer i tillegg</small></div></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Alle moduler inkludert<small>Månedlig eller årlig</small></div></div>
         </div>
         <p class="hero-visual-cap" aria-hidden="true">Illustrerende visning med eksempeldata.</p>
       </div>
@@ -138,14 +138,21 @@
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Betalt</p><p class="price-desc">Deres eget arbeidsområde, for hele teamet.</p></div>
-<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>per aktive bruker / måned + mva</span><span data-price-fallback>Pris per aktive bruker per måned, pluss mva</span></p>
+<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>per bruker / måned</span><span data-price-fallback>Pris per aktiv bruker, månedlig eller årlig</span></p>
+<p class="price-alt" data-live-yearly hidden><span>eller</span> <b data-live-price-yearly></b> <span>per bruker / år</span> <span data-live-saving hidden>(2 måneder gratis)</span></p>
+<div class="seat-calc" data-seat-calc hidden>
+<label class="seat-calc-label" for="seat-count"><span>Aktive brukere</span> <output data-seat-count for="seat-count">10</output></label>
+<input type="range" id="seat-count" min="1" max="200" step="1" value="10" data-seat-range>
+<p class="seat-calc-total"><b data-seat-total-month></b> <span>per måned</span></p>
+<p class="seat-calc-total" data-seat-yearly hidden><span>eller</span> <b data-seat-total-year></b> <span>per år</span></p>
+</div>
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Alle moduler inkludert, ingen tillegg</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Betal bare for personer som kan logge inn</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Oppføringer for personer uten innlogging koster ingenting</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Mva etter satsen i ditt land</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Betal månedlig eller årlig, og avslutt når som helst</li>
 </ul>
-<a class="btn btn-primary" href="/nb/contact?interest=pricing#message">Kom i gang</a>
+<a class="btn btn-primary" href="https://app.caspianerp.com/nb/welcome">Kom i gang</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Enterprise</p><p class="price-desc">For store organisasjoner og virksomheter med flere lokasjoner.</p></div>
@@ -163,7 +170,10 @@
 <div class="faq">
 <details><summary>Hvem regnes som bruker?</summary><div class="faq-body">Alle som kan logge inn i arbeidsområdet deres. Personer dere fører oppføringer for uten å gi dem innlogging, for eksempel innleide i personalregisteret, teller ikke, og den som suspenderes eller avsluttes, slutter å telle.</div></details>
 <details><summary>Er alle moduler inkludert?</summary><div class="faq-body">Ja. Prisen per bruker dekker alle moduler, og det finnes ingen tillegg å kjøpe. <a href="/nb/modules">Se modulene</a>.</div></details>
-<details><summary>Er mva inkludert?</summary><div class="faq-body">Nei. Mva legges til etter satsen som gjelder i ditt land.</div></details>
+<details><summary>Hvordan abonnerer vi?</summary><div class="faq-body">Logg inn og opprett arbeidsområdet ditt, så åpner eieren eller en administrator Innstillinger → Fakturering, velger månedlig eller årlig og betaler med kort. Bedriften abonnerer én gang, for alle sine aktive brukere.</div></details>
+<details><summary>Hva skjer når vi legger til eller fjerner en bruker?</summary><div class="faq-body">Abonnementet følger de aktive brukerne med en gang. En bruker du legger til, belastes for resten av gjeldende periode; en bruker du fjerner, krediteres på neste faktura.</div></details>
+<details><summary>Legges det til skatt i kassen?</summary><div class="faq-body">Nei. Du betaler prisen som vises per bruker.</div></details>
+<details><summary>Hva skjer hvis vi slutter å betale?</summary><div class="faq-body">Hvis en betaling mislykkes, fungerer alt i 7 dager mens du oppdaterer kortet. Etter det, eller hvis du avslutter, blir arbeidsområdet skrivebeskyttet: du kan fortsatt se og eksportere alle dataene dine, og ingenting slettes.</div></details>
 <details><summary>Kan vi prøve først?</summary><div class="faq-body">Ja. Velg <a href="https://app.caspianerp.com/nb/demo">Prøv demoen</a>, fortell litt om bedriften din, så åpnes en eksempelbedrift med en gang. Den deles med andre besøkende, så legg aldri inn ekte eller personlige opplysninger. Vil du snakke med noen? <a href="/nb/contact">Kontakt oss</a>.</div></details>
 <details><summary>Hva med migrering og oppstart?</summary><div class="faq-body">Fortell oss hvilke systemer og regneark dere bruker i dag. Migrering, konfigurasjon, opplæring og støtte avtales med dere før dere starter.</div></details>
 <details><summary>Når passer Enterprise?</summary><div class="faq-body">Når dere trenger vilkår avtalt med organisasjonen, for eksempel for svært mange brukere eller flere lokasjoner. <a href="/nb/contact?interest=pricing#message">Snakk med oss</a>.</div></details>
@@ -241,6 +251,6 @@
   </div>
 </footer>
 <script src="/assets/js/site.js?v=20261129" defer></script>
-<script src="/assets/js/pricing.js?v=20260926" defer></script>
+<script src="/assets/js/pricing.js?v=20261129" defer></script>
 </body>
 </html>

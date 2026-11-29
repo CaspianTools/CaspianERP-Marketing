@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129.2">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -117,7 +117,7 @@
             </div>
           </div>
           <div class="collage-badge"><b>1</b><span>price per active user</span></div>
-          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Every module included<small>VAT added on top</small></div></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Every module included<small>Monthly or yearly</small></div></div>
         </div>
         <p class="hero-visual-cap" aria-hidden="true">Illustrative view with sample data.</p>
       </div>
@@ -138,14 +138,21 @@
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Paid</p><p class="price-desc">Your own workspace, for your whole team.</p></div>
-<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>per active user / month + VAT</span><span data-price-fallback>Priced per active user, per month, plus VAT</span></p>
+<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>per user / month</span><span data-price-fallback>Priced per active user, monthly or yearly</span></p>
+<p class="price-alt" data-live-yearly hidden><span>or</span> <b data-live-price-yearly></b> <span>per user / year</span> <span data-live-saving hidden>(2 months free)</span></p>
+<div class="seat-calc" data-seat-calc hidden>
+<label class="seat-calc-label" for="seat-count"><span>Active users</span> <output data-seat-count for="seat-count">10</output></label>
+<input type="range" id="seat-count" min="1" max="200" step="1" value="10" data-seat-range>
+<p class="seat-calc-total"><b data-seat-total-month></b> <span>per month</span></p>
+<p class="seat-calc-total" data-seat-yearly hidden><span>or</span> <b data-seat-total-year></b> <span>per year</span></p>
+</div>
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Every module included, no add-ons</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Pay only for people who can sign in</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Records for people without a sign-in cost nothing</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>VAT added at your country’s rate</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Pay monthly or yearly, and cancel at any time</li>
 </ul>
-<a class="btn btn-primary" href="/contact?interest=pricing#message">Get started</a>
+<a class="btn btn-primary" href="https://app.caspianerp.com/welcome">Get started</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Enterprise</p><p class="price-desc">For large organizations and multi-site operations.</p></div>
@@ -163,7 +170,10 @@
 <div class="faq">
 <details><summary>Who counts as a user?</summary><div class="faq-body">Anyone who can sign in to your workspace. People you keep records for without giving them a sign-in, such as contractors on your personnel register, do not count, and someone you suspend or offboard stops counting.</div></details>
 <details><summary>Is every module included?</summary><div class="faq-body">Yes. The price per user covers every module, and there are no add-ons to buy. <a href="/modules">See the modules</a>.</div></details>
-<details><summary>Is VAT included?</summary><div class="faq-body">No. VAT is added at the rate that applies in your country.</div></details>
+<details><summary>How do we subscribe?</summary><div class="faq-body">Sign in and create your workspace, then the owner or an admin opens Settings → Billing, chooses monthly or yearly and pays by card. The company subscribes once, for all its active users.</div></details>
+<details><summary>What happens when we add or remove a user?</summary><div class="faq-body">The subscription follows your active users straight away. A user you add is charged for the rest of the current period; a user you remove is credited against your next invoice.</div></details>
+<details><summary>Is tax added at checkout?</summary><div class="faq-body">No. You pay the price shown per user.</div></details>
+<details><summary>What if we stop paying?</summary><div class="faq-body">If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.</div></details>
 <details><summary>Can we try it first?</summary><div class="faq-body">Yes. Choose <a href="https://app.caspianerp.com/demo">Try the demo</a>, tell us a little about your company, and a sample company opens straight away. It is shared with other visitors, so never enter real or personal data in it. Want to talk to someone? <a href="/contact">Contact us</a>.</div></details>
 <details><summary>What about migration and onboarding?</summary><div class="faq-body">Tell us what systems and spreadsheets you use today. Migration, configuration, training and support are discussed with you before you start.</div></details>
 <details><summary>When is Enterprise the right choice?</summary><div class="faq-body">When you need terms agreed with your organization, for example for a large number of users or several sites. <a href="/contact?interest=pricing#message">Talk to us</a>.</div></details>
@@ -241,6 +251,6 @@
   </div>
 </footer>
 <script src="/assets/js/site.js?v=20261129" defer></script>
-<script src="/assets/js/pricing.js?v=20260926" defer></script>
+<script src="/assets/js/pricing.js?v=20261129" defer></script>
 </body>
 </html>

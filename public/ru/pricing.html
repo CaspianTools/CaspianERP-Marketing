@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129.2">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -117,7 +117,7 @@
             </div>
           </div>
           <div class="collage-badge"><b>1</b><span>цена за активного пользователя</span></div>
-          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Все модули включены<small>НДС начисляется сверху</small></div></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Все модули включены<small>Помесячно или за год</small></div></div>
         </div>
         <p class="hero-visual-cap" aria-hidden="true">Иллюстративный вид с демонстрационными данными.</p>
       </div>
@@ -138,14 +138,21 @@
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Оплачен</p><p class="price-desc">Собственное рабочее пространство для всей команды.</p></div>
-<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>за активного пользователя / месяц + НДС</span><span data-price-fallback>Цена за активного пользователя в месяц, плюс НДС</span></p>
+<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>за пользователя / месяц</span><span data-price-fallback>Цена за активного пользователя, помесячно или за год</span></p>
+<p class="price-alt" data-live-yearly hidden><span>или</span> <b data-live-price-yearly></b> <span>за пользователя / год</span> <span data-live-saving hidden>(2 месяца бесплатно)</span></p>
+<div class="seat-calc" data-seat-calc hidden>
+<label class="seat-calc-label" for="seat-count"><span>Активные пользователи</span> <output data-seat-count for="seat-count">10</output></label>
+<input type="range" id="seat-count" min="1" max="200" step="1" value="10" data-seat-range>
+<p class="seat-calc-total"><b data-seat-total-month></b> <span>в месяц</span></p>
+<p class="seat-calc-total" data-seat-yearly hidden><span>или</span> <b data-seat-total-year></b> <span>в год</span></p>
+</div>
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Все модули включены, без дополнительных пакетов</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Платите только за тех, кто может входить в систему</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Записи о людях без доступа ничего не стоят</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>НДС по ставке вашей страны</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Платите помесячно или за год и отменяйте в любой момент</li>
 </ul>
-<a class="btn btn-primary" href="/ru/contact?interest=pricing#message">Начало работы</a>
+<a class="btn btn-primary" href="https://app.caspianerp.com/ru/welcome">Начало работы</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Корпоративный</p><p class="price-desc">Для крупных организаций и компаний с несколькими площадками.</p></div>
@@ -163,7 +170,10 @@
 <div class="faq">
 <details><summary>Кто считается пользователем?</summary><div class="faq-body">Любой, кто может войти в ваше рабочее пространство. Люди, записи о которых вы ведёте без предоставления доступа, например подрядчики в вашем реестре персонала, не учитываются, а приостановленный или отключённый пользователь перестаёт учитываться.</div></details>
 <details><summary>Все ли модули включены?</summary><div class="faq-body">Да. Цена за пользователя покрывает все модули, дополнительных пакетов нет. <a href="/ru/modules">Посмотреть модули</a>.</div></details>
-<details><summary>Включён ли НДС?</summary><div class="faq-body">Нет. НДС добавляется по ставке, действующей в вашей стране.</div></details>
+<details><summary>Как оформить подписку?</summary><div class="faq-body">Войдите и создайте рабочее пространство, затем владелец или администратор открывает Настройки → Оплата, выбирает помесячную или годовую оплату и платит картой. Компания оформляет подписку один раз — на всех своих активных пользователей.</div></details>
+<details><summary>Что происходит, когда мы добавляем или удаляем пользователя?</summary><div class="faq-body">Подписка сразу следует за числом активных пользователей. За добавленного пользователя списывается оплата до конца текущего периода, за удалённого начисляется кредит в счёт следующего счёта.</div></details>
+<details><summary>Добавляется ли налог при оплате?</summary><div class="faq-body">Нет. Вы платите указанную цену за пользователя.</div></details>
+<details><summary>Что будет, если мы перестанем платить?</summary><div class="faq-body">Если платёж не прошёл, всё работает ещё 7 дней, пока вы обновляете карту. После этого или при отмене рабочее пространство становится доступно только для чтения: вы по-прежнему видите и можете экспортировать все данные, и ничего не удаляется.</div></details>
 <details><summary>Можно сначала попробовать?</summary><div class="faq-body">Да. Выберите <a href="https://app.caspianerp.com/ru/demo">Попробовать демо</a>, расскажите немного о своей компании — и демо-компания сразу откроется. Она общая для всех посетителей, поэтому никогда не вводите в неё реальные или персональные данные. Хотите поговорить с человеком? <a href="/ru/contact">Свяжитесь с нами</a>.</div></details>
 <details><summary>А как насчёт миграции и запуска?</summary><div class="faq-body">Расскажите, какими системами и таблицами вы пользуетесь сейчас. Перенос данных, настройку, обучение и поддержку мы обсуждаем с вами до начала работы.</div></details>
 <details><summary>Когда подходит корпоративный вариант?</summary><div class="faq-body">Когда вам нужны условия, согласованные с вашей организацией, например для большого числа пользователей или нескольких площадок. <a href="/ru/contact?interest=pricing#message">Свяжитесь с нами</a>.</div></details>
@@ -241,6 +251,6 @@
   </div>
 </footer>
 <script src="/assets/js/site.js?v=20261129" defer></script>
-<script src="/assets/js/pricing.js?v=20260926" defer></script>
+<script src="/assets/js/pricing.js?v=20261129" defer></script>
 </body>
 </html>

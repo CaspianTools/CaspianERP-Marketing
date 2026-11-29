@@ -5,6 +5,19 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 ## [Unreleased]
 
 ### Changed
+- **Pricing: monthly and yearly per user, with a user-count slider** (owner's Stripe brief,
+  2026-11-29). The Paid card now shows the monthly price per user and, below it, the yearly one
+  ("or $100 per user / year (2 months free)" with today's prices — both read live from the app,
+  which takes them from Stripe; "(2 months free)" only appears when the prices work out at
+  that). A slider for the number of active users shows the monthly and yearly total as it
+  moves. Both stay hidden without JavaScript, where the card reads "Priced per active user,
+  monthly or yearly". *Get started* goes to the app's sign-in instead of the contact form.
+- **No VAT claim.** Stripe Tax is off and no tax is added at checkout, so "plus VAT", "VAT added
+  at your country's rate" and the VAT question are gone. Four new questions say how to
+  subscribe, what adding or removing a user does, that no tax is added, and what happens when a
+  company stops paying (7 days' grace, then read-only with export, nothing deleted).
+- `site.css` → `20261129.2`, `pricing.js` → `20261129`; translations for the new strings in all
+  six languages, and the generated pages rebuilt.
 - **"Try the demo" replaces every "Request a demo"; no more demo requests** (owner, 2026-11-29).
   Visitors open the demo themselves through the app's own flow, which asks for their details.
   - Header button, drawer, home hero, the "How it works" button, every module page, Industries,

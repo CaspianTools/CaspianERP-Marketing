@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129.2">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -117,7 +117,7 @@
             </div>
           </div>
           <div class="collage-badge"><b>1</b><span>aktiv istifadəçi başına qiymət</span></div>
-          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Bütün modullar daxildir<small>ƏDV əlavə olunur</small></div></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Bütün modullar daxildir<small>Aylıq və ya illik</small></div></div>
         </div>
         <p class="hero-visual-cap" aria-hidden="true">Nümunə məlumatlarla izahedici görünüş.</p>
       </div>
@@ -138,14 +138,21 @@
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Ödənilib</p><p class="price-desc">Bütün komandanız üçün öz iş sahəniz.</p></div>
-<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>aktiv istifadəçi / ay + ƏDV</span><span data-price-fallback>Aktiv istifadəçi başına aylıq qiymət, üstəgəl ƏDV</span></p>
+<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>istifadəçi / ay</span><span data-price-fallback>Aktiv istifadəçi başına, aylıq və ya illik</span></p>
+<p class="price-alt" data-live-yearly hidden><span>və ya</span> <b data-live-price-yearly></b> <span>istifadəçi / il</span> <span data-live-saving hidden>(2 ay pulsuz)</span></p>
+<div class="seat-calc" data-seat-calc hidden>
+<label class="seat-calc-label" for="seat-count"><span>Aktiv istifadəçilər</span> <output data-seat-count for="seat-count">10</output></label>
+<input type="range" id="seat-count" min="1" max="200" step="1" value="10" data-seat-range>
+<p class="seat-calc-total"><b data-seat-total-month></b> <span>ayda</span></p>
+<p class="seat-calc-total" data-seat-yearly hidden><span>və ya</span> <b data-seat-total-year></b> <span>ildə</span></p>
+</div>
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Bütün modullar daxil, əlavə paket yoxdur</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Yalnız sistemə daxil ola bilən şəxslər üçün ödəyin</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Girişi olmayan şəxslərin qeydləri pulsuzdur</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>ƏDV ölkənizin dərəcəsi ilə əlavə olunur</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Aylıq və ya illik ödəyin, istədiyiniz vaxt ləğv edin</li>
 </ul>
-<a class="btn btn-primary" href="/az/contact?interest=pricing#message">Başlayın</a>
+<a class="btn btn-primary" href="https://app.caspianerp.com/az/welcome">Başlayın</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Korporativ</p><p class="price-desc">Böyük təşkilatlar və çox məkanlı əməliyyatlar üçün.</p></div>
@@ -163,7 +170,10 @@
 <div class="faq">
 <details><summary>Kim istifadəçi sayılır?</summary><div class="faq-body">İş sahənizə daxil ola bilən hər kəs. Giriş vermədən qeydini apardığınız şəxslər, məsələn, personal reyestrinizdəki podratçılar sayılmır; dayandırdığınız və ya ayırdığınız şəxs də sayılmır.</div></details>
 <details><summary>Bütün modullar daxildirmi?</summary><div class="faq-body">Bəli. İstifadəçi başına qiymət bütün modulları əhatə edir, alınacaq əlavə paket yoxdur. <a href="/az/modules">Modullara baxın</a>.</div></details>
-<details><summary>ƏDV daxildirmi?</summary><div class="faq-body">Xeyr. ƏDV ölkənizdə tətbiq olunan dərəcə ilə əlavə olunur.</div></details>
+<details><summary>Necə abunə oluruq?</summary><div class="faq-body">Daxil olun və iş sahənizi yaradın, sonra sahib və ya admin Parametrlər → Ödənişlər bölməsini açır, aylıq və ya illik seçir və kartla ödəyir. Şirkət bütün aktiv istifadəçiləri üçün bir dəfə abunə olur.</div></details>
+<details><summary>İstifadəçi əlavə etdikdə və ya çıxardıqda nə olur?</summary><div class="faq-body">Abunəlik aktiv istifadəçilərinizi dərhal izləyir. Əlavə etdiyiniz istifadəçi üçün cari dövrün qalanı hesablanır; çıxardığınız istifadəçi üçün növbəti hesab-fakturanızda kredit verilir.</div></details>
+<details><summary>Ödəniş zamanı vergi əlavə olunurmu?</summary><div class="faq-body">Xeyr. İstifadəçi başına göstərilən qiyməti ödəyirsiniz.</div></details>
+<details><summary>Ödəməyi dayandırsaq nə olur?</summary><div class="faq-body">Ödəniş alınmazsa, kartı yeniləyənə qədər hər şey 7 gün işləməyə davam edir. Bundan sonra və ya ləğv etsəniz, iş sahəniz yalnız oxuma rejiminə keçir: bütün məlumatlarınıza baxa və ixrac edə bilərsiniz, heç nə silinmir.</div></details>
 <details><summary>Əvvəlcə sınaya bilərikmi?</summary><div class="faq-body">Bəli. <a href="https://app.caspianerp.com/az/demo">Demonu sınayın</a> seçimini edin, şirkətiniz barədə bir az məlumat verin və nümunə şirkət dərhal açılır. O, digər ziyarətçilərlə paylaşılır, ona görə də heç vaxt real və ya şəxsi məlumat daxil etməyin. Kimsə ilə danışmaq istəyirsiniz? <a href="/az/contact">Bizimlə əlaqə</a>.</div></details>
 <details><summary>Köçürmə və başlanğıc dəstəyi necə olacaq?</summary><div class="faq-body">Bu gün istifadə etdiyiniz sistemlər və cədvəllər barədə bizə danışın. Məlumat köçürülməsi, konfiqurasiya, təlim və dəstək başlamazdan əvvəl sizinlə müzakirə olunur.</div></details>
 <details><summary>Korporativ nə vaxt doğru seçimdir?</summary><div class="faq-body">Təşkilatınızla razılaşdırılmış şərtlərə ehtiyacınız olduqda, məsələn, çox sayda istifadəçi və ya bir neçə məkan üçün. <a href="/az/contact?interest=pricing#message">Bizimlə danışın</a>.</div></details>
@@ -241,6 +251,6 @@
   </div>
 </footer>
 <script src="/assets/js/site.js?v=20261129" defer></script>
-<script src="/assets/js/pricing.js?v=20260926" defer></script>
+<script src="/assets/js/pricing.js?v=20261129" defer></script>
 </body>
 </html>

@@ -1564,6 +1564,23 @@ button { font: inherit; cursor: pointer; }
 .price-amount { display: flex; align-items: baseline; gap: 6px; }
 .price-amount b { font-size: 2.75rem; font-weight: 700; letter-spacing: -0.05em; color: var(--slate-900); line-height: 1; }
 .price-amount span { font-size: .875rem; color: var(--text-muted); }
+.price-alt { font-size: .9375rem; color: var(--text-muted); margin-top: -10px; }
+.price-alt b { font-weight: 700; color: var(--slate-900); }
+/* The user-count calculator on the Paid card (pricing.js): hidden until a live price arrives. */
+.seat-calc { display: grid; gap: 8px; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--slate-200); }
+.seat-calc[hidden] { display: none; }
+.seat-calc-label { display: flex; justify-content: space-between; align-items: baseline; font-size: .875rem; font-weight: 600; color: var(--slate-700); }
+.seat-calc-label output { font-size: 1.125rem; font-weight: 700; color: var(--slate-900); }
+.seat-calc input[type="range"] { width: 100%; accent-color: var(--indigo-500); }
+.seat-calc-total { font-size: .875rem; color: var(--text-muted); }
+.seat-calc-total b { font-size: 1.25rem; font-weight: 700; color: var(--slate-900); }
+.price-card.featured .price-alt b,
+.price-card.featured .seat-calc-label,
+.price-card.featured .seat-calc-label output,
+.price-card.featured .seat-calc-total b { color: #fff; }
+.price-card.featured .price-alt,
+.price-card.featured .seat-calc-total { color: #a3a7b5; }
+.price-card.featured .seat-calc { border-color: rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .04); }
 .price-features { display: grid; gap: 10px; font-size: .9375rem; color: var(--slate-700); }
 .price-features li { position: relative; padding-inline-start: 27px; }
 .price-features svg {

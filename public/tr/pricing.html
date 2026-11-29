@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261129.2">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script src="/assets/js/consent.js?v=20260911" defer></script>
 </head>
@@ -117,7 +117,7 @@
             </div>
           </div>
           <div class="collage-badge"><b>1</b><span>aktif kullanıcı başına fiyat</span></div>
-          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Tüm modüller dahil<small>KDV ayrıca eklenir</small></div></div>
+          <div class="collage-note"><span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div>Tüm modüller dahil<small>Aylık veya yıllık</small></div></div>
         </div>
         <p class="hero-visual-cap" aria-hidden="true">Örnek verilerle açıklayıcı görünüm.</p>
       </div>
@@ -138,14 +138,21 @@
 </article>
 <article class="card price-card featured">
 <div><p class="price-name">Ödendi</p><p class="price-desc">Tüm ekibiniz için kendi çalışma alanınız.</p></div>
-<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>aktif kullanıcı / ay + KDV</span><span data-price-fallback>Aktif kullanıcı başına aylık fiyat, KDV hariç</span></p>
+<p class="price-amount"><b data-live-price hidden></b><span data-live-price-unit hidden>kullanıcı / ay</span><span data-price-fallback>Aktif kullanıcı başına, aylık veya yıllık</span></p>
+<p class="price-alt" data-live-yearly hidden><span>veya</span> <b data-live-price-yearly></b> <span>kullanıcı / yıl</span> <span data-live-saving hidden>(2 ay ücretsiz)</span></p>
+<div class="seat-calc" data-seat-calc hidden>
+<label class="seat-calc-label" for="seat-count"><span>Aktif kullanıcılar</span> <output data-seat-count for="seat-count">10</output></label>
+<input type="range" id="seat-count" min="1" max="200" step="1" value="10" data-seat-range>
+<p class="seat-calc-total"><b data-seat-total-month></b> <span>aylık</span></p>
+<p class="seat-calc-total" data-seat-yearly hidden><span>veya</span> <b data-seat-total-year></b> <span>yıllık</span></p>
+</div>
 <ul class="price-features">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Tüm modüller dahil, ek paket yok</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Yalnızca oturum açabilen kişiler için ödeyin</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Oturum açma hakkı olmayan kişilerin kayıtları ücretsizdir</li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>KDV ülkenizdeki oranla eklenir</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Aylık veya yıllık ödeyin, istediğiniz zaman iptal edin</li>
 </ul>
-<a class="btn btn-primary" href="/tr/contact?interest=pricing#message">Başlayın</a>
+<a class="btn btn-primary" href="https://app.caspianerp.com/tr/welcome">Başlayın</a>
 </article>
 <article class="card price-card">
 <div><p class="price-name">Kurumsal</p><p class="price-desc">Büyük kuruluşlar ve çok lokasyonlu operasyonlar için.</p></div>
@@ -163,7 +170,10 @@
 <div class="faq">
 <details><summary>Kimler kullanıcı sayılır?</summary><div class="faq-body">Çalışma alanınızda oturum açabilen herkes. Oturum açma hakkı vermeden kaydını tuttuğunuz kişiler, örneğin personel sicilinizdeki yükleniciler, sayılmaz; askıya aldığınız veya ilişiğini kestiğiniz kişi de sayılmaz.</div></details>
 <details><summary>Tüm modüller dahil mi?</summary><div class="faq-body">Evet. Kullanıcı başına fiyat tüm modülleri kapsar; satın alınacak ek paket yoktur. <a href="/tr/modules">Modülleri görün</a>.</div></details>
-<details><summary>KDV dahil mi?</summary><div class="faq-body">Hayır. KDV ülkenizde geçerli oranla eklenir.</div></details>
+<details><summary>Nasıl abone oluruz?</summary><div class="faq-body">Oturum açıp çalışma alanınızı oluşturun; ardından sahip veya bir yönetici Ayarlar → Faturalandırma bölümünü açar, aylık veya yıllığı seçer ve kartla öder. Şirket, tüm aktif kullanıcıları için bir kez abone olur.</div></details>
+<details><summary>Bir kullanıcı eklediğimizde veya çıkardığımızda ne olur?</summary><div class="faq-body">Abonelik aktif kullanıcılarınızı hemen izler. Eklediğiniz kullanıcı için mevcut dönemin kalanı ücretlendirilir; çıkardığınız kullanıcı için bir sonraki faturanıza alacak yazılır.</div></details>
+<details><summary>Ödemede vergi ekleniyor mu?</summary><div class="faq-body">Hayır. Kullanıcı başına gösterilen fiyatı ödersiniz.</div></details>
+<details><summary>Ödemeyi bırakırsak ne olur?</summary><div class="faq-body">Bir ödeme başarısız olursa, kartı güncellerken her şey 7 gün çalışmaya devam eder. Sonrasında veya iptal ederseniz çalışma alanınız salt okunur olur: tüm verilerinizi görebilir ve dışa aktarabilirsiniz, hiçbir şey silinmez.</div></details>
 <details><summary>Önce deneyebilir miyiz?</summary><div class="faq-body">Evet. <a href="https://app.caspianerp.com/tr/demo">Demoyu deneyin</a> seçeneğini seçin, şirketiniz hakkında biraz bilgi verin; örnek bir şirket hemen açılır. Diğer ziyaretçilerle paylaşıldığı için içine asla gerçek veya kişisel veri girmeyin. Biriyle konuşmak mı istiyorsunuz? <a href="/tr/contact">Bize ulaşın</a>.</div></details>
 <details><summary>Geçiş ve devreye alma nasıl olacak?</summary><div class="faq-body">Bugün kullandığınız sistemleri ve tabloları bize anlatın. Veri aktarımı, yapılandırma, eğitim ve destek başlamadan önce sizinle konuşulur.</div></details>
 <details><summary>Kurumsal ne zaman doğru seçimdir?</summary><div class="faq-body">Kuruluşunuzla kararlaştırılmış koşullara ihtiyaç duyduğunuzda; örneğin çok sayıda kullanıcı veya birden fazla lokasyon için. <a href="/tr/contact?interest=pricing#message">Bizimle konuşun</a>.</div></details>
@@ -241,6 +251,6 @@
   </div>
 </footer>
 <script src="/assets/js/site.js?v=20261129" defer></script>
-<script src="/assets/js/pricing.js?v=20260926" defer></script>
+<script src="/assets/js/pricing.js?v=20261129" defer></script>
 </body>
 </html>
