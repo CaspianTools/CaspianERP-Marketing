@@ -171,10 +171,17 @@ Two sentences at most: what is wrong and what doing the steps changes.
   every step that navigates, the exact on-screen words to expect, stop at
   the first step that misbehaves, nothing it must not touch, and a check of
   the deploy first when the step depends on one. It ends: "Give me step,
-  pass or fail, and the exact wording of anything that failed. If every
-  step passed, comment the results on <issue link> and close it; otherwise
-  comment the failing step and leave it open. End the comment with: Report
-  this back to <Asked by session link>."
+  pass or fail, and the exact wording of anything that failed. Comment the
+  results on <issue link> (the failing step too, if one failed) and leave
+  the issue open. End the comment with: Report this back to <Asked by
+  session link>. Then go back to that session and wait for its answer."
+  The session closes the issue or posts the next script.
+- **Browser checks follow the `browser-check` skill** (`.claude/skills/browser-check/SKILL.md`, owner,
+  5 Dec 2026). Every Claude for Chrome script is built on its frame: it pauses and asks the owner
+  when a person must act (a sign-in, a password, a code) instead of failing, comments its results
+  on the issue, goes back to the session that asked and waits for its answer. The session closes
+  the issue or posts the next script, until the issue is closed. Load it before writing a script,
+  and whenever a message starting "Claude for Chrome: results for issue" arrives.
 - **A changed script is a new comment**, never an edit: headed
   `Updated script (<date>) — use this one`, holding the whole script. A
   "run it again" is a new comment too.

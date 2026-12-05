@@ -65,6 +65,7 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
   regenerated.
 
 ### Added
+- **`browser-check` skill** (owner, 5 Dec 2026): `.claude/skills/browser-check/SKILL.md` holds the loop for anything checked in a browser with Claude for Chrome. Every script pauses for the owner when a person must act, comments its results on the issue, goes back to the session that asked and waits; the session closes the issue or posts the next script. `CLAUDE.md` points to it, and a script no longer closes its own issue.
 - **Short links: `caspianerp.com/{code}`** (owner, 2026-09-28: links pasted in the app are shortened
   "like in LinkedIn … with our own link"). `firebase.json` gains one regex redirect: a path that is
   a digit followed by 6 to 15 letters or digits goes to `https://app.caspianerp.com/s/{code}`. The
