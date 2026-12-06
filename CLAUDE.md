@@ -73,8 +73,15 @@ This file is the central index, while each supporting document keeps its purpose
   With JavaScript off nothing can run and no banner appears, which is the right outcome rather
   than a gap. The answer lives in `localStorage`, not a cookie. `T28` — that GA is really
   receiving data — still needs the owner's Google account and is not re-raised here unprompted.
-- Playwright Test is installed as a development dependency. Chromium launch and rendering
-  were verified; a full browser suite has not yet been added. See README for setup.
+- **Browser tests run on every pull request** (owner, 5 Dec 2026: automated Playwright tests
+  replace manual "check it in a browser" steps). `npm run test:e2e` serves `public/` through
+  the Firebase Hosting emulator on port 9106 (`scripts/e2e/serve.mjs`, a `demo-` project,
+  offline) and clicks through it in Chromium; `.github/workflows/browser-tests.yml` runs the
+  same in CI. Every request that would leave the machine is stopped (`tests/e2e/fixtures.ts`):
+  the live price is answered with made-up figures, so the tests never read the app. What the
+  suite covers is not sent to the owner as a Claude for Chrome script; only a check against the
+  live site or a console is. Add a test when a page, a link or a script changes behaviour.
+  See README for what it covers.
 - The site ships in seven languages — en, az, tr, ru, nb, de, fr — matching the application's list.
   English under `public/` is hand-written and is the source; the other six are generated into
   `public/<lang>/` by `scripts/i18n-build.mjs` and committed, because hosting serves the repository
@@ -269,6 +276,7 @@ node scripts/check-links.mjs    # internal links and #anchors that do not resolv
 node scripts/check-assets.mjs   # every page links the same ?v= asset version
 node --test scripts/check-interactions.mjs # navigation, email composer, language redirect
 node scripts/check-i18n.mjs     # translations complete, generated pages up to date
+npm run test:e2e                # browser tests (needs `npm ci` and `npx playwright install chromium`)
 ```
 
 They walk `public/` recursively, so pages under `public/modules/` — and every generated

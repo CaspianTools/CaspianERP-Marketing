@@ -2,3 +2,6 @@ node_modules/
 playwright-report/
 test-results/
 blob-report/
+# Written by scripts/e2e/serve.mjs for the browser tests.
+firebase.e2e.json
+firebase-debug.log
