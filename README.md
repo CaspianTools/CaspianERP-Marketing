@@ -215,7 +215,31 @@ Behavioral checks for navigation and the email composer: `node --test scripts/ch
 
 ## Browser testing with Playwright
 
-Install development dependencies with `npm ci`, then download Chromium with
-`npx playwright install chromium`. Playwright Test is available through
-`npm run test:browser` (browser test files must be added before running a test suite).
-Generated browser reports and `node_modules/` are ignored by Git.
+Install development dependencies with `npm ci`, download Chromium with
+`npx playwright install chromium`, then run `npm run test:e2e`. The same suite runs on every pull
+request in `.github/workflows/browser-tests.yml`, which keeps the report and traces when it fails.
+
+- **How the site is served.** `scripts/e2e/serve.mjs` starts the Firebase Hosting emulator
+  (`firebase-tools` through `npx`) on `127.0.0.1:9106`, hub 4406, logging 4606, from a copy of
+  `firebase.json`'s hosting config written to `firebase.e2e.json` (git-ignored). So clean URLs,
+  the short-link redirect and the security headers are production's. The project is
+  `demo-caspianerp-marketing`, which the emulator runs offline: nothing is deployed and no key or
+  sign-in is involved. Playwright always starts its own server; it never reuses one.
+- **Nothing leaves the machine.** `tests/e2e/fixtures.ts` answers the app's
+  `/api/public/site` with made-up prices, the webfont stylesheet with an empty one and the Google
+  Analytics tag with an empty script, and fails the test on any other off-machine request, on any
+  console error and on any uncaught exception.
+- **What is covered.** Every English page and module page answers 200 with its heading, each
+  language's home and pricing page are served in that language, an unknown address gets the 404
+  page, and a short link is redirected to the app. The header, footer, module cards, language
+  menu, browser-language redirect and phone drawer navigate where they should. The home page has
+  no broken internal links or images, and with JavaScript off its content and navigation still
+  show. The contact form renders, refuses an empty message and prepares a draft without sending
+  anything; the pricing page shows the live price, the yearly price and the user-count total;
+  the consent banner loads nothing from Google until *Accept*, and nothing at all after *Reject*.
+- **On Windows** the emulator sends none of `firebase.json`'s headers (its `glob-slasher`
+  dependency turns `/**` into `**`), so the header test is skipped there. On Linux, in CI, the
+  Content-Security-Policy is in force for every test.
+
+`npm run test:browser` is kept as an alias. Reports, traces and `node_modules/` are ignored by
+Git.

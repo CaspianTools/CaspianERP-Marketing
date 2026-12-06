@@ -4,6 +4,18 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 
 ## [Unreleased]
 
+### Added
+- **Browser tests on every pull request** (owner, 2026-12-05: automated tests replace manual
+  "check it in a browser" steps). `npm run test:e2e` serves the site through the Firebase
+  Hosting emulator on its own port, with production's clean URLs, redirects and headers, and
+  opens it in Chromium: every page and its heading, each language, the 404 page and short links,
+  header, footer, language and phone navigation, broken links and images on the home page, the
+  page without JavaScript, the contact form's draft, the live price and slider (with made-up
+  figures) and the consent banner. Any console error or request off the machine fails a test.
+  `.github/workflows/browser-tests.yml` runs it with a read-only token and actions pinned to
+  commit SHAs, and keeps the report and traces when it fails. `@playwright/test` is now pinned
+  exactly to 1.65.1. Nothing served changes.
+
 ### Changed
 - **Pricing: monthly and yearly per user, with a user-count slider** (owner's Stripe brief,
   2026-11-29). The Paid card now shows the monthly price per user and, below it, the yearly one

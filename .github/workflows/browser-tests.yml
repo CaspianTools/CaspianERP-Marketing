@@ -1,0 +1,59 @@
+# Browser tests for caspianerp.com: every page opened and clicked through in a
+# real Chromium before a change reaches main, instead of someone checking it by
+# hand after the deploy.
+#
+# The site is served by the Firebase Hosting emulator from this checkout
+# (scripts/e2e/serve.mjs), so clean URLs, the short-link redirect and the
+# Content-Security-Policy are the ones production sends. Nothing is deployed
+# and no secret is used: the emulator runs a `demo-` project offline, and the
+# tests stop every request that would leave the runner (tests/e2e/fixtures.ts).
+#
+# Separate from deploy.yml on purpose, so a deploy is never held up by it.
+
+name: Browser tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Read-only: nothing here comments, labels or pushes, so a compromised
+# dependency in `npm ci` cannot use the token to write to the repository.
+permissions:
+  contents: read
+
+concurrency:
+  group: browser-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    name: Browser tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run browser tests
+        run: npm run test:e2e
+
+      - name: Keep the report
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14

@@ -1,9 +1,10 @@
 {
   "devDependencies": {
-    "@playwright/test": "^1.65.1"
+    "@playwright/test": "1.65.1"
   },
   "private": true,
   "scripts": {
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "test:e2e": "playwright test"
   }
 }
