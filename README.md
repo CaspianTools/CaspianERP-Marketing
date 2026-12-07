@@ -55,10 +55,14 @@ is a digit followed by 6 to 15 letters or digits is redirected (302) to
 lives in `firebase.json` and must match `SHORT_CODE_RE` in the app's `shortLinks.ts`. Hosting
 applies redirects before it serves files, so never give a page a path of that shape.
 
+**Old `/en/` addresses:** English has no prefix on this site (`/pricing`, not `/en/pricing`), but
+the app does use one, so a link written in its style used to 404. `/en`, `/en/` and `/en/{path}`
+are redirected (301) to `/` and `/{path}`; the rules sit first in `firebase.json`'s `redirects`.
+
 ## Layout
 
 ```
-├── firebase.json           Hosting config: clean URLs, caching, security headers, short-link redirect
+├── firebase.json           Hosting config: clean URLs, caching, security headers, short-link and /en/ redirects
 ├── .firebaserc             Pins deploys to the `caspianos` Firebase project
 ├── public/                 Everything served
 │   ├── index.html          Home
@@ -231,7 +235,8 @@ request in `.github/workflows/browser-tests.yml`, which keeps the report and tra
   console error and on any uncaught exception.
 - **What is covered.** Every English page and module page answers 200 with its heading, each
   language's home and pricing page are served in that language, an unknown address gets the 404
-  page, and a short link is redirected to the app. The header, footer, module cards, language
+  page, a short link is redirected to the app, and an old `/en/…` address to the same page
+  without the prefix. The header, footer, module cards, language
   menu, browser-language redirect and phone drawer navigate where they should. The home page has
   no broken internal links or images, and with JavaScript off its content and navigation still
   show. The contact form renders, refuses an empty message and prepares a draft without sending
