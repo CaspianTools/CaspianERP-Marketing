@@ -2400,5 +2400,6 @@
   "Is tax added at checkout?": "Wird beim Bezahlen Steuer aufgeschlagen?",
   "No. You pay the price shown per user.": "Nein. Sie zahlen den angezeigten Preis pro Benutzer.",
   "What if we stop paying?": "Was passiert, wenn wir nicht mehr zahlen?",
-  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Schlägt eine Zahlung fehl, funktioniert alles noch 7 Tage, während Sie die Karte aktualisieren. Danach oder nach einer Kündigung ist Ihr Arbeitsbereich schreibgeschützt: Sie können weiterhin alle Daten ansehen und exportieren, und nichts wird gelöscht."
+  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Schlägt eine Zahlung fehl, funktioniert alles noch 7 Tage, während Sie die Karte aktualisieren. Danach oder nach einer Kündigung ist Ihr Arbeitsbereich schreibgeschützt: Sie können weiterhin alle Daten ansehen und exportieren, und nichts wird gelöscht.",
+  "Yearly billing also available": "Auch jährliche Abrechnung möglich"
 }

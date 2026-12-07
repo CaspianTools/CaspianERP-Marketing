@@ -12,6 +12,8 @@ export const SITE_API = 'https://app.caspianerp.com/api/public/site';
 export const GA_TAG = /^https:\/\/www\.googletagmanager\.com\/gtag\/js/;
 
 type Fixtures = {
+  /** What the app's public endpoint answers with; a test can override it. */
+  siteConfig: Record<string, unknown>;
   /** Requests that tried to leave the machine and were stopped. */
   offsite: string[];
   /** Console errors and uncaught exceptions seen while the test ran. */
@@ -23,13 +25,14 @@ type Fixtures = {
  * console error or an uncaught exception fails the test once it has finished.
  */
 export const test = base.extend<Fixtures>({
+  siteConfig: [{ pricing: FAKE_PRICING }, { option: true }],
   offsite: async ({}, run) => {
     await run([]);
   },
   pageErrors: async ({}, run) => {
     await run([]);
   },
-  page: async ({ page, offsite, pageErrors }, run) => {
+  page: async ({ page, offsite, pageErrors, siteConfig }, run) => {
     await page.context().route('**/*', async (route) => {
       const url = new URL(route.request().url());
       if (url.hostname === '127.0.0.1') return route.continue();
@@ -38,7 +41,7 @@ export const test = base.extend<Fixtures>({
           status: 200,
           contentType: 'application/json',
           headers: { 'access-control-allow-origin': '*' },
-          body: JSON.stringify({ pricing: FAKE_PRICING }),
+          body: JSON.stringify(siteConfig),
         });
       }
       // The Inter webfont: an empty stylesheet, so the page falls back to the

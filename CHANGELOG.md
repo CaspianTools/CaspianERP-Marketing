@@ -16,6 +16,21 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
   commit SHAs, and keeps the report and traces when it fails. `@playwright/test` is now pinned
   exactly to 1.65.1. Nothing served changes.
 
+### Fixed
+- **`/en/pricing` and every other `/en/…` address now open the page instead of the 404**
+  (finding F27, 2026-12-07). English pages have no language prefix here, but the app's own URLs
+  do, so the pilot short link written as `caspianerp.com/en/pricing` landed on "Page not found".
+  `firebase.json` now redirects `/en`, `/en/` and `/en/{path}` (301) to the unprefixed page,
+  keeping the rest of the path, which also mends any other link written that way. Browser tests
+  cover all three shapes.
+- **The pricing card no longer hides that yearly billing exists** (finding F29b, 2026-12-07).
+  The yearly figure is only shown when the app publishes one, and today it publishes only the
+  monthly price (the yearly one comes from Stripe's sync, or from a yearly field the admin
+  panel's Plans page does not have yet), so the card showed "$10 per user / month" and nothing
+  about yearly. It now says "Yearly billing also available" in that case, translated into all
+  six languages; the figure, with "(2 months free)", replaces it as soon as the app sends one.
+  No price is written into the page. `pricing.js` is now `?v=20261207`.
+
 ### Changed
 - **Pricing: monthly and yearly per user, with a user-count slider** (owner's Stripe brief,
   2026-11-29). The Paid card now shows the monthly price per user and, below it, the yearly one

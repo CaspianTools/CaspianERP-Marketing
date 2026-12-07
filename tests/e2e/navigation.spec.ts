@@ -83,3 +83,24 @@ test.describe('Navigation', () => {
     });
   });
 });
+
+test.describe('Old /en/ addresses', () => {
+  test('redirect to the unprefixed English page, keeping the path', async ({ page }) => {
+    const response = await page.goto('/en/pricing');
+    expect(response?.status()).toBe(200);
+    await expect(page).toHaveURL('/pricing');
+    await expect(page.locator('h1')).toContainText('One price per user.');
+  });
+
+  test('/en and /en/ go to the home page', async ({ page }) => {
+    await page.goto('/en');
+    await expect(page).toHaveURL('/');
+    await page.goto('/en/');
+    await expect(page).toHaveURL('/');
+  });
+
+  test('a nested /en/ path keeps every segment', async ({ page }) => {
+    await page.goto('/en/modules/crm');
+    await expect(page).toHaveURL('/modules/crm');
+  });
+});

@@ -2400,5 +2400,6 @@
   "Is tax added at checkout?": "Ödəniş zamanı vergi əlavə olunurmu?",
   "No. You pay the price shown per user.": "Xeyr. İstifadəçi başına göstərilən qiyməti ödəyirsiniz.",
   "What if we stop paying?": "Ödəməyi dayandırsaq nə olur?",
-  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Ödəniş alınmazsa, kartı yeniləyənə qədər hər şey 7 gün işləməyə davam edir. Bundan sonra və ya ləğv etsəniz, iş sahəniz yalnız oxuma rejiminə keçir: bütün məlumatlarınıza baxa və ixrac edə bilərsiniz, heç nə silinmir."
+  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Ödəniş alınmazsa, kartı yeniləyənə qədər hər şey 7 gün işləməyə davam edir. Bundan sonra və ya ləğv etsəniz, iş sahəniz yalnız oxuma rejiminə keçir: bütün məlumatlarınıza baxa və ixrac edə bilərsiniz, heç nə silinmir.",
+  "Yearly billing also available": "İllik ödəniş də mümkündür"
 }

@@ -2400,5 +2400,6 @@
   "Is tax added at checkout?": "Добавляется ли налог при оплате?",
   "No. You pay the price shown per user.": "Нет. Вы платите указанную цену за пользователя.",
   "What if we stop paying?": "Что будет, если мы перестанем платить?",
-  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Если платёж не прошёл, всё работает ещё 7 дней, пока вы обновляете карту. После этого или при отмене рабочее пространство становится доступно только для чтения: вы по-прежнему видите и можете экспортировать все данные, и ничего не удаляется."
+  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Если платёж не прошёл, всё работает ещё 7 дней, пока вы обновляете карту. После этого или при отмене рабочее пространство становится доступно только для чтения: вы по-прежнему видите и можете экспортировать все данные, и ничего не удаляется.",
+  "Yearly billing also available": "Также доступна оплата за год"
 }

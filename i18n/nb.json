@@ -2400,5 +2400,6 @@
   "Is tax added at checkout?": "Legges det til skatt i kassen?",
   "No. You pay the price shown per user.": "Nei. Du betaler prisen som vises per bruker.",
   "What if we stop paying?": "Hva skjer hvis vi slutter å betale?",
-  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Hvis en betaling mislykkes, fungerer alt i 7 dager mens du oppdaterer kortet. Etter det, eller hvis du avslutter, blir arbeidsområdet skrivebeskyttet: du kan fortsatt se og eksportere alle dataene dine, og ingenting slettes."
+  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Hvis en betaling mislykkes, fungerer alt i 7 dager mens du oppdaterer kortet. Etter det, eller hvis du avslutter, blir arbeidsområdet skrivebeskyttet: du kan fortsatt se og eksportere alle dataene dine, og ingenting slettes.",
+  "Yearly billing also available": "Årlig betaling er også mulig"
 }

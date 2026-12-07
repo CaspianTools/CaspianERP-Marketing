@@ -57,6 +57,10 @@
         // Months free = what twelve months cost, less the yearly price, in months.
         var saved = (monthly * 12 - yearly) / monthly;
         if (Math.abs(saved - 2) < 1e-9) show('[data-live-saving]');
+      } else {
+        // No yearly figure published yet (it comes from Stripe, or the
+        // admin panel's yearly field): say yearly exists rather than hide it.
+        show('[data-live-yearly-fallback]');
       }
 
       var calc = document.querySelector('[data-seat-calc]');
