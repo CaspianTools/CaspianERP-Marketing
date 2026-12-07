@@ -14785,6 +14785,12 @@
     ]
   },
   {
+    "en": "Yearly billing also available",
+    "where": [
+      "/pricing p"
+    ]
+  },
+  {
     "en": "per month",
     "where": [
       "/pricing span"

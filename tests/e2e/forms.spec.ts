@@ -40,6 +40,7 @@ test.describe('The pricing page', () => {
     await expect(page.locator('[data-price-fallback]')).toBeHidden();
     await expect(page.locator('[data-live-price-yearly]')).toHaveText(`$${FAKE_PRICING.perUserYearly}`);
     await expect(page.locator('[data-live-saving]')).toBeVisible();
+    await expect(page.locator('[data-live-yearly-fallback]')).toBeHidden();
 
     const calc = page.locator('[data-seat-calc]');
     await expect(calc).toBeVisible();
@@ -47,6 +48,18 @@ test.describe('The pricing page', () => {
     await expect(calc.locator('[data-seat-count]')).toHaveText('25');
     await expect(calc.locator('[data-seat-total-month]')).toHaveText(`$${FAKE_PRICING.perUserMonthly * 25}`);
     await expect(calc.locator('[data-seat-total-year]')).toHaveText(`$${(FAKE_PRICING.perUserYearly * 25).toLocaleString('en-US')}`);
+  });
+
+  test.describe('when only a monthly price is published', () => {
+    test.use({ siteConfig: { pricing: { perUserMonthly: FAKE_PRICING.perUserMonthly, currency: 'USD' } } });
+
+    test('still says yearly billing exists, without inventing a figure', async ({ page }) => {
+      await open(page, '/pricing');
+      await expect(page.locator('[data-live-price]')).toHaveText(`$${FAKE_PRICING.perUserMonthly}`);
+      await expect(page.locator('[data-live-yearly]')).toBeHidden();
+      await expect(page.locator('[data-live-yearly-fallback]')).toHaveText('Yearly billing also available');
+      await expect(page.locator('[data-seat-yearly]')).toBeHidden();
+    });
   });
 });
 

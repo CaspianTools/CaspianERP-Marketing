@@ -240,7 +240,8 @@ request in `.github/workflows/browser-tests.yml`, which keeps the report and tra
   menu, browser-language redirect and phone drawer navigate where they should. The home page has
   no broken internal links or images, and with JavaScript off its content and navigation still
   show. The contact form renders, refuses an empty message and prepares a draft without sending
-  anything; the pricing page shows the live price, the yearly price and the user-count total;
+  anything; the pricing page shows the live price, the yearly price and the user-count total, and says
+  yearly billing exists when the app publishes only a monthly price;
   the consent banner loads nothing from Google until *Accept*, and nothing at all after *Reject*.
 - **On Windows** the emulator sends none of `firebase.json`'s headers (its `glob-slasher`
   dependency turns `/**` into `**`), so the header test is skipped there. On Linux, in CI, the

@@ -2400,5 +2400,6 @@
   "Is tax added at checkout?": "Une taxe est-elle ajoutée au paiement ?",
   "No. You pay the price shown per user.": "Non. Vous payez le prix affiché par utilisateur.",
   "What if we stop paying?": "Que se passe-t-il si nous arrêtons de payer ?",
-  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Si un paiement échoue, tout continue de fonctionner pendant 7 jours, le temps de mettre à jour la carte. Ensuite, ou si vous résiliez, votre espace de travail passe en lecture seule : vous pouvez toujours consulter et exporter toutes vos données, et rien n’est supprimé."
+  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Si un paiement échoue, tout continue de fonctionner pendant 7 jours, le temps de mettre à jour la carte. Ensuite, ou si vous résiliez, votre espace de travail passe en lecture seule : vous pouvez toujours consulter et exporter toutes vos données, et rien n’est supprimé.",
+  "Yearly billing also available": "Paiement annuel également possible"
 }

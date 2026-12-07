@@ -2400,5 +2400,6 @@
   "Is tax added at checkout?": "Ödemede vergi ekleniyor mu?",
   "No. You pay the price shown per user.": "Hayır. Kullanıcı başına gösterilen fiyatı ödersiniz.",
   "What if we stop paying?": "Ödemeyi bırakırsak ne olur?",
-  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Bir ödeme başarısız olursa, kartı güncellerken her şey 7 gün çalışmaya devam eder. Sonrasında veya iptal ederseniz çalışma alanınız salt okunur olur: tüm verilerinizi görebilir ve dışa aktarabilirsiniz, hiçbir şey silinmez."
+  "If a payment fails, everything keeps working for 7 days while you update the card. After that, or if you cancel, your workspace becomes read-only: you can still see and export all of your data, and nothing is deleted.": "Bir ödeme başarısız olursa, kartı güncellerken her şey 7 gün çalışmaya devam eder. Sonrasında veya iptal ederseniz çalışma alanınız salt okunur olur: tüm verilerinizi görebilir ve dışa aktarabilirsiniz, hiçbir şey silinmez.",
+  "Yearly billing also available": "Yıllık ödeme de mümkündür"
 }
