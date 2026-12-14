@@ -4,6 +4,9 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 
 ## [Unreleased]
 
+### Changed
+- **Weekly dependency update, 14 Dec 2026**: `@playwright/test` 1.65.1 → 1.66.0, still pinned exactly. Only the browser tests use it; nothing served changes.
+
 ### Added
 - **Browser tests on every pull request** (owner, 2026-12-05: automated tests replace manual
   "check it in a browser" steps). `npm run test:e2e` serves the site through the Firebase
