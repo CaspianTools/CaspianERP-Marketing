@@ -265,6 +265,24 @@ only reason to stop short of merged; it is never a reason to go quiet.
 Merging `main` deploys the site, so the rule above is the deploy pipeline. Treat a red `main` as
 the highest-priority thing in the session.
 
+## Mockups: always with the Mockup Assistant skill
+
+**Rule (owner, 24 Dec 2026: "let all of them use it from now on").** Load the
+`mockup-assistant` skill before any mockup work, and use it for every mockup,
+set of design options and review page that the owner and Claude edit or comment
+on together. Never build the popups, the numbering or a review page by hand.
+
+- **This site's mockups go on the CaspianERP mockup page** named in
+  CaspianERP-App's `CLAUDE.md` (*Mockups*), with its numbers: add to it, never
+  start a second.
+- **Older mockup pages and canvases move into it** the next time they are
+  worked on. Every page and mockup number, saved answer and comment is kept,
+  and the old page stays as the record.
+- **Read the owner's saved answers before any mockup work**, and build only
+  what is approved there.
+- **The skill is on the owner's Claude account.** If a session does not have
+  it: https://caspiantools.com/skills/mockup-assistant.
+
 ## Before you push
 
 There is no bundler. Run all source and behavioral checks — CI runs exactly

@@ -5,6 +5,7 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 ## [Unreleased]
 
 ### Changed
+- **Every mockup is made with the Mockup Assistant skill** (owner, 2026-12-24: "let all of them use it from now on"). The rule is in `CLAUDE.md`; nothing in the product changes.
 - **Weekly dependency update, 21 Dec 2026**: `@playwright/test` 1.66.0 → 1.66.1, still pinned exactly. Only the browser tests use it; nothing served to visitors changes.
 - **Weekly dependency update, 14 Dec 2026**: `@playwright/test` 1.65.1 → 1.66.0, still pinned exactly. Only the browser tests use it; nothing served changes.
 
