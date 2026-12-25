@@ -2611,7 +2611,7 @@
     ]
   },
   {
-    "en": "Tasks, meetings, checklists, forms and the lean register — where actions from every other module land.",
+    "en": "Tasks, meetings, checklists, forms and continuous improvement — where actions from every other module land.",
     "where": [
       "/ p",
       "/modules p"
@@ -7247,7 +7247,7 @@
     ]
   },
   {
-    "en": "Tasks, meetings, calendar, checklists, forms, notes, diary and lean management — the daily working layer of Caspian ERP, and where actions from every other module land.",
+    "en": "Tasks, meetings, calendar, checklists, forms, notes, diary and continuous improvement — the daily working layer of Caspian ERP, and where actions from every other module land.",
     "where": [
       "/modules/efficiency @content"
     ]
@@ -7339,7 +7339,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Efficiency showing burning tasks, upcoming meetings, checklist completion and the lean register",
+    "en": "Caspian ERP Efficiency showing burning tasks, upcoming meetings, checklist completion and improvement ideas",
     "where": [
       "/modules/efficiency @aria-label"
     ]
@@ -7351,18 +7351,18 @@
     ]
   },
   {
+    "en": "Continuous Improvement",
+    "where": [
+      "/modules/efficiency div",
+      "/modules/efficiency h4"
+    ]
+  },
+  {
     "en": "Diary",
     "where": [
       "/modules/efficiency div",
       "/modules/efficiency h4",
       "/modules/efficiency td"
-    ]
-  },
-  {
-    "en": "Lean Management",
-    "where": [
-      "/modules/efficiency div",
-      "/modules/efficiency h4"
     ]
   },
   {
@@ -7464,7 +7464,7 @@
     ]
   },
   {
-    "en": "Lean register",
+    "en": "Improvement ideas",
     "where": [
       "/modules/efficiency div"
     ]
@@ -7656,7 +7656,7 @@
     ]
   },
   {
-    "en": "Lean management register",
+    "en": "Continuous improvement register",
     "where": [
       "/modules/efficiency h3"
     ]
@@ -7782,7 +7782,7 @@
     ]
   },
   {
-    "en": "The continuous-improvement register: ideas captured, assessed, owned and tracked to implementation.",
+    "en": "The lean improvement register: ideas captured, assessed, owned and tracked to implementation.",
     "where": [
       "/modules/efficiency p"
     ]
@@ -7896,7 +7896,7 @@
     ]
   },
   {
-    "en": "Keeps the lean register moving, so suggestions from the floor end in a change rather than a conversation.",
+    "en": "Keeps the improvement register moving, so suggestions from the floor end in a change rather than a conversation.",
     "where": [
       "/modules/efficiency p"
     ]
