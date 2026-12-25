@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Caspian ERP marketing site — design system
+   CaspianERP marketing site — design system
    Single stylesheet, no build step. Tokens and components are documented in
    DESIGN.md. Keep the two in sync.
    ========================================================================== */
@@ -82,6 +82,8 @@
   /* Type */
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
                "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  /* Titles: Poppins, as in the app. It has no Cyrillic, so Russian titles fall back to Inter. */
+  --font-display: "Poppins", var(--font-sans);
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 }
 
@@ -111,6 +113,7 @@ body {
 
 h1, h2, h3, h4, h5 {
   margin: 0;
+  font-family: var(--font-display);
   color: var(--slate-900);
   font-weight: 700;
   letter-spacing: -0.03em;

@@ -3,7 +3,7 @@
 Source of truth: `public/assets/css/site.css`. See also `README.md` for the file layout and
 deploy notes.
 
-This site is a **separate visual system from the Caspian ERP application**. It shares the brand —
+This site is a **separate visual system from the CaspianERP application**. It shares the brand —
 the same indigo primary, the same slate neutrals, the same lightning mark — but nothing else: no
 Tailwind, no React, no shared classes, no shared components. Do not import application patterns
 here, and do not copy marketing patterns (the paper hero, inset dark sections, scroll reveal,
@@ -48,7 +48,7 @@ the status tints only where they mean something. There are no gradients on text 
   a shadow.
 - **Layout:** `--container 1240px`, `--gutter 24px`, `--nav-h 64px`, and `--inset` — the gap between a
   dark block and the viewport edge (`clamp(10px, 1.6vw, 24px)`).
-- **Type:** Inter (Google Fonts) with a full system-font fallback stack. Headings use `clamp()` so
+- **Type:** Poppins for titles (`--font-display`, h1 to h5), Inter for everything else, as in the app (owner, 2026-12-25). Poppins has no Cyrillic, so Russian titles use Inter. Both come from Google Fonts, with a full system-font fallback stack. Headings use `clamp()` so
   every size is fluid, with tight tracking (`-0.04em` to `-0.05em`) and `text-wrap: balance`;
   body is 16px/1.65.
 
@@ -205,7 +205,7 @@ about 0.6s. All of it lives in §20 of `site.css`.
 - **Escape bare ampersands** in copy (`&amp;`). Several module names contain one
   ("Departments &amp; Tools", "Logistics &amp; Fleet") and a raw `&` is invalid HTML.
 - **Google Analytics is the only third-party script, and it is behind consent.** The external
-  requests are the Inter webfont and the GA4 tag (`G-14GPENV8PG`). The tag lives in
+  requests are the webfonts (Inter, Poppins) and the GA4 tag (`G-14GPENV8PG`). The tag lives in
   `public/assets/js/analytics.js` — a file, not Google's inline snippet, because `script-src`
   carries no `'unsafe-inline'` and the browser would refuse to run it — and **no page includes it
   directly**. Pages load `public/assets/js/consent.js`, which injects it only after a visitor

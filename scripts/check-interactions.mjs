@@ -109,12 +109,12 @@ test('choosing a language is remembered for the next visit', () => {
   assert.equal(ui.stored['caspian.lang'], 'tr');
 });
 test('the composer speaks whatever language the page carries', () => {
-  const ui = setup({ strings: { subject: 'Caspian ERP talebi', name: 'Ad',
+  const ui = setup({ strings: { subject: 'CaspianERP talebi', name: 'Ad',
     email: 'İş e-postası', company: 'Şirket', size: 'Ekip büyüklüğü',
     interest: 'İlgilendiği konu', ready: 'Taslağınız hazır.', close: 'Menüyü kapat' } });
   ui.submit();
-  assert.match(new URL(ui.open.href).searchParams.get('subject'), /^Caspian ERP talebi/);
-  assert.match(ui.draft.value, /^To: hello@caspianerp\.com\nSubject: Caspian ERP talebi/);
+  assert.match(new URL(ui.open.href).searchParams.get('subject'), /^CaspianERP talebi/);
+  assert.match(ui.draft.value, /^To: hello@caspianerp\.com\nSubject: CaspianERP talebi/);
   assert.match(ui.draft.value, /Şirket: Example & Co/);
   assert.equal(ui.status.textContent, 'Taslağınız hazır.');
   ui.toggle.events.click();

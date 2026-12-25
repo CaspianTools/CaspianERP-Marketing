@@ -1,4 +1,4 @@
-/* Caspian ERP marketing site — cookie consent.
+/* CaspianERP marketing site — cookie consent.
 
    Google Analytics sets first-party cookies. The site is served in German,
    French and Norwegian, so EEA visitors are expected, and in the EEA consent

@@ -1,4 +1,4 @@
-/* Caspian ERP marketing site — language negotiation.
+/* CaspianERP marketing site — language negotiation.
    The one script that has to run before the page paints, so it is deliberately
    tiny and kept out of site.js. Everything here is an enhancement: with
    JavaScript disabled a visitor gets the English pages and the language menu in

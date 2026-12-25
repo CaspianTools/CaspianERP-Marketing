@@ -32,7 +32,7 @@ This file is the central index, while each supporting document keeps its purpose
 - Connect the sites through relevant navigation. Marketing currently links to all three;
   reciprocal links require the other repositories. Links do not establish shared authentication.
   The admin site's audience and live entry flows still need verification.
-- CaspianTools has no physical office yet. Publish no real or invented telephone numbers,
+- Caspian Tools has no physical office yet. Publish no real or invented telephone numbers,
   telephone links, office address, map or invitation to visit. Use email and the self-service demo.
   Existing Bursa legal references are not proof of an office or verified registered address.
 - Pricing was decided on 2026-09-26: three tiers. **Demo** is free (the open demo company in the
@@ -225,11 +225,11 @@ End every issue and comment with the Claude Code attribution footer.
 ## What this repo is
 
 The public marketing site for **caspianerp.com** — hand-written static HTML and CSS, no build step,
-no runtime dependencies, deployed to Firebase Hosting in the `caspianos` project. The Caspian ERP
+no runtime dependencies, deployed to Firebase Hosting in the `caspianos` project. The CaspianERP
 application lives in a separate repository and deploys separately to `app.caspianerp.com`.
 
-Caspian ERP (formerly CaspianOS — only the repository names and the `caspianos` Firebase project
-keep the old name; `caspianos.io` is no longer ours, so never link or mail to it) is a **CaspianTools**
+CaspianERP (formerly CaspianOS — only the repository names and the `caspianos` Firebase project
+keep the old name; `caspianos.io` is no longer ours, so never link or mail to it) is a **Caspian Tools**
 product from a remote software studio without a physical office. The attribution
 lives in the footer's copyright line, the `/about` studio section and the entity named in
 `/privacy` and `/terms` — keep those consistent if any of it changes. There is deliberately no
@@ -366,7 +366,7 @@ npx firebase-tools emulators:start --only hosting
 - **JavaScript is an enhancement.** Every page must render, read and navigate with JS disabled.
   Anything hidden until JS runs (`.reveal`) needs a `<noscript>` override in the page head.
 - **Google Analytics is the only third-party script, and it is behind consent.** The external
-  requests are the Inter webfont and the GA4 tag (`G-14GPENV8PG`). The tag lives in
+  requests are the webfonts (Inter, Poppins) and the GA4 tag (`G-14GPENV8PG`). The tag lives in
   `public/assets/js/analytics.js` — a file, not Google's inline snippet, because `script-src`
   carries no `'unsafe-inline'` and the browser would refuse to run it — and **no page includes it
   directly**. Pages load `public/assets/js/consent.js`, which injects it only after a visitor
