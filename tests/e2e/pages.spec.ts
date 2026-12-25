@@ -33,7 +33,7 @@ test.describe('Every page loads', () => {
     test(`${path} answers 200 with its heading`, async ({ page }) => {
       await open(page, path);
       await expect(page.locator('h1').first()).toContainText(heading);
-      await expect(page).toHaveTitle(/Caspian ERP/);
+      await expect(page).toHaveTitle(/CaspianERP/);
     });
   }
 

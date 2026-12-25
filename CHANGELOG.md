@@ -5,6 +5,8 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 ## [Unreleased]
 
 ### Changed
+- **The name is CaspianERP, one word, everywhere** (owner, 2026-12-25, brand audit 13.1): the logo, titles, texts, footer, shared-link picture and all seven languages, where it was written in two words. The company behind it is written **Caspian Tools**. `scripts/check-html.mjs` now refuses the old spellings.
+- **Titles are in Poppins, like the app** (owner, 2026-12-25, brand audit 13.7); text stays in Inter. Russian titles stay in Inter, because Poppins has no Cyrillic letters.
 - **Lean Management is now called Continuous Improvement** (owner, 2026-12-25), matching the app's new name for the tool, on the home page, the modules page and the Efficiency page in all seven languages. The Efficiency page still describes it as a lean register, so people who look for lean find it.
 - **Every mockup is made with the Mockup Assistant skill** (owner, 2026-12-24: "let all of them use it from now on"). The rule is in `CLAUDE.md`; nothing in the product changes.
 - **Weekly dependency update, 21 Dec 2026**: `@playwright/test` 1.66.0 → 1.66.1, still pinned exactly. Only the browser tests use it; nothing served to visitors changes.

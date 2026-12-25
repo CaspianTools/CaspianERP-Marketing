@@ -1,6 +1,6 @@
 // Fails the build on an unbalanced or mismatched tag. There is no bundler or
 // template engine here, so nothing else would catch a hand-edit that breaks a
-// page's structure.
+// page's structure. Also refuses a misspelled product or company name.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -43,6 +43,12 @@ for (const file of pagesIn(ROOT)) {
     } else {
       stack.push(t);
     }
+  }
+  // The name is CaspianERP, one word; the company is Caspian Tools (owner, 2026-12-25).
+  const name = html.match(/Caspian\s+(<b>)?ERP|(?<!github\.com\/)CaspianTools(?!\/)/);
+  if (name) {
+    console.error(`${file}: write "CaspianERP" and "Caspian Tools", not "${name[0]}"`);
+    problems++;
   }
   if (stack.length) {
     console.error(`${file}: unclosed tags: ${stack.join(', ')}`);

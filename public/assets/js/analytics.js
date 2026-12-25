@@ -1,4 +1,4 @@
-/* Caspian ERP marketing site — Google Analytics 4.
+/* CaspianERP marketing site — Google Analytics 4.
    The standard gtag.js snippet, moved out of the page head and into a file.
    Google gives you two inline <script> blocks; this site sends
    `script-src 'self' https://*.googletagmanager.com` with no 'unsafe-inline',

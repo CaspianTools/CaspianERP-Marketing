@@ -1,4 +1,4 @@
-/* Caspian ERP marketing site — progressive enhancement only.
+/* CaspianERP marketing site — progressive enhancement only.
    Every page renders and navigates fine with JS disabled. */
 (function () {
   'use strict';
@@ -166,7 +166,7 @@
       var data = new FormData(form);
       var get = function (key) { return (data.get(key) || '').toString().trim(); };
       var to = form.getAttribute('data-mail-to');
-      var subject = text(form, 'subject', 'Caspian ERP enquiry')
+      var subject = text(form, 'subject', 'CaspianERP enquiry')
         + (get('interest') ? ' - ' + get('interest') : '');
       var body = [
         text(form, 'name', 'Name') + ': ' + get('name'),

@@ -1,9 +1,9 @@
-# Caspian ERP Marketing Site
+# CaspianERP Marketing Site
 
 The public marketing site for **[caspianerp.com](https://caspianerp.com)** — static HTML and CSS,
 deployed to **Firebase Hosting** in the **`caspianos`** Firebase project.
 
-This repository is *only* the marketing site. The Caspian ERP application lives in
+This repository is *only* the marketing site. The CaspianERP application lives in
 [CaspianTools/CaspianOS-App](https://github.com/CaspianTools/CaspianOS-App) and is deployed
 separately to `app.caspianerp.com` — different repo, different Firebase project, no shared code.
 Product entry calls to action link to `https://app.caspianerp.com`; every **Try the demo** links
@@ -161,7 +161,7 @@ English edit that was never re-generated fails CI instead of shipping a half-tra
   `/tr/pricing` always serves Turkish. `lang.js` only redirects an *unprefixed* URL, honouring a
   remembered choice first and the browser's languages second — so a shared link is never overridden.
 - **Google Analytics is the only third-party script, and it is behind consent.** The external
-  requests are the Inter webfont and the GA4 tag (`G-14GPENV8PG`). The tag lives in
+  requests are the webfonts (Inter, Poppins) and the GA4 tag (`G-14GPENV8PG`). The tag lives in
   `public/assets/js/analytics.js` — a file, not Google's inline snippet, because `script-src`
   carries no `'unsafe-inline'` and the browser would refuse to run it — and **no page includes it
   directly**. Pages load `public/assets/js/consent.js`, which injects it only after a visitor
@@ -170,8 +170,8 @@ English edit that was never re-generated fails CI instead of shipping a half-tra
   which is what actually permits the tag; `/privacy`, which must keep describing what is set; and
   the consent gate, which must keep being the only thing that loads the tag.
 - **Claims must be true.** No invented customer logos, testimonials, certifications or metrics.
-- **Caspian ERP is a CaspianTools product.** The footer of every page carries the credit and links to
-  `caspiantools.com`; `/about` explains the studio; `/privacy` and `/terms` name CaspianTools,
+- **CaspianERP is a Caspian Tools product.** The footer of every page carries the credit and links to
+  `caspiantools.com`; `/about` explains the studio; `/privacy` and `/terms` name Caspian Tools,
   Bursa, Türkiye as the entity. Keep those consistent if any of it changes.
 
 ## Local preview
@@ -211,7 +211,7 @@ custom domain), not from this repo.
 
 ## Before launch
 
-`public/privacy.html` and `public/terms.html` now name **CaspianTools, Bursa, Türkiye** and Turkish
+`public/privacy.html` and `public/terms.html` now name **Caspian Tools, Bursa, Türkiye** and Turkish
 governing law, but they still lack a full registered address and a company registration number, and
 they have not been reviewed by counsel. This is tracked in [future.md](future.md).
 

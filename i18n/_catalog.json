@@ -1,6 +1,6 @@
 [
   {
-    "en": "Page not found — Caspian ERP",
+    "en": "Page not found — CaspianERP",
     "where": [
       "/404 @content",
       "/404 title"
@@ -1041,7 +1041,7 @@
     ]
   },
   {
-    "en": "CaspianTools",
+    "en": "Caspian Tools",
     "where": [
       "/ a",
       "/404 a",
@@ -1207,7 +1207,7 @@
     ]
   },
   {
-    "en": "CaspianTools. Caspian ERP is a CaspianTools product.",
+    "en": "Caspian Tools. CaspianERP is a Caspian Tools product.",
     "where": [
       "/ p",
       "/404 p",
@@ -1346,20 +1346,20 @@
     ]
   },
   {
-    "en": "About CaspianTools — Caspian ERP",
+    "en": "About Caspian Tools — CaspianERP",
     "where": [
       "/about @content",
       "/about title"
     ]
   },
   {
-    "en": "Caspian ERP is built by CaspianTools, a remote software studio. Why we built one multi-tenant platform instead of eleven disconnected systems, and what we believe about operational software.",
+    "en": "CaspianERP is built by Caspian Tools, a remote software studio. Why we built one multi-tenant platform instead of eleven disconnected systems, and what we believe about operational software.",
     "where": [
       "/about @content"
     ]
   },
   {
-    "en": "About CaspianTools",
+    "en": "About Caspian Tools",
     "where": [
       "/about span"
     ]
@@ -1383,7 +1383,7 @@
     ]
   },
   {
-    "en": "Caspian ERP: eleven modules sharing the same people, items, assets and accounts",
+    "en": "CaspianERP: eleven modules sharing the same people, items, assets and accounts",
     "where": [
       "/about @aria-label"
     ]
@@ -1487,7 +1487,7 @@
     ]
   },
   {
-    "en": "Built by CaspianTools",
+    "en": "Built by Caspian Tools",
     "where": [
       "/about div"
     ]
@@ -1517,7 +1517,7 @@
     ]
   },
   {
-    "en": "Caspian ERP was built the other way round — one multi-tenant platform where the modules\n          share people, items, documents, permissions and reporting from the start. Not an\n          integration project. One system.",
+    "en": "CaspianERP was built the other way round — one multi-tenant platform where the modules\n          share people, items, documents, permissions and reporting from the start. Not an\n          integration project. One system.",
     "where": [
       "/about p"
     ]
@@ -1559,7 +1559,7 @@
     ]
   },
   {
-    "en": "Every list, form and detail page in Caspian ERP behaves the same way, so learning one tool teaches you the rest.",
+    "en": "Every list, form and detail page in CaspianERP behaves the same way, so learning one tool teaches you the rest.",
     "where": [
       "/about li"
     ]
@@ -1595,13 +1595,13 @@
     ]
   },
   {
-    "en": "Caspian ERP is built by CaspianTools",
+    "en": "CaspianERP is built by Caspian Tools",
     "where": [
       "/about h2"
     ]
   },
   {
-    "en": "A remote software studio building industrial software for organizations\n          whose work happens on sites, rigs, vessels and shop floors. Caspian ERP is our flagship\n          product and where most of our engineering goes.",
+    "en": "A remote software studio building industrial software for organizations\n          whose work happens on sites, rigs, vessels and shop floors. CaspianERP is our flagship\n          product and where most of our engineering goes.",
     "where": [
       "/about p"
     ]
@@ -1613,7 +1613,7 @@
     ]
   },
   {
-    "en": "We write the product. There is no third party between you and the people who can change how Caspian ERP behaves.",
+    "en": "We write the product. There is no third party between you and the people who can change how CaspianERP behaves.",
     "where": [
       "/about p"
     ]
@@ -1631,7 +1631,7 @@
     ]
   },
   {
-    "en": "Caspian ERP is the flagship",
+    "en": "CaspianERP is the flagship",
     "where": [
       "/about h3"
     ]
@@ -1703,7 +1703,7 @@
     ]
   },
   {
-    "en": "Whether you are evaluating Caspian ERP for your organization, want to talk about a\n        migration, or think we have got something wrong — we would like to hear it.",
+    "en": "Whether you are evaluating CaspianERP for your organization, want to talk about a\n        migration, or think we have got something wrong — we would like to hear it.",
     "where": [
       "/about p"
     ]
@@ -1722,7 +1722,7 @@
     ]
   },
   {
-    "en": "Contact us — Caspian ERP",
+    "en": "Contact us — CaspianERP",
     "where": [
       "/contact @content",
       "/contact title"
@@ -1747,7 +1747,7 @@
     ]
   },
   {
-    "en": "Tell us what you run today and what is not working. We will show you the shortest path\n          to one connected system — or tell you honestly if Caspian ERP is not the right fit.",
+    "en": "Tell us what you run today and what is not working. We will show you the shortest path\n          to one connected system — or tell you honestly if CaspianERP is not the right fit.",
     "where": [
       "/contact p"
     ]
@@ -1785,7 +1785,7 @@
     ]
   },
   {
-    "en": "Caspian ERP enquiry",
+    "en": "CaspianERP enquiry",
     "where": [
       "/contact @data-text-subject",
       "/contact div"
@@ -2147,14 +2147,14 @@
     ]
   },
   {
-    "en": "Caspian ERP - Connected ERP for industrial and field operations",
+    "en": "CaspianERP - Connected ERP for industrial and field operations",
     "where": [
       "/ @content",
       "/ title"
     ]
   },
   {
-    "en": "Connect people, safety, procurement, inventory and maintenance with Caspian ERP. Explore workflows for industrial and field operations and try the demo.",
+    "en": "Connect people, safety, procurement, inventory and maintenance with CaspianERP. Explore workflows for industrial and field operations and try the demo.",
     "where": [
       "/ @content"
     ]
@@ -2487,7 +2487,7 @@
     ]
   },
   {
-    "en": "Most companies run HR in one tool, safety in a spreadsheet, purchasing in email and\n          finance somewhere else. Caspian ERP keeps one record of each person, vendor, item and\n          asset, and lets every module read it.",
+    "en": "Most companies run HR in one tool, safety in a spreadsheet, purchasing in email and\n          finance somewhere else. CaspianERP keeps one record of each person, vendor, item and\n          asset, and lets every module read it.",
     "where": [
       "/ p"
     ]
@@ -2768,7 +2768,7 @@
     ]
   },
   {
-    "en": "How Caspian ERP takes your operation to the next level",
+    "en": "How CaspianERP takes your operation to the next level",
     "where": [
       "/ h2"
     ]
@@ -3112,7 +3112,7 @@
     ]
   },
   {
-    "en": "Caspian ERP was built as a tenant-per-organization platform from the first line of code — not retrofitted. Your data lives under your organization, and every read and write is checked against the permissions you granted.",
+    "en": "CaspianERP was built as a tenant-per-organization platform from the first line of code — not retrofitted. Your data lives under your organization, and every read and write is checked against the permissions you granted.",
     "where": [
       "/ p"
     ]
@@ -3310,7 +3310,7 @@
     ]
   },
   {
-    "en": "Caspian ERP runs in the browser on desktop, tablet and phone — there is no app to install or update. Field capture such as observations, checklists and attendance is built for small screens.",
+    "en": "CaspianERP runs in the browser on desktop, tablet and phone — there is no app to install or update. Field capture such as observations, checklists and attendance is built for small screens.",
     "where": [
       "/ div"
     ]
@@ -3328,7 +3328,7 @@
     ]
   },
   {
-    "en": "Industries — Caspian ERP",
+    "en": "Industries — CaspianERP",
     "where": [
       "/industries @content",
       "/industries title"
@@ -3353,13 +3353,13 @@
     ]
   },
   {
-    "en": "Caspian ERP is shaped by asset-heavy, safety-critical work: permits, competency, stock in\n          remote warehouses, equipment that must not fail, and an audit trail that has to hold up.",
+    "en": "CaspianERP is shaped by asset-heavy, safety-critical work: permits, competency, stock in\n          remote warehouses, equipment that must not fail, and an audit trail that has to hold up.",
     "where": [
       "/industries p"
     ]
   },
   {
-    "en": "The six industries Caspian ERP serves, on one platform",
+    "en": "The six industries CaspianERP serves, on one platform",
     "where": [
       "/industries @aria-label"
     ]
@@ -3848,7 +3848,7 @@
     ]
   },
   {
-    "en": "Modules — Caspian ERP",
+    "en": "Modules — CaspianERP",
     "where": [
       "/modules @content",
       "/modules title"
@@ -3891,7 +3891,7 @@
     ]
   },
   {
-    "en": "The eleven Caspian ERP modules and shared Administration",
+    "en": "The eleven CaspianERP modules and shared Administration",
     "where": [
       "/modules @aria-label"
     ]
@@ -4374,14 +4374,14 @@
     ]
   },
   {
-    "en": "Administration — Caspian ERP",
+    "en": "Administration — CaspianERP",
     "where": [
       "/modules/administration @content",
       "/modules/administration title"
     ]
   },
   {
-    "en": "The customization layer of Caspian ERP — switch modules and tools on or off, build roles from individual permissions, shape the organization, brand it, and change your mind whenever you like.",
+    "en": "The customization layer of CaspianERP — switch modules and tools on or off, build roles from individual permissions, shape the organization, brand it, and change your mind whenever you like.",
     "where": [
       "/modules/administration @content"
     ]
@@ -4542,7 +4542,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Administration showing module switches, custom roles, member invitations and the audit log",
+    "en": "CaspianERP Administration showing module switches, custom roles, member invitations and the audit log",
     "where": [
       "/modules/administration @aria-label"
     ]
@@ -4888,7 +4888,7 @@
     ]
   },
   {
-    "en": "Before Caspian ERP",
+    "en": "Before CaspianERP",
     "where": [
       "/modules/administration span",
       "/modules/business span",
@@ -5695,14 +5695,14 @@
     ]
   },
   {
-    "en": "Business — Caspian ERP",
+    "en": "Business — CaspianERP",
     "where": [
       "/modules/business @content",
       "/modules/business title"
     ]
   },
   {
-    "en": "KPIs and projects in Caspian ERP — targets measured against live records from every other module, and projects with the scope, budget and progress in one place.",
+    "en": "KPIs and projects in CaspianERP — targets measured against live records from every other module, and projects with the scope, budget and progress in one place.",
     "where": [
       "/modules/business @content"
     ]
@@ -5794,7 +5794,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Business showing KPI health, project status and budget against actual",
+    "en": "CaspianERP Business showing KPI health, project status and budget against actual",
     "where": [
       "/modules/business @aria-label"
     ]
@@ -6344,7 +6344,7 @@
     ]
   },
   {
-    "en": "No, and it does not pretend to be. It is the management view of the data already in Caspian ERP. If you need modelling across external sources, export and use your BI tool — the value here is that no export is needed for the everyday view.",
+    "en": "No, and it does not pretend to be. It is the management view of the data already in CaspianERP. If you need modelling across external sources, export and use your BI tool — the value here is that no export is needed for the everyday view.",
     "where": [
       "/modules/business div"
     ]
@@ -6374,7 +6374,7 @@
     ]
   },
   {
-    "en": "CRM — Caspian ERP",
+    "en": "CRM — CaspianERP",
     "where": [
       "/modules/crm @content",
       "/modules/crm title"
@@ -6480,7 +6480,7 @@
     ]
   },
   {
-    "en": "Caspian ERP CRM showing pipeline by stage, quotes awaiting decision, forecast and recent activities",
+    "en": "CaspianERP CRM showing pipeline by stage, quotes awaiting decision, forecast and recent activities",
     "where": [
       "/modules/crm @aria-label"
     ]
@@ -7240,14 +7240,14 @@
     ]
   },
   {
-    "en": "Efficiency — Caspian ERP",
+    "en": "Efficiency — CaspianERP",
     "where": [
       "/modules/efficiency @content",
       "/modules/efficiency title"
     ]
   },
   {
-    "en": "Tasks, meetings, calendar, checklists, forms, notes, diary and continuous improvement — the daily working layer of Caspian ERP, and where actions from every other module land.",
+    "en": "Tasks, meetings, calendar, checklists, forms, notes, diary and continuous improvement — the daily working layer of CaspianERP, and where actions from every other module land.",
     "where": [
       "/modules/efficiency @content"
     ]
@@ -7339,7 +7339,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Efficiency showing burning tasks, upcoming meetings, checklist completion and improvement ideas",
+    "en": "CaspianERP Efficiency showing burning tasks, upcoming meetings, checklist completion and improvement ideas",
     "where": [
       "/modules/efficiency @aria-label"
     ]
@@ -8058,7 +8058,7 @@
     ]
   },
   {
-    "en": "Finance — Caspian ERP",
+    "en": "Finance — CaspianERP",
     "where": [
       "/modules/finance @content",
       "/modules/finance title"
@@ -8157,7 +8157,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Finance showing cash position, bills awaiting approval, budget consumption and overdue invoices",
+    "en": "CaspianERP Finance showing cash position, bills awaiting approval, budget consumption and overdue invoices",
     "where": [
       "/modules/finance @aria-label"
     ]
@@ -8927,14 +8927,14 @@
     ]
   },
   {
-    "en": "Human Resources — Caspian ERP",
+    "en": "Human Resources — CaspianERP",
     "where": [
       "/modules/hr @content",
       "/modules/hr title"
     ]
   },
   {
-    "en": "Personnel files, leave, job titles, training and a live competency matrix — the people record every permit, work order and journey plan in Caspian ERP reads from.",
+    "en": "Personnel files, leave, job titles, training and a live competency matrix — the people record every permit, work order and journey plan in CaspianERP reads from.",
     "where": [
       "/modules/hr @content"
     ]
@@ -9026,7 +9026,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Human Resources showing the training matrix, expiring certificates and leave calendar",
+    "en": "CaspianERP Human Resources showing the training matrix, expiring certificates and leave calendar",
     "where": [
       "/modules/hr @aria-label"
     ]
@@ -9737,7 +9737,7 @@
     ]
   },
   {
-    "en": "HSEQ — Caspian ERP",
+    "en": "HSEQ — CaspianERP",
     "where": [
       "/modules/hseq @content",
       "/modules/hseq title"
@@ -9843,7 +9843,7 @@
     ]
   },
   {
-    "en": "Caspian ERP HSEQ showing open permits to work, incident status, observation trend and overdue actions",
+    "en": "CaspianERP HSEQ showing open permits to work, incident status, observation trend and overdue actions",
     "where": [
       "/modules/hseq @aria-label"
     ]
@@ -10578,14 +10578,14 @@
     ]
   },
   {
-    "en": "Inventory — Caspian ERP",
+    "en": "Inventory — CaspianERP",
     "where": [
       "/modules/inventory @content",
       "/modules/inventory title"
     ]
   },
   {
-    "en": "Multi-warehouse stock control in Caspian ERP — items, warehouse stock, movements, adjustments, lots, transfer orders, cycle counts and demand forecasts.",
+    "en": "Multi-warehouse stock control in CaspianERP — items, warehouse stock, movements, adjustments, lots, transfer orders, cycle counts and demand forecasts.",
     "where": [
       "/modules/inventory @content"
     ]
@@ -10677,7 +10677,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Inventory showing stock below minimum, cycle count accuracy, transfers in transit and recent movements",
+    "en": "CaspianERP Inventory showing stock below minimum, cycle count accuracy, transfers in transit and recent movements",
     "where": [
       "/modules/inventory @aria-label"
     ]
@@ -11425,14 +11425,14 @@
     ]
   },
   {
-    "en": "Logistics — Caspian ERP",
+    "en": "Logistics — CaspianERP",
     "where": [
       "/modules/logistics @content",
       "/modules/logistics title"
     ]
   },
   {
-    "en": "Vehicles and journey management in Caspian ERP, alongside the transfer orders and goods movements that get material between sites — logistics treated as the controlled activity it is in field operations.",
+    "en": "Vehicles and journey management in CaspianERP, alongside the transfer orders and goods movements that get material between sites — logistics treated as the controlled activity it is in field operations.",
     "where": [
       "/modules/logistics @content"
     ]
@@ -11524,7 +11524,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Logistics showing active journeys, vehicle document expiry, transfers in transit and check-in status",
+    "en": "CaspianERP Logistics showing active journeys, vehicle document expiry, transfers in transit and check-in status",
     "where": [
       "/modules/logistics @aria-label"
     ]
@@ -12155,7 +12155,7 @@
     ]
   },
   {
-    "en": "Maintenance — Caspian ERP",
+    "en": "Maintenance — CaspianERP",
     "where": [
       "/modules/maintenance @content",
       "/modules/maintenance title"
@@ -12254,7 +12254,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Maintenance showing overdue preventive work, open requests, calibration due and spares consumption",
+    "en": "CaspianERP Maintenance showing overdue preventive work, open requests, calibration due and spares consumption",
     "where": [
       "/modules/maintenance @aria-label"
     ]
@@ -13031,14 +13031,14 @@
     ]
   },
   {
-    "en": "Manufacturing — Caspian ERP",
+    "en": "Manufacturing — CaspianERP",
     "where": [
       "/modules/manufacturing @content",
       "/modules/manufacturing title"
     ]
   },
   {
-    "en": "Work orders, bills of materials, production lines and quality control in Caspian ERP — production that consumes the same stock records as the rest of the operation.",
+    "en": "Work orders, bills of materials, production lines and quality control in CaspianERP — production that consumes the same stock records as the rest of the operation.",
     "where": [
       "/modules/manufacturing @content"
     ]
@@ -13130,7 +13130,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Manufacturing showing work orders in progress, line load, component shortages and quality results",
+    "en": "CaspianERP Manufacturing showing work orders in progress, line load, component shortages and quality results",
     "where": [
       "/modules/manufacturing @aria-label"
     ]
@@ -13767,7 +13767,7 @@
     ]
   },
   {
-    "en": "Procurement — Caspian ERP",
+    "en": "Procurement — CaspianERP",
     "where": [
       "/modules/procurement @content",
       "/modules/procurement title"
@@ -13866,7 +13866,7 @@
     ]
   },
   {
-    "en": "Caspian ERP Procurement showing open purchase orders, requisitions awaiting approval, vendor performance and invoice matching",
+    "en": "CaspianERP Procurement showing open purchase orders, requisitions awaiting approval, vendor performance and invoice matching",
     "where": [
       "/modules/procurement @aria-label"
     ]
@@ -14571,14 +14571,14 @@
     ]
   },
   {
-    "en": "Pricing — Caspian ERP",
+    "en": "Pricing — CaspianERP",
     "where": [
       "/pricing @content",
       "/pricing title"
     ]
   },
   {
-    "en": "Caspian ERP pricing: try the demo for free, pay one price per active user with every module included, or talk to us about enterprise terms.",
+    "en": "CaspianERP pricing: try the demo for free, pay one price per active user with every module included, or talk to us about enterprise terms.",
     "where": [
       "/pricing @content"
     ]
@@ -14989,14 +14989,14 @@
     ]
   },
   {
-    "en": "Privacy Policy — Caspian ERP",
+    "en": "Privacy Policy — CaspianERP",
     "where": [
       "/privacy @content",
       "/privacy title"
     ]
   },
   {
-    "en": "What personal data Caspian ERP collects, why, who it is shared with, and the rights you have over it.",
+    "en": "What personal data CaspianERP collects, why, who it is shared with, and the rights you have over it.",
     "where": [
       "/privacy @content"
     ]
@@ -15008,19 +15008,19 @@
     ]
   },
   {
-    "en": "This policy explains what personal data Caspian ERP collects, why, and what you can do\n          about it. It covers this website (",
+    "en": "This policy explains what personal data CaspianERP collects, why, and what you can do\n          about it. It covers this website (",
     "where": [
       "/privacy p"
     ]
   },
   {
-    "en": ") and the Caspian ERP\n          application (",
+    "en": ") and the CaspianERP\n          application (",
     "where": [
       "/privacy p"
     ]
   },
   {
-    "en": "Caspian ERP is operated by",
+    "en": "CaspianERP is operated by",
     "where": [
       "/privacy p"
     ]
@@ -15063,7 +15063,7 @@
     ]
   },
   {
-    "en": "For the records your organization puts into Caspian ERP —\n          personnel files, incidents, invoices, contacts and so on — your organization is the\n          controller and we process that data on its instructions, under our customer agreement.\n          If you are an employee of a Caspian ERP customer and want your records changed, contact\n          your own organization first.",
+    "en": "For the records your organization puts into CaspianERP —\n          personnel files, incidents, invoices, contacts and so on — your organization is the\n          controller and we process that data on its instructions, under our customer agreement.\n          If you are an employee of a CaspianERP customer and want your records changed, contact\n          your own organization first.",
     "where": [
       "/privacy p"
     ]
@@ -15423,7 +15423,7 @@
     ]
   },
   {
-    "en": "Caspian ERP is a workplace product and is not directed at children under 16.",
+    "en": "CaspianERP is a workplace product and is not directed at children under 16.",
     "where": [
       "/privacy p"
     ]
@@ -15441,14 +15441,14 @@
     ]
   },
   {
-    "en": "Security &amp; access control — Caspian ERP",
+    "en": "Security &amp; access control — CaspianERP",
     "where": [
       "/security @content",
       "/security title"
     ]
   },
   {
-    "en": "Multi-tenant isolation, permission-based RBAC enforced server-side, verified invitations and an audit log. How Caspian ERP protects your organization's data.",
+    "en": "Multi-tenant isolation, permission-based RBAC enforced server-side, verified invitations and an audit log. How CaspianERP protects your organization's data.",
     "where": [
       "/security @content"
     ]
@@ -15472,7 +15472,7 @@
     ]
   },
   {
-    "en": "An ERP holds your incidents, your medical records, your salaries and your contracts.\n          Hiding a menu item is not access control — so in Caspian ERP every read and write is\n          checked server-side against the permissions you granted.",
+    "en": "An ERP holds your incidents, your medical records, your salaries and your contracts.\n          Hiding a menu item is not access control — so in CaspianERP every read and write is\n          checked server-side against the permissions you granted.",
     "where": [
       "/security p"
     ]
@@ -15748,7 +15748,7 @@
     ]
   },
   {
-    "en": "Caspian ERP runs on Google Cloud. We build on managed infrastructure rather than operating our own servers.",
+    "en": "CaspianERP runs on Google Cloud. We build on managed infrastructure rather than operating our own servers.",
     "where": [
       "/security p"
     ]
@@ -15826,7 +15826,7 @@
     ]
   },
   {
-    "en": "Our cloud provider holds the major industry certifications. Caspian ERP itself does not yet carry an independent audit — we would rather say so than imply otherwise.",
+    "en": "Our cloud provider holds the major industry certifications. CaspianERP itself does not yet carry an independent audit — we would rather say so than imply otherwise.",
     "where": [
       "/security p"
     ]
@@ -15886,14 +15886,14 @@
     ]
   },
   {
-    "en": "Terms of Service — Caspian ERP",
+    "en": "Terms of Service — CaspianERP",
     "where": [
       "/terms @content",
       "/terms title"
     ]
   },
   {
-    "en": "The terms governing use of the Caspian ERP website and application.",
+    "en": "The terms governing use of the CaspianERP website and application.",
     "where": [
       "/terms @content"
     ]
@@ -15905,7 +15905,7 @@
     ]
   },
   {
-    "en": "These terms govern use of the Caspian ERP website and application. By creating an\n          organization, accepting an invitation or otherwise using the service, you agree to them.\n          If you are agreeing on behalf of an organization, you confirm you are authorised to do so.",
+    "en": "These terms govern use of the CaspianERP website and application. By creating an\n          organization, accepting an invitation or otherwise using the service, you agree to them.\n          If you are agreeing on behalf of an organization, you confirm you are authorised to do so.",
     "where": [
       "/terms p"
     ]
@@ -15935,7 +15935,7 @@
     ]
   },
   {
-    "en": "Data in Caspian ERP belongs to the organization it was created in. Its owners and administrators control membership, roles and permissions.",
+    "en": "Data in CaspianERP belongs to the organization it was created in. Its owners and administrators control membership, roles and permissions.",
     "where": [
       "/terms li"
     ]
@@ -16049,7 +16049,7 @@
     ]
   },
   {
-    "en": "You keep all rights in the data your organization puts into Caspian ERP.",
+    "en": "You keep all rights in the data your organization puts into CaspianERP.",
     "where": [
       "/terms li"
     ]
@@ -16079,7 +16079,7 @@
     ]
   },
   {
-    "en": "We work to keep Caspian ERP available and improve it continuously. Features may be added,\n          changed or retired; we will not remove a material capability your organization depends on\n          without reasonable notice. The service is delivered over the internet, and we do not\n          guarantee uninterrupted or error-free operation unless a separate service-level agreement\n          says otherwise.",
+    "en": "We work to keep CaspianERP available and improve it continuously. Features may be added,\n          changed or retired; we will not remove a material capability your organization depends on\n          without reasonable notice. The service is delivered over the internet, and we do not\n          guarantee uninterrupted or error-free operation unless a separate service-level agreement\n          says otherwise.",
     "where": [
       "/terms p"
     ]
@@ -16115,7 +16115,7 @@
     ]
   },
   {
-    "en": "To the maximum extent permitted by law, the service is provided \"as is\" without implied\n          warranties. Caspian ERP supports your management systems — it does not replace your legal\n          duties for health, safety, tax, employment or reporting, and decisions taken on the basis\n          of information in the service remain yours.",
+    "en": "To the maximum extent permitted by law, the service is provided \"as is\" without implied\n          warranties. CaspianERP supports your management systems — it does not replace your legal\n          duties for health, safety, tax, employment or reporting, and decisions taken on the basis\n          of information in the service remain yours.",
     "where": [
       "/terms p"
     ]
