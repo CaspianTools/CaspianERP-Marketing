@@ -1,6 +1,6 @@
 ---
 name: browser-check
-description: The loop for anything that has to be checked or done in a browser by the owner's Claude for Chrome extension. Use whenever a change to this project needs a check on its live site, its admin pages, or a console (Firebase, Google Cloud, GitHub, a hosting dashboard), whenever the owner must do something in a browser, and whenever a message from Claude for Chrome arrives in this session with the results of a script. Covers the [YOU] issue with its script, the script's fixed frame (pause for the owner instead of failing, comment the results on the issue, go back to this session, wait for its answer, run the next script), and what this session does when the results come back, until the issue is closed.
+description: The loop for anything that has to be checked or done in a browser by the owner's Claude for Chrome extension. Use whenever a change to this project needs a check on its live site, its admin pages, or a console (Firebase, Google Cloud, GitHub, a hosting dashboard), whenever the owner must do something in a browser, and whenever a message from Claude for Chrome arrives in this session with the results of a script. Covers the owner's task with its script, the script's fixed frame (pause for the owner instead of failing, comment the results on the task, go back to this session, wait for its answer, run the next script), and what this session does when the results come back, until the task is closed.
 ---
 
 <!-- Owner, 5 Dec 2026: "The issues keep stacking up without us doing any work
@@ -10,11 +10,17 @@ own, tuned copy). Change them together. -->
 
 # Browser checks: one loop, from the issue to closed
 
+> **The record of a check is a task in CaspianERP, not a GitHub issue** (owner,
+> 31 Dec 2026): "the issue" below is that task. Results are comments on the
+> task, a changed script is a new comment there, and closing it is completing
+> the task. How a task for him is made: `rules/caspianerp.md`, *The owner's
+> steps*, in `CaspianTools/caspian-skills`.
+
 A browser check is a loop between three parties, and it only ends when the
 issue is **closed**:
 
 ```
-this session ──(1) opens a [YOU] issue with a script──▶ GitHub issue
+this session ──(1) opens a owner's task with a script──▶ task in CaspianERP
 owner ──(2) pastes the script into Claude for Chrome
 Claude for Chrome ──(3) runs it, pausing for the owner when a person is needed
 Claude for Chrome ──(4) comments the results on the issue (pass or fail)
@@ -31,7 +37,7 @@ session's. Nothing is left "failed" because the owner was not told to act.
 issues live (for example all CaspianERP issues live on
 `CaspianTools/CaspianERP-App`, all iCompetent issues on
 `CaspianTools/icompetent`), which labels and title prefixes they use, how a
-`[YOU]` issue is laid out, how to name sites and consoles, and how to check a
+task for the owner is laid out, how to name sites and consoles, and how to check a
 deploy. Follow them; this skill adds the loop. Where the project says
 nothing, open the issue on this repository, label it as the owner's if such a
 label exists, and title it `[YOU] …`.
@@ -44,7 +50,7 @@ label exists, and title it `[YOU] …`.
 2. **Search the open issues first.** If one already covers this check, add
    the script to it as a new comment (`Updated script (<date>) — use this
    one`, starting `**Asked by:** <link>`), never a second issue.
-3. **Open the `[YOU]` issue**: steps first, then a short **Why**, then a
+3. **Open the task for the owner**: steps first, then a short **Why**, then a
    `## Sessions` section with the session link, then any background inside a
    collapsed `<details>`. Its `## Do this` has, as a rule, one step:
 
@@ -68,7 +74,7 @@ Keep the frame (the **Before you start**, **If you need the owner**,
 it is what makes the loop work. Only the **Steps** change from check to check.
 
 ```text
-You are checking <what, in plain words> for GitHub issue
+You are checking <what, in plain words> for task in CaspianERP
 <full issue link>.
 
 BEFORE YOU START
@@ -166,7 +172,7 @@ extension is waiting for those words:
 | A step failed because of the site | Fix it, ship it the project's usual way, and post the next script as a new comment (`Updated script (<date>) — use this one`, starting `**Asked by:** <link>`). | `Chrome: RUN <comment link>`, or `Chrome: WAIT <when>, then RUN <comment link>` if the fix is not live yet |
 | A step failed because the script was wrong | Say so in the new comment, in those words, and post the corrected script. | `Chrome: RUN <comment link>` |
 | STOPPED for the owner | Post the same script again as a new comment, to be run once the owner has done it. | `Chrome: OWNER <what to do>, then RUN <comment link>` |
-| Something only the owner can decide | Open or update a `[YOU · DECIDE]` issue. | `Chrome: OWNER <decide on issue link>` |
+| Something only the owner can decide | Make or update a task that starts with "Decide". | `Chrome: OWNER <decide on task link>` |
 
 - **Every new script uses the Part 2 frame again**, so the extension comes
   back again. The loop ends only at `Chrome: CLOSED` (or a decision the
