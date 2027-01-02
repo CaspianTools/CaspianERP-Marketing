@@ -5,6 +5,7 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 ## [Unreleased]
 
 ### Changed
+- **The Privacy Policy names the forms a person pinned or last opened in Quick add** (MOC-000175, 2027-01-02). The app starts to remember them with the release this belongs to, so the page goes live with or before it. Membership data already covered preferences; the last opened forms are recorded by the app, so they are now said in words. All seven languages, with the new date.
 - **The browser-check skill is now a pointer** (owner, 2026-12-31, MOC-000180): the one shared text is in `CaspianTools/caspian-skills`. Nothing in the product changes.
 - **The owner's steps are tasks in CaspianERP, not GitHub issues** (owner, 2026-12-31). `CLAUDE.md` and the browser-check skill say so; nothing in the product changes.
 - **The name is CaspianERP, one word, everywhere** (owner, 2026-12-25, brand audit 13.1): the logo, titles, texts, footer, shared-link picture and all seven languages, where it was written in two words. The company behind it is written **Caspian Tools**. `scripts/check-html.mjs` now refuses the old spellings.
