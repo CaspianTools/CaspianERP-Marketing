@@ -20,8 +20,8 @@ This file is the central index, while each supporting document keeps its purpose
 - DESIGN: the single source of truth for visual rules; read before visual edits and keep in sync.
 - future: outstanding work, dependencies and unresolved decisions.
 - CHANGELOG: the history of implemented changes.
-- GitHub issues on CaspianERP-App: anything only the owner can do. Not a file and not this
-  repository's tracker — see "Owner actions live in GitHub issues on CaspianERP-App" below.
+- Tasks in CaspianERP: anything only the owner can do. See "The owner's steps are tasks in
+  CaspianERP" below.
 
 ## Owner decisions and current state
 
@@ -96,131 +96,41 @@ This file is the central index, while each supporting document keeps its purpose
 - Track remaining work in future.md. Verify Git, PR and deployment state before claiming a
   change is committed, merged or live; a local edit or changelog entry is not deployment proof.
 
-## Owner actions live in GitHub issues on CaspianERP-App, linked to the session that asked
+## The owner's steps are tasks in CaspianERP
 
-**Rule (owner, 20 Nov 2026).** Anything the owner has to do, decide or check
-is a GitHub issue **on [CaspianTools/CaspianERP-App](https://github.com/CaspianTools/CaspianERP-App/issues)**,
-opened in the same turn it comes up — never only in the chat. The chat
-disappears when the session ends; the issue does not. Link the issue in the
-reply. Search the open issues first and add to an existing one rather than
-opening a duplicate.
+**Rule (owner, 31 Dec 2026: "Why are you creating the task in the GitHub? It needs to be in the
+Caspian ERP").** Anything the owner has to do, decide or check becomes **one task in CaspianERP**, in
+the same turn it comes up. No GitHub issue is opened for it, and saying it only in the chat is not
+handing it over. This replaces the older rule that his steps are GitHub issues.
 
-**One queue, on CaspianERP-App** (the owner's single queue for the
-application, the platform cockpit, this site and the docs). Issues
-are not opened in this repository, and there is no `TODO.md` here or there
-any more (CaspianERP-App's `TODO.md` is an archive since 2026-09-22). Opening
-an issue there needs no checkout of it: the GitHub tools reach it directly,
-so the seam between repositories is never a reason for an item to go
-unrecorded.
-
-**What belongs there.** Only what the owner can do and an assistant cannot:
-a console or DNS step, a credential an assistant must never hold, a decision
-the code cannot make, or a check that only works against the live site. If
-an assistant can do it, it does it, and it is not written down. Outstanding
-work that is merely unstarted stays in `future.md`; it becomes an issue only
-once it blocks something already shipped, or once an assistant is waiting on
-the answer to continue.
-
-### Mark who it is for, twice
-
-| For | Label | Title starts with |
-| --- | --- | --- |
-| The owner — something to do or check | `repo:marketing` + `owner-action` | `[YOU]` |
-| The owner — a choice to make | `repo:marketing` + `owner-decision` | `[YOU · DECIDE]` |
-| Claude — work scoped for a later session | `repo:marketing` *(provenance only)* | `[CLAUDE]` |
-
-The queue uses `owner-action` / `owner-decision` in place of `for: owner` /
-`decision`, `repo:marketing` for provenance on every issue raised here, and
-`blocker` when something already built cannot be finished without it. When
-an issue changes hands, change both markers.
-
-### The shape of a `[YOU]` issue: steps first, reasons last
-
-```
-## Do this
-
-1. One action, naming the site, repository or console it happens in.
-   A command, or a Claude for Chrome script for anything done in a
-   browser, goes in its own block under the step.
-
-2. Next action.
-
-## Why
-
-Two sentences at most: what is wrong and what doing the steps changes.
-
-**Urgency:** one word, with a half-sentence if it needs one.
-
-## Sessions
-
-**Changed by:** https://claude.ai/code/session_… (pull request CaspianTools/CaspianERP-Marketing#N)
-
-**Asked by:** https://claude.ai/code/session_… (go back here with the result)
-
-<details>
-<summary>Background</summary>
-
-- Everything else: how it was found, what Claude could not do and why,
-  the exact names of projects, services and settings involved.
-
-</details>
-```
-
-- **Steps are the issue**: one imperative action each, a blank line between
-  every block, under about 120 words above `<details>`. Explanation goes
-  inside `<details>`, collapsed. One issue, one thing to do.
-- **The owner is not a developer.** Write in plain words what happens to
-  the business, the site or the customer; literal text only in a command.
-- `[YOU · DECIDE]` uses the same frame with `## Decide` (the options as a
-  numbered list, the recommendation marked) in place of `## Do this`.
-- **Anything in a browser is a Claude for Chrome script** inside the step,
-  never a list of clicks: numbered steps, one action each, the address in
-  every step that navigates, the exact on-screen words to expect, stop at
-  the first step that misbehaves, nothing it must not touch, and a check of
-  the deploy first when the step depends on one. It ends: "Give me step,
-  pass or fail, and the exact wording of anything that failed. Comment the
-  results on <issue link> (the failing step too, if one failed) and leave
-  the issue open. End the comment with: Report this back to <Asked by
-  session link>. Then go back to that session and wait for its answer."
-  The session closes the issue or posts the next script.
-- **Browser checks follow the `browser-check` skill** (`.claude/skills/browser-check/SKILL.md`, owner,
-  5 Dec 2026). Every Claude for Chrome script is built on its frame: it pauses and asks the owner
-  when a person must act (a sign-in, a password, a code) instead of failing, comments its results
-  on the issue, goes back to the session that asked and waits for its answer. The session closes
-  the issue or posts the next script, until the issue is closed. Load it before writing a script,
-  and whenever a message starting "Claude for Chrome: results for issue" arrives.
-- **A changed script is a new comment**, never an edit: headed
-  `Updated script (<date>) — use this one`, holding the whole script. A
-  "run it again" is a new comment too.
-- **Commands for the owner** run on Windows in PowerShell and Command
-  Prompt alike: full paths, no shell variables, no `&&`, no pipes.
-
-### Link the session that asked
-
-An issue alone does not say which conversation wants the answer, so every
-one carries the session's link, and the owner can go back to that session
-and report what was done.
-
-- **Where the link comes from:** the `Claude-Session:` line of the commit
-  attribution (`https://claude.ai/code/session_…`); if it is missing,
-  `get_session` with no id gives the session id.
-- **Every `[YOU]` and `[YOU · DECIDE]` issue has the `## Sessions` section**:
-  **Changed by** (the session that made the change being checked, with its
-  pull request) and **Asked by** (the session waiting for the result). When
-  they are the same, one line: `**Session:** <link> (made the change and is
-  waiting for the result)`.
-- **Every comment that asks the owner to run a script** starts with
-  `**Asked by:** <link>`; the newest comment's session is the one to go back
-  to. A `[CLAUDE]` issue names the session that opened it the same way.
-- A session that finds a result on an issue acts on it there, even when
-  another session asked: the link is for the owner, not a lock.
-
-### Close what is finished
-
-Close an issue once the evidence is in (the owner's report, a script's
-comment, output they pasted), with a one-line comment saying what proves
-it; `not planned` when nothing was done. Never close on an assumption.
-End every issue and comment with the Claude Code attribution footer.
+- **Where:** the company Caspian Tools LLC (`get_connection` says which one is connected; never the
+  owner's other companies), the project **CaspianERP**, assigned to the owner. Search `find_tasks` first
+  and add to a task that is already there. One thing to do is one task; a choice is a task of its own.
+- **Everything is in the task.** A plain title that starts with a verb ("Decide ..." for a choice). In
+  the description: why, in two sentences, the full address of every page, and this session's link
+  (`https://claude.ai/code/session_...`) as the one that waits for the result. The steps are its
+  checklist, one action each. The choices of a decision are a numbered list with the recommended one
+  marked. A due date only when there is a real one.
+- **He reports there**: he ticks the steps and writes a comment. Read the task and its comments
+  before asking him, and act on what he wrote.
+- **Write for somebody who is not a developer**: what happens to the business, the site or the
+  customer. A command he runs is written for PowerShell, whole, in the description.
+- **A browser check** is run by the session itself where it can reach his Chrome, and its result is
+  a comment on the task. Otherwise the task has the steps, and a Claude for Chrome script (the
+  `browser-check` skill) stands in a comment of the task. A changed script is a new comment.
+  The skill is the shared one in `CaspianTools/caspian-skills`, `skills/shared/browser-check/`;
+  `.claude/skills/browser-check/` here only points to it and never holds instructions.
+- **Only what he alone can do** goes there: a sign-in, a credential Claude must never hold, a
+  decision, a check only the live site can settle. What Claude can do, Claude does.
+- **Never in a task:** a password, a key, a customer's details, or a security hole that is still
+  open. For such a hole the task names only the step, and the details stay on a private GitHub issue.
+- **The reply** is a numbered list of the tasks' titles, each a link to its task, and little else.
+- **Close it on evidence** (his comment, a check's result, a merged pull request), with a closing
+  comment that says what proves it. Never on an assumption.
+- **No CaspianERP connection in the session:** say so in the reply and give the step to the
+  Coordinator to enter. Do not open a GitHub issue in its place.
+- **Issues already open for him on GitHub** stay valid until they are done or moved to a task.
+  Work for Claude itself may still be a GitHub issue (`[CLAUDE]`) or stand in `future.md`.
 
 ## What this repo is
 
