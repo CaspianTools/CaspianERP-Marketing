@@ -118,6 +118,8 @@ handing it over. This replaces the older rule that his steps are GitHub issues.
 - **A browser check** is run by the session itself where it can reach his Chrome, and its result is
   a comment on the task. Otherwise the task has the steps, and a Claude for Chrome script (the
   `browser-check` skill) stands in a comment of the task. A changed script is a new comment.
+  The skill is the shared one in `CaspianTools/caspian-skills`, `skills/shared/browser-check/`;
+  `.claude/skills/browser-check/` here only points to it and never holds instructions.
 - **Only what he alone can do** goes there: a sign-in, a credential Claude must never hold, a
   decision, a check only the live site can settle. What Claude can do, Claude does.
 - **Never in a task:** a password, a key, a customer's details, or a security hole that is still

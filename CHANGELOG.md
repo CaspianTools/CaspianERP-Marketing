@@ -5,6 +5,7 @@ All notable changes to the Caspian ERP marketing site are documented in this fil
 ## [Unreleased]
 
 ### Changed
+- **The browser-check skill is now a pointer** (owner, 2026-12-31, MOC-000180): the one shared text is in `CaspianTools/caspian-skills`. Nothing in the product changes.
 - **The owner's steps are tasks in CaspianERP, not GitHub issues** (owner, 2026-12-31). `CLAUDE.md` and the browser-check skill say so; nothing in the product changes.
 - **The name is CaspianERP, one word, everywhere** (owner, 2026-12-25, brand audit 13.1): the logo, titles, texts, footer, shared-link picture and all seven languages, where it was written in two words. The company behind it is written **Caspian Tools**. `scripts/check-html.mjs` now refuses the old spellings.
 - **Titles are in Poppins, like the app** (owner, 2026-12-25, brand audit 13.7); text stays in Inter. Russian titles stay in Inter, because Poppins has no Cyrillic letters.
